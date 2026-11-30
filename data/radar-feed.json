@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:39:50.624915+00:00",
+  "updatedAt": "2026-11-30T23:14:06.929233+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,7 +49,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-11-30T09:39:28.291269+00:00",
+      "lastFetch": "2026-11-30T23:13:46.562940+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-11-30T09:39:29.792865+00:00",
+      "lastFetch": "2026-11-30T23:13:47.726829+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-11-30T09:39:31.715287+00:00",
+      "lastFetch": "2026-11-30T23:13:49.459357+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-11-30T09:39:32.390223+00:00",
+      "lastFetch": "2026-11-30T23:13:50.104455+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-11-30T09:39:33.871586+00:00",
+      "lastFetch": "2026-11-30T23:13:51.487605+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-11-30T09:39:34.919636+00:00",
+      "lastFetch": "2026-11-30T23:13:52.458798+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-11-30T09:39:35.690183+00:00",
+      "lastFetch": "2026-11-30T23:13:53.424083+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-11-30T09:39:35.981043+00:00",
+      "lastFetch": "2026-11-30T23:13:53.685965+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -171,17 +171,17 @@
     {
       "name": "Diario Río Negro",
       "type": "MEDIO REGIONAL",
-      "mode": "RSS DIRECTO",
-      "signals": 1,
+      "mode": "SIN RESPUESTA",
+      "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-11-30T09:39:37.356910+00:00",
+      "lastFetch": "2026-11-30T23:13:56.168835+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
         "WEB:AttributeError"
       ],
       "directAvailability": "available",
-      "freshnessHours": 6.4
+      "freshnessHours": null
     },
     {
       "name": "Mejor Informado",
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-11-30T09:39:37.995786+00:00",
+      "lastFetch": "2026-11-30T23:13:56.678716+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-11-30T09:39:38.835060+00:00",
+      "lastFetch": "2026-11-30T23:13:57.456695+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -602,10 +602,10 @@
       "group": "REGIONAL",
       "role": "medio regional",
       "url": "https://www.rionegro.com.ar/",
-      "signals": 3,
-      "directSignals": 3,
+      "signals": 2,
+      "directSignals": 2,
       "anchoredSignals": 0,
-      "lastSeen": "2026-11-30T03:16:00+00:00",
+      "lastSeen": "2026-11-26T20:31:04+00:00",
       "status": "CON SEÑALES",
       "note": "ausencia de señales no equivale a ausencia del hecho"
     },
@@ -709,23 +709,18 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 33,
-      "direct": 33
+      "hits": 32,
+      "direct": 32
     },
     {
       "term": "san patricio del chañar",
-      "hits": 22,
-      "direct": 22
+      "hits": 21,
+      "direct": 21
     },
     {
       "term": "epet 26",
       "hits": 2,
       "direct": 2
-    },
-    {
-      "term": "parque industrial",
-      "hits": 1,
-      "direct": 1
     },
     {
       "term": "centro de salud",
@@ -829,6 +824,11 @@
     },
     {
       "term": "picada 1",
+      "hits": 0,
+      "direct": 0
+    },
+    {
+      "term": "parque industrial",
       "hits": 0,
       "direct": 0
     },
@@ -1084,8 +1084,8 @@
         "source": "Diario Río Negro",
         "group": "REGIONAL",
         "role": "medio regional",
-        "accepted": 3,
-        "direct": 3,
+        "accepted": 2,
+        "direct": 2,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1283,19 +1283,6 @@
         "topics": []
       },
       {
-        "source": "NQN3",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "SERVICIOS"
-        ]
-      },
-      {
         "source": "Neuquen Informa",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
@@ -1312,8 +1299,8 @@
         "source": "Neuquén Al Instante",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 1,
+        "direct": 1,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1435,6 +1422,19 @@
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": []
+      },
+      {
+        "source": "mpfneuquen",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
       }
     ],
     "matrix": [
@@ -1452,19 +1452,6 @@
         ]
       },
       {
-        "source": "Diario Río Negro",
-        "topic": "SERVICIOS",
-        "accepted": 3,
-        "direct": 3,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "parque industrial",
-          "el chañar",
-          "san patricio del chañar"
-        ]
-      },
-      {
         "source": "MejorInformado.com",
         "topic": "SERVICIOS",
         "accepted": 3,
@@ -1477,15 +1464,15 @@
         ]
       },
       {
-        "source": "Neuquén Al Instante",
+        "source": "Diario Río Negro",
         "topic": "SERVICIOS",
         "accepted": 2,
         "direct": 2,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "el chañar",
-          "san patricio del chañar"
+          "san patricio del chañar",
+          "el chañar"
         ]
       },
       {
@@ -1642,18 +1629,6 @@
         ]
       },
       {
-        "source": "NQN3",
-        "topic": "SERVICIOS",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
-        ]
-      },
-      {
         "source": "Neuquen Informa",
         "topic": "CULTURA / TURISMO",
         "accepted": 1,
@@ -1662,6 +1637,18 @@
         "falsePositives": 0,
         "territorialTerms": [
           "el chañar"
+        ]
+      },
+      {
+        "source": "Neuquén Al Instante",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "el chañar",
+          "san patricio del chañar"
         ]
       },
       {
@@ -1686,13 +1673,25 @@
           "el chañar",
           "san patricio del chañar"
         ]
+      },
+      {
+        "source": "mpfneuquen",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar"
+        ]
       }
     ],
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 17,
-        "directHits": 17,
+        "acceptedHits": 16,
+        "directHits": 16,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1705,8 +1704,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 25,
-        "directHits": 25,
+        "acceptedHits": 24,
+        "directHits": 24,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1796,8 +1795,8 @@
       },
       {
         "term": "parque industrial",
-        "acceptedHits": 1,
-        "directHits": 1,
+        "acceptedHits": 0,
+        "directHits": 0,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -2031,12 +2030,12 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 37,
-    "direct": 37,
+    "total": 35,
+    "direct": 35,
     "regional": 0,
-    "new": 2,
+    "new": 1,
     "sources": 18,
-    "directSignals": 1,
+    "directSignals": 0,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
     "precisionRule": "evidence-first",
@@ -2045,11 +2044,11 @@
   "environment": {
     "weather": {
       "dataType": "forecast",
-      "forecastWindKmh": 28.0,
-      "forecastGustKmh": 28.0,
-      "forecastWindDirection": "SO",
-      "forecastTemperatureC": 35.0,
-      "retrievedAt": "2026-11-30T09:39:26.072568+00:00",
+      "forecastWindKmh": 22.0,
+      "forecastGustKmh": 27.0,
+      "forecastWindDirection": "SE",
+      "forecastTemperatureC": 33.0,
+      "retrievedAt": "2026-11-30T23:13:44.280048+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -2058,7 +2057,7 @@
     "hydrology": {
       "site": "El Chañar",
       "flowType": "programmed_outflow",
-      "erogatedM3s": 437,
+      "erogatedM3s": 425,
       "programmedMaxM3s": [
         450,
         450,
@@ -2079,7 +2078,7 @@
       "currentProgrammedMinM3s": 420,
       "programDate": "2026-12-01",
       "tableDate": "2026-11-30",
-      "retrievedAt": "2026-11-30T09:39:26.072568+00:00",
+      "retrievedAt": "2026-11-30T23:13:44.280048+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -2099,17 +2098,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-11-30T09:39:26.072568+00:00"
+    "updatedAt": "2026-11-30T23:13:44.280048+00:00"
   },
   "operational": {
-    "updatedAt": "2026-11-30T09:39:26.072568+00:00",
+    "updatedAt": "2026-11-30T23:13:44.280048+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-11-30T09:39:26.072568+00:00",
+      "retrievedAt": "2026-11-30T23:13:44.280048+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2121,7 +2120,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-11-30T09:39:26.072568+00:00",
+      "retrievedAt": "2026-11-30T23:13:44.280048+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2135,7 +2134,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-11-30T09:39:26.072568+00:00"
+      "retrievedAt": "2026-11-30T23:13:44.280048+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -2145,7 +2144,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-11-30T09:39:26.072568+00:00"
+      "retrievedAt": "2026-11-30T23:13:44.280048+00:00"
     },
     "sources": [
       {
@@ -2555,11 +2554,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 15,
+      "signal": 14,
       "status": "cobertura editorial",
-      "freshnessHours": 6.4,
+      "freshnessHours": 23.1,
       "mode": "evidencia editorial",
-      "evidenceCount": 15,
+      "evidenceCount": 14,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2637,7 +2636,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-11-30T09:39:26.072568+00:00",
+        "retrievedAt": "2026-11-30T23:13:44.280048+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2689,7 +2688,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-11-30T09:39:26.072568+00:00",
+        "retrievedAt": "2026-11-30T23:13:44.280048+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2699,7 +2698,7 @@
     {
       "id": "VIENTO",
       "label": "Condición de viento",
-      "signal": 28.0,
+      "signal": 22.0,
       "status": "pronóstico local",
       "freshnessHours": null,
       "mode": "DATO DIRECTO",
@@ -2789,7 +2788,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-11-30T09:39:26.072568+00:00"
+        "retrievedAt": "2026-11-30T23:13:44.280048+00:00"
       }
     },
     {
@@ -2839,7 +2838,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-11-30T09:39:26.072568+00:00"
+        "retrievedAt": "2026-11-30T23:13:44.280048+00:00"
       }
     },
     {
@@ -2847,7 +2846,7 @@
       "label": "Servicios e infraestructura",
       "signal": 1,
       "status": "evidencia de servicio",
-      "freshnessHours": 119.5,
+      "freshnessHours": 133.0,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2887,7 +2886,7 @@
       "label": "Salud",
       "signal": 1,
       "status": "evidencia sanitaria",
-      "freshnessHours": 227.5,
+      "freshnessHours": 241.1,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2927,7 +2926,7 @@
       "label": "Educación",
       "signal": 1,
       "status": "evidencia educativa",
-      "freshnessHours": 142.2,
+      "freshnessHours": 155.8,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2967,7 +2966,7 @@
       "label": "Producción rural",
       "signal": 1,
       "status": "evidencia productiva",
-      "freshnessHours": 64.7,
+      "freshnessHours": 116.2,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -3007,7 +3006,7 @@
       "label": "Seguridad / emergencias",
       "signal": 1,
       "status": "cobertura de emergencia",
-      "freshnessHours": 91.2,
+      "freshnessHours": 104.7,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -3045,11 +3044,11 @@
     {
       "id": "TERRITORIO",
       "label": "Territorio / microzonas",
-      "signal": 2,
+      "signal": 1,
       "status": "hecho territorial",
-      "freshnessHours": 6.4,
+      "freshnessHours": 473.2,
       "mode": "evidencia territorial",
-      "evidenceCount": 2,
+      "evidenceCount": 1,
       "sourceContract": {
         "primary": "Municipalidad de San Patricio del Chañar",
         "secondary": "organismo provincial competente según fenómeno",
@@ -3104,7 +3103,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-11-30T09:39:28.291269+00:00",
+        "lastFetch": "2026-11-30T23:13:46.562940+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3120,7 +3119,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-11-30T09:39:29.792865+00:00",
+        "lastFetch": "2026-11-30T23:13:47.726829+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3135,7 +3134,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-11-30T09:39:31.715287+00:00",
+        "lastFetch": "2026-11-30T23:13:49.459357+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3150,7 +3149,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-11-30T09:39:32.390223+00:00",
+        "lastFetch": "2026-11-30T23:13:50.104455+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3166,7 +3165,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-11-30T09:39:33.871586+00:00",
+        "lastFetch": "2026-11-30T23:13:51.487605+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3183,7 +3182,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-11-30T09:39:34.919636+00:00",
+        "lastFetch": "2026-11-30T23:13:52.458798+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3198,7 +3197,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-11-30T09:39:35.690183+00:00",
+        "lastFetch": "2026-11-30T23:13:53.424083+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3213,7 +3212,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-11-30T09:39:35.981043+00:00",
+        "lastFetch": "2026-11-30T23:13:53.685965+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3226,17 +3225,17 @@
       {
         "name": "Diario Río Negro",
         "type": "MEDIO REGIONAL",
-        "mode": "RSS DIRECTO",
-        "signals": 1,
+        "mode": "SIN RESPUESTA",
+        "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-11-30T09:39:37.356910+00:00",
+        "lastFetch": "2026-11-30T23:13:56.168835+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
           "WEB:AttributeError"
         ],
         "directAvailability": "available",
-        "freshnessHours": 6.4
+        "freshnessHours": null
       },
       {
         "name": "Mejor Informado",
@@ -3244,7 +3243,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-11-30T09:39:37.995786+00:00",
+        "lastFetch": "2026-11-30T23:13:56.678716+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3260,7 +3259,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-11-30T09:39:38.835060+00:00",
+        "lastFetch": "2026-11-30T23:13:57.456695+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3287,7 +3286,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 97,
+      "movement": 94,
       "coverage": 4,
       "sourceCount": 3,
       "directSourceCount": 0,
@@ -3415,93 +3414,6 @@
       }
     },
     {
-      "eventId": "CHA-2f2c9b9949e9",
-      "title": "Autorizan la venta de tierras en Neuquén para armar el Parque Industrial Capital",
-      "publishedAt": "2026-11-30T03:16:00+00:00",
-      "firstSeen": "2026-11-30T09:39:50.624915+00:00",
-      "lastSeen": "2026-11-30T03:16:00+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "SERVICIOS",
-      "movement": 59,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 1,
-      "territorialAnchors": [
-        "parque industrial"
-      ],
-      "sources": [
-        "Diario Río Negro"
-      ],
-      "evidenceUrl": "https://www.rionegro.com.ar/municipales/autorizan-la-venta-de-tierras-en-neuquen-para-armar-el-parque-industrial-capital/",
-      "items": [
-        {
-          "title": "Autorizan la venta de tierras en Neuquén para armar el Parque Industrial Capital",
-          "url": "https://www.rionegro.com.ar/municipales/autorizan-la-venta-de-tierras-en-neuquen-para-armar-el-parque-industrial-capital/",
-          "publishedAt": "2026-11-30T03:16:00+00:00",
-          "published": "2026-11-30T03:16:00+00:00",
-          "description": "",
-          "source": "Diario Río Negro",
-          "sourceType": "MEDIO REGIONAL",
-          "sourceUrl": "https://www.rionegro.com.ar/",
-          "collection": "DIRECTA",
-          "query": "https://www.rionegro.com.ar/feed/",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-30T09:39:50.624915+00:00",
-          "isNew": true,
-          "titleKey": "autorizan venta tierras armar parque industrial capital",
-          "evidenceUrl": "https://www.rionegro.com.ar/municipales/autorizan-la-venta-de-tierras-en-neuquen-para-armar-el-parque-industrial-capital/",
-          "sourcePriority": 2
-        }
-      ],
-      "lifecycle": "EMERGENTE",
-      "movementDelta": 43,
-      "previousCoverage": 1,
-      "newSources": [
-        "Diario Río Negro"
-      ],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar",
-          "Parque Industrial"
-        ],
-        "sectors": [
-          "Parque Industrial"
-        ],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar → Parque Industrial",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          },
-          {
-            "node": "Parque Industrial",
-            "level": "sector",
-            "evidence": "TEXTUAL"
-          }
-        ]
-      }
-    },
-    {
       "eventId": "CHA-049d42908ce0",
       "title": "Imputaron a una concejal de San Patricio del Chañar por votar la adjudicación de un terreno fiscal a su nombre - Diario Neuquino",
       "publishedAt": "2026-11-19T23:00:19+00:00",
@@ -3602,7 +3514,7 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-11-30T09:39:50.624915+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "acusan concejal adjudicarse terreno fiscal instante",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFpFNEoyb0NLeU5vaVhQX3hDb1dpU3dJT3ZzeWNKYzlWSWpMaDh0MW1GcVBxY0pfd19NUTRsVHlHNUtaaDRZVS1XQklVZjd2cWtSVm15S21WU0xVNFFDQXNtSjh2N1JIVkJfa2xTc3JYS2FHMFIwTEhROUF0NWpQWWU1cXRzRk8waW5uWjNJbmEweFFPYXZfYmJ6RUIzai1peF9xRnk4MmNoR3I3SlE1d3hlUXFKOUpPVUgzYkM4azBzMnFaTHZQalp3UUpYWmhncDJadXRKdU9sMHMzT1lB0gHkAUFVX3lxTE9nYUJLUXo4SnFVUjdDMXlhbkRNanlJXzZMVUJvVFhxelN0QlNBUnFscXRJcC1zcXVEM1Y3bXZabDRKallieHFBQnBWa196SHRxcHlyekc3SFhaeVAwN0doUlkyMm1kRDg1Y0RTTlZvU1F1MTh2MkxhQ21WdEpVUldiVzQtWDRBUjRJYmdDOXdXdFZsVHZranI3YWJSTkRCLVhPb19WZ0s5ek9aSzg3WVVoVDJxdENTY2RNVVc0YnQ0LXBzdmxPRW5nLWtjbXRCRW02TnZnTmU3QUVoTEpzT09rUDIzNA?oc=5",
           "sourcePriority": 3
@@ -3684,20 +3596,137 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "ACTIVO",
-      "movementDelta": 39,
-      "previousCoverage": 1,
+      "lifecycle": "SOSTENIDO",
+      "movementDelta": 0,
+      "previousCoverage": 16,
       "newSources": [
-        "Patagonia Press",
-        "La Tecla Patagonia",
-        "Neuquén Al Instante",
-        "HolaSalta Noticias",
-        "Diario Neuquino",
-        "Infobae",
-        "Alerta Digital",
-        "NoticiasNQN"
+        "NoticiasNQN",
+        "Lmneuquen.com",
+        "MejorInformado.com",
+        "Minuto Neuquén"
       ],
       "sourceDiversity": 8,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-12286ff67d29",
+      "title": "San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones - MejorInformado.com",
+      "publishedAt": "2026-11-26T20:31:04+00:00",
+      "firstSeen": "2026-11-26T18:54:31.974819+00:00",
+      "lastSeen": "2026-11-26T20:31:04+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "SERVICIOS",
+      "movement": 50,
+      "coverage": 3,
+      "sourceCount": 3,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar"
+      ],
+      "sources": [
+        "mpfneuquen",
+        "MejorInformado.com",
+        "Diario Río Negro"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
+      "items": [
+        {
+          "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - mpfneuquen",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
+          "publishedAt": "2026-11-26T19:07:22+00:00",
+          "published": "2026-11-26T19:07:22+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5\" target=\"_blank\">Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mpfneuquen</font>",
+          "source": "mpfneuquen",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-11-30T23:14:06.929233+00:00",
+          "isNew": true,
+          "titleKey": "acuerdan penas condicionales dos hombres vender droga mpfneuquen",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones - MejorInformado.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
+          "publishedAt": "2026-11-26T18:06:08+00:00",
+          "published": "2026-11-26T18:06:08+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5\" target=\"_blank\">San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+          "source": "MejorInformado.com",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:mejorinformado.com \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-11-26T18:54:31.974819+00:00",
+          "isNew": false,
+          "titleKey": "condenaron dos integrantes red narco movio millones mejorinformado com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
+          "publishedAt": "2026-11-26T20:31:04+00:00",
+          "published": "2026-11-26T20:31:04+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5\" target=\"_blank\">Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
+          "source": "Diario Río Negro",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-11-27T20:11:46.737175+00:00",
+          "isNew": false,
+          "titleKey": "condenaron dos hombres vender droga deberan pagar millones uno tiene prohibido ingresar localidad diario rio negro",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "SOSTENIDO",
+      "movementDelta": 34,
+      "previousCoverage": 3,
+      "newSources": [
+        "mpfneuquen",
+        "MejorInformado.com"
+      ],
+      "sourceDiversity": 3,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3738,7 +3767,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "CULTURA / TURISMO",
-      "movement": 50,
+      "movement": 46,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3771,7 +3800,7 @@
         }
       ],
       "lifecycle": "SOSTENIDO",
-      "movementDelta": -2,
+      "movementDelta": -4,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3806,91 +3835,6 @@
       }
     },
     {
-      "eventId": "CHA-9ebfa8311ce2",
-      "title": "Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega - InfoMendoza",
-      "publishedAt": "2026-11-27T16:57:39+00:00",
-      "firstSeen": "2026-11-29T09:15:11.817963+00:00",
-      "lastSeen": "2026-11-27T16:57:39+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "PRODUCCIÓN",
-      "movement": 44,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "bodega familia schroeder"
-      ],
-      "sources": [
-        "InfoMendoza"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
-      "items": [
-        {
-          "title": "Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega - InfoMendoza",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
-          "publishedAt": "2026-11-27T16:57:39+00:00",
-          "published": "2026-11-27T16:57:39+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5\" target=\"_blank\">Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMendoza</font>",
-          "source": "InfoMendoza",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\" Neuquén",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-29T09:15:11.817963+00:00",
-          "isNew": false,
-          "titleKey": "bodega familia schroeder presenta mariano diletti nuevo primer enologo bodega infomendoza",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "SOSTENIDO",
-      "movementDelta": -2,
-      "previousCoverage": 1,
-      "newSources": [],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar",
-          "Bodegas y viñedos"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [
-          "Bodegas y viñedos"
-        ],
-        "path": "San Patricio del Chañar → Bodegas y viñedos",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          },
-          {
-            "node": "Bodegas y viñedos",
-            "level": "produccion",
-            "evidence": "TEXTUAL"
-          }
-        ]
-      }
-    },
-    {
       "eventId": "CHA-ec01375819d5",
       "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
       "publishedAt": "2026-11-24T11:25:53+00:00",
@@ -3900,7 +3844,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "EDUCACIÓN",
-      "movement": 39,
+      "movement": 35,
       "coverage": 2,
       "sourceCount": 2,
       "directSourceCount": 0,
@@ -3955,7 +3899,7 @@
         }
       ],
       "lifecycle": "SOSTENIDO",
-      "movementDelta": -2,
+      "movementDelta": -4,
       "previousCoverage": 2,
       "newSources": [],
       "sourceDiversity": 2,
@@ -3998,127 +3942,6 @@
       }
     },
     {
-      "eventId": "CHA-90701bacae07",
-      "title": "Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad - Diario Río Negro",
-      "publishedAt": "2026-11-26T20:31:04+00:00",
-      "firstSeen": "2026-11-27T20:11:46.737175+00:00",
-      "lastSeen": "2026-11-26T20:31:04+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "SERVICIOS",
-      "movement": 38,
-      "coverage": 3,
-      "sourceCount": 3,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "el chañar",
-        "san patricio del chañar"
-      ],
-      "sources": [
-        "Diario Río Negro",
-        "Neuquén Al Instante",
-        "MejorInformado.com"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
-      "items": [
-        {
-          "title": "Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad - Diario Río Negro",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
-          "publishedAt": "2026-11-26T20:31:04+00:00",
-          "published": "2026-11-26T20:31:04+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5\" target=\"_blank\">Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
-          "source": "Diario Río Negro",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-27T20:11:46.737175+00:00",
-          "isNew": false,
-          "titleKey": "condenaron dos hombres vender droga deberan pagar millones uno tiene prohibido ingresar localidad diario rio negro",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
-          "sourcePriority": 3
-        },
-        {
-          "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - Neuquén Al Instante",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUExwYy0wMWlFOHVLVkxkLUlJbFdKSm91eXl3eHo2SERvQnJxRXVmZzZRUk4xRkF4TTBYa3NXWW52WkFmVk00YW45NTFja1hNLUxHTHk4T3hOc1NFdWUzbm9UWk1aLVFoWC1zOEtJY3k1MzRQVENIU1FJYVc5M0E0UGgzR1pVcU10TVNSSnlUSTlRVkRjVGVsWG9zdjFGTGxqd0QxQmpHelJmNlg4d3hxZVlaeVVqVmhva2pDNUxubmw2aXloM19tUmxyQ1NCY0gwUm1pSFZTcnJpTUlXZjl5Z2xWY3JxZlVn0gHuAUFVX3lxTE96QTM4VkIxSm9pclZiSkd4d19sanlIeDFlUUI1YkJDd3I0LU82VTVDUDItSm9IaXBtQmdZek1ZTFJnczc0a3lfME5UU2djR18tRkRqR2FWZ2JneDZGb2ItVVE5QmVxYWxXQzRscjc2VlNVWnJ2Wm12dUNCTGFqc2ZJRElYYmtITXp0a29Md09pVm9RSzhFTm1LYkdyLWpnZk9uRUk2RTJEclNuVkdxaDBYMnVLc1VXY09FOW42LTEza2lzaDYzakZRUXo1ZE8xS2xLY2o2ZUUxTnUwOXM1eWhLY01WckY5WE1ZaWVnRnc?oc=5",
-          "publishedAt": "2026-11-26T19:14:31+00:00",
-          "published": "2026-11-26T19:14:31+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUExwYy0wMWlFOHVLVkxkLUlJbFdKSm91eXl3eHo2SERvQnJxRXVmZzZRUk4xRkF4TTBYa3NXWW52WkFmVk00YW45NTFja1hNLUxHTHk4T3hOc1NFdWUzbm9UWk1aLVFoWC1zOEtJY3k1MzRQVENIU1FJYVc5M0E0UGgzR1pVcU10TVNSSnlUSTlRVkRjVGVsWG9zdjFGTGxqd0QxQmpHelJmNlg4d3hxZVlaeVVqVmhva2pDNUxubmw2aXloM19tUmxyQ1NCY0gwUm1pSFZTcnJpTUlXZjl5Z2xWY3JxZlVn0gHuAUFVX3lxTE96QTM4VkIxSm9pclZiSkd4d19sanlIeDFlUUI1YkJDd3I0LU82VTVDUDItSm9IaXBtQmdZek1ZTFJnczc0a3lfME5UU2djR18tRkRqR2FWZ2JneDZGb2ItVVE5QmVxYWxXQzRscjc2VlNVWnJ2Wm12dUNCTGFqc2ZJRElYYmtITXp0a29Md09pVm9RSzhFTm1LYkdyLWpnZk9uRUk2RTJEclNuVkdxaDBYMnVLc1VXY09FOW42LTEza2lzaDYzakZRUXo1ZE8xS2xLY2o2ZUUxTnUwOXM1eWhLY01WckY5WE1ZaWVnRnc?oc=5\" target=\"_blank\">Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
-          "source": "Neuquén Al Instante",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\" Neuquén",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-29T09:15:11.817963+00:00",
-          "isNew": false,
-          "titleKey": "acuerdan penas condicionales dos hombres vender droga instante",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUExwYy0wMWlFOHVLVkxkLUlJbFdKSm91eXl3eHo2SERvQnJxRXVmZzZRUk4xRkF4TTBYa3NXWW52WkFmVk00YW45NTFja1hNLUxHTHk4T3hOc1NFdWUzbm9UWk1aLVFoWC1zOEtJY3k1MzRQVENIU1FJYVc5M0E0UGgzR1pVcU10TVNSSnlUSTlRVkRjVGVsWG9zdjFGTGxqd0QxQmpHelJmNlg4d3hxZVlaeVVqVmhva2pDNUxubmw2aXloM19tUmxyQ1NCY0gwUm1pSFZTcnJpTUlXZjl5Z2xWY3JxZlVn0gHuAUFVX3lxTE96QTM4VkIxSm9pclZiSkd4d19sanlIeDFlUUI1YkJDd3I0LU82VTVDUDItSm9IaXBtQmdZek1ZTFJnczc0a3lfME5UU2djR18tRkRqR2FWZ2JneDZGb2ItVVE5QmVxYWxXQzRscjc2VlNVWnJ2Wm12dUNCTGFqc2ZJRElYYmtITXp0a29Md09pVm9RSzhFTm1LYkdyLWpnZk9uRUk2RTJEclNuVkdxaDBYMnVLc1VXY09FOW42LTEza2lzaDYzakZRUXo1ZE8xS2xLY2o2ZUUxTnUwOXM1eWhLY01WckY5WE1ZaWVnRnc?oc=5",
-          "sourcePriority": 3
-        },
-        {
-          "title": "San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones - MejorInformado.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
-          "publishedAt": "2026-11-26T18:06:08+00:00",
-          "published": "2026-11-26T18:06:08+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5\" target=\"_blank\">San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-          "source": "MejorInformado.com",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "site:mejorinformado.com \"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-26T18:54:31.974819+00:00",
-          "isNew": false,
-          "titleKey": "condenaron dos integrantes red narco movio millones mejorinformado com",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "SOSTENIDO",
-      "movementDelta": -2,
-      "previousCoverage": 3,
-      "newSources": [
-        "Neuquén Al Instante",
-        "MejorInformado.com"
-      ],
-      "sourceDiversity": 3,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          }
-        ]
-      }
-    },
-    {
       "eventId": "CHA-e56ca90dbc8a",
       "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
       "publishedAt": "2026-11-26T14:29:29+00:00",
@@ -4128,7 +3951,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 36,
+      "movement": 33,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -4160,7 +3983,7 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "SOSTENIDO",
+      "lifecycle": "RECIENTE",
       "movementDelta": -3,
       "previousCoverage": 1,
       "newSources": [],
@@ -4204,6 +4027,91 @@
       }
     },
     {
+      "eventId": "CHA-9ebfa8311ce2",
+      "title": "Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega - InfoMendoza",
+      "publishedAt": "2026-11-26T03:03:46+00:00",
+      "firstSeen": "2026-11-29T09:15:11.817963+00:00",
+      "lastSeen": "2026-11-26T03:03:46+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "PRODUCCIÓN",
+      "movement": 30,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "bodega familia schroeder"
+      ],
+      "sources": [
+        "InfoMendoza"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
+      "items": [
+        {
+          "title": "Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega - InfoMendoza",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
+          "publishedAt": "2026-11-26T03:03:46+00:00",
+          "published": "2026-11-26T03:03:46+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5\" target=\"_blank\">Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMendoza</font>",
+          "source": "InfoMendoza",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-11-29T09:15:11.817963+00:00",
+          "isNew": false,
+          "titleKey": "bodega familia schroeder presenta mariano diletti nuevo primer enologo bodega infomendoza",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "RECIENTE",
+      "movementDelta": -14,
+      "previousCoverage": 1,
+      "newSources": [],
+      "sourceDiversity": 1,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar",
+          "Bodegas y viñedos"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [
+          "Bodegas y viñedos"
+        ],
+        "path": "San Patricio del Chañar → Bodegas y viñedos",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          },
+          {
+            "node": "Bodegas y viñedos",
+            "level": "produccion",
+            "evidence": "TEXTUAL"
+          }
+        ]
+      }
+    },
+    {
       "eventId": "CHA-6c9744293869",
       "title": "Educación, viviendas y deportes: las obras en El Chañar - Diariamente Neuquén",
       "publishedAt": "2026-11-25T10:11:32+00:00",
@@ -4213,7 +4121,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "DEPORTE",
-      "movement": 29,
+      "movement": 25,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -4246,7 +4154,7 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": -2,
+      "movementDelta": -4,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -4290,7 +4198,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 23,
+      "movement": 19,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -4324,7 +4232,7 @@
         }
       ],
       "lifecycle": "RECIENTE",
-      "movementDelta": -2,
+      "movementDelta": -4,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -4523,8 +4431,8 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 16,
-      "coverage": 3,
-      "sourceCount": 3,
+      "coverage": 2,
+      "sourceCount": 2,
       "directSourceCount": 0,
       "territorialAnchors": [
         "san patricio del chañar",
@@ -4532,8 +4440,7 @@
       ],
       "sources": [
         "Diario Río Negro",
-        "Chañar Digital",
-        "NQN3"
+        "Chañar Digital"
       ],
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVXk1TUstcVJjWU9BbDFIZy1ydW0yMlI4b2toN01PTmhjQUNqSTBrdkdjUHNPSlo3eFR3ZFhCZGROTEd1X3JzWVdfZGxQRGxnVUx2Y3dtZ05EdGNzbFJObFVPYzlxRXJYaXExdDhRZGhSNEczUVNGYVFsXzFVdThJeEllQUl6RHlfNERzUnowN2FrX0ZBNVAwblRIa09qbS1ZZWZXbkp4V0Qxb1MtWlVRNTR6ZnZfTnVwNFhFZzFBdVM1dko4UU90aE9fQnN0LUZoTUhDYk5uYVhwOUR1dkNhVXVmenhCMFNzN0ZKUzd0WXlGVUJ6MUNMMdIBgAJBVV95cUxPbXVkOFlsZ3llRmZ4ajhxOFo0ZzlfR0FDVEVEYXJFb1loZVJ4QTY5SjB5bk9QYXZYdWNWb3NuSGRRVXoyaVVaaXJtdUc5WWIxWTBEY0NDeXpDY282Nzlkd0ZoME9Qdzhjdkw2c2pTZzFmQnA2MURoZ01HR2lhbWtpTDN4TGlPUTNRWmx3c1FrVnRiOTEwaUhteS0yMkRSVDczSEd0ZkpoWm85TWJ1OW9uYUdMZkZMSUYtWFZoMmhFaFZOOFg0WUtoREx5dHZjc0gtLXZSbFhJRndCeTVVa0tMQ1RJaGJJdm5GMUUxdGxWQUdMSHh3QnAxdjZ4dXJxajdi?oc=5",
       "items": [
@@ -4574,38 +4481,18 @@
           "titleKey": "himno pero identidad chañarense digital",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVmZFJfSVBpRS1YTEtRSUl0eHVrY01UWThaRzNBM0RQTW5hVUlzcWJ1di05NHJfOExNSkdVdFpIUnVnOFhGRkI5U1luZlV5Rm84VHNQSTFQUzR5c210QnRXSEkxSDZQMjJNaXdoM0pkR2pGSTk5UXJWak9jcFRpTS1jOFZ5V3U2MF8xUjQ2OFptX24zUmdhZG9fYkNxOG9PcFFkSzJTLWhZbVhRTjA3UV90QUFYRGFfb1MtcnZ3?oc=5",
           "sourcePriority": 3
-        },
-        {
-          "title": "Licitarán la red de cloacas para 347 lotes en San Patricio del Chañar - NQN3",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMlg0UDI3b1lkT0FyXzNqTnhhbjNKaFFiOEhRVkxlVHNyNUNwdDhaMllhMDNteDJrMFpWRjlZR0xYbUJycUVqeEJrNUk1RWYxV1g4SklFcVpBWnR3Ukp3dmVpbUhrVWY4dnJzVGFEcGxUYjBFQUtleWNjM3IyeVRKdkZYWFA0T21PN21wUVhOaTlPZjNZSTBMbmQyR3kxRHVzak930gGaAUFVX3lxTE5BSENSVXRmOTEyS0lmeDhQSzJjVERjQWk4bHNMclA2YVE2R3NwVVJ4emZGeUdWTTFHRm1JcWxJZXZpX05NRnR4dDJpNE1Ec1czVnNHa3hDbG1YNFdjYU1yS1kweEJKWmtBOXJrRTl4c21wam5NMFFBUFZOQnYyTjRVTmJRZDlscFpqWUduU0VJVGp2WktCSzJ4LUE?oc=5",
-          "publishedAt": "2026-11-16T10:20:46+00:00",
-          "published": "2026-11-16T10:20:46+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOMlg0UDI3b1lkT0FyXzNqTnhhbjNKaFFiOEhRVkxlVHNyNUNwdDhaMllhMDNteDJrMFpWRjlZR0xYbUJycUVqeEJrNUk1RWYxV1g4SklFcVpBWnR3Ukp3dmVpbUhrVWY4dnJzVGFEcGxUYjBFQUtleWNjM3IyeVRKdkZYWFA0T21PN21wUVhOaTlPZjNZSTBMbmQyR3kxRHVzak930gGaAUFVX3lxTE5BSENSVXRmOTEyS0lmeDhQSzJjVERjQWk4bHNMclA2YVE2R3NwVVJ4emZGeUdWTTFHRm1JcWxJZXZpX05NRnR4dDJpNE1Ec1czVnNHa3hDbG1YNFdjYU1yS1kweEJKWmtBOXJrRTl4c21wam5NMFFBUFZOQnYyTjRVTmJRZDlscFpqWUduU0VJVGp2WktCSzJ4LUE?oc=5\" target=\"_blank\">Licitarán la red de cloacas para 347 lotes en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NQN3</font>",
-          "source": "NQN3",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-28T19:47:49.061202+00:00",
-          "isNew": false,
-          "titleKey": "licitaran red cloacas 347 lotes nqn3",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMlg0UDI3b1lkT0FyXzNqTnhhbjNKaFFiOEhRVkxlVHNyNUNwdDhaMllhMDNteDJrMFpWRjlZR0xYbUJycUVqeEJrNUk1RWYxV1g4SklFcVpBWnR3Ukp3dmVpbUhrVWY4dnJzVGFEcGxUYjBFQUtleWNjM3IyeVRKdkZYWFA0T21PN21wUVhOaTlPZjNZSTBMbmQyR3kxRHVzak930gGaAUFVX3lxTE5BSENSVXRmOTEyS0lmeDhQSzJjVERjQWk4bHNMclA2YVE2R3NwVVJ4emZGeUdWTTFHRm1JcWxJZXZpX05NRnR4dDJpNE1Ec1czVnNHa3hDbG1YNFdjYU1yS1kweEJKWmtBOXJrRTl4c21wam5NMFFBUFZOQnYyTjRVTmJRZDlscFpqWUduU0VJVGp2WktCSzJ4LUE?oc=5",
-          "sourcePriority": 3
         }
       ],
-      "lifecycle": "ACTIVO",
+      "lifecycle": "EN DESCENSO",
       "movementDelta": 0,
-      "previousCoverage": 0,
+      "previousCoverage": 1,
       "newSources": [
         "Diario Río Negro",
-        "Chañar Digital",
-        "NQN3"
+        "Chañar Digital"
       ],
-      "sourceDiversity": 3,
-      "memoryMatched": false,
-      "isNew": true,
+      "sourceDiversity": 2,
+      "memoryMatched": true,
+      "isNew": false,
       "view": "INCIDENCIA",
       "incidenceEligible": true,
       "signalReason": "reservado a incidencia territorial",
@@ -4804,25 +4691,6 @@
   ],
   "items": [
     {
-      "title": "Autorizan la venta de tierras en Neuquén para armar el Parque Industrial Capital",
-      "url": "https://www.rionegro.com.ar/municipales/autorizan-la-venta-de-tierras-en-neuquen-para-armar-el-parque-industrial-capital/",
-      "publishedAt": "2026-11-30T03:16:00+00:00",
-      "published": "2026-11-30T03:16:00+00:00",
-      "description": "",
-      "source": "Diario Río Negro",
-      "sourceType": "MEDIO REGIONAL",
-      "sourceUrl": "https://www.rionegro.com.ar/",
-      "collection": "DIRECTA",
-      "query": "https://www.rionegro.com.ar/feed/",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-30T09:39:50.624915+00:00",
-      "isNew": true,
-      "titleKey": "autorizan venta tierras armar parque industrial capital",
-      "evidenceUrl": "https://www.rionegro.com.ar/municipales/autorizan-la-venta-de-tierras-en-neuquen-para-armar-el-parque-industrial-capital/",
-      "sourcePriority": 2
-    },
-    {
       "title": "Dos allanamientos en El Chañar: secuestraron una moto sin patente y demoraron a un hombre - MejorInformado.com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlVsc0g5SURyZ0ZLZDVsU3NKTzQtaV85T1FvVFpvZWkxTVNxOGZkcUFncVl1VlNfWlJ5WEp1Z2NIcWJEdUc3QVFlb1VxZ3ItRkk3YVJCX0hOeXZCZUZ1ZHR5cVpkS0ZCUzRmTFVVLTBSWnhxTThOTjg0d2ROVmdzY3RBU1FPSWRyQWhzaU4ySmV4eDZqQXRMNjUyeGtoVEtUd1hoV21lbkd3TldMTDluMXhUSzZXTEpH0gG4AUFVX3lxTE5OVWxzSDlJRHJnRktkNWxTc0pPNC1pXzlPUW9UWm9laTFNU3E4ZmRxQWdxWXVWU19aUnlYSnVnY0hxYkR1RzdBUWVvVXFnci1GSTdhUkJfSE55dkJlRnVkdHlxWmRLRkJTNGZMVVUtMFJaeHFNOE5OODR3ZE5WZ3NjdEFTUU9JZHJBaHNpTjJKZXh4NmpBdEw2NTJ4a2hUS1R3WGhXbWVuR3dOV0xMOW4xeFRLNldMSkc?oc=5",
       "publishedAt": "2026-11-30T00:06:18+00:00",
@@ -4880,25 +4748,6 @@
       "sourcePriority": 3
     },
     {
-      "title": "Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega - InfoMendoza",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
-      "publishedAt": "2026-11-27T16:57:39+00:00",
-      "published": "2026-11-27T16:57:39+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5\" target=\"_blank\">Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMendoza</font>",
-      "source": "InfoMendoza",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\" Neuquén",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-29T09:15:11.817963+00:00",
-      "isNew": false,
-      "titleKey": "bodega familia schroeder presenta mariano diletti nuevo primer enologo bodega infomendoza",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
-      "sourcePriority": 3
-    },
-    {
       "title": "Organizan la llegada de trabajadores temporarios para la temporada de cosecha en El Chañar - NoticiasNQN",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzVKSFVVMlFGOTE2RE5TNmZTdFV4WlkyOXlIa20wQ3doRjZZNE9EZm02cGQ0X2hFNGZVWGxmTEh4VUROSjdGYnBOdVozX3JSQTdXWnVWdGNrVFNobjdaZE9mNHVieEFwSmR2VGl2ZFZ6UGVLYjVVcVcyTzVyZ1BpRG5VNjdNMzF2TkhxXzVNOXpOdEIxUjkzZ3JoZUNhbndMcFE4Y0RhSmhBLXV4Mnplak5LQWcwRWtMdnF4NEktQVVMNl9JMk5BYUVaV2lpRE4wMVJDWkF6ZkpndVNOMTdkcG5R0gHnAUFVX3lxTE0xdURvYTJ4Zm4wTWwzU2c0b0FnOHF0NEs3bENsZC1xdUpLbFc5Qmh1dm92MkJnZzFHUGQ2TEJJTFlUVVdzMi1lMzAxT2JrRTNJcjR2cEZkVUpMVEQ1N1hQYnBoY1JVWnI1bXd5R0phWGc3QmZuZ0p5UmJySGY1OGdjNXltNm45NjMxMHBITkN1MmhYRms5TXNFS25TcFVjSEcxZUkwOTJrWnJ1OXhFRjIzb3ZzZjRUT3RiU2JLWHNucWE2ZzA1UmY4X1BfcURfcHJoU0Rmbnp2TUdGZ0hJSWo1MDhaWDhkQQ?oc=5",
       "publishedAt": "2026-11-27T10:28:38+00:00",
@@ -4937,22 +4786,22 @@
       "sourcePriority": 3
     },
     {
-      "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - Neuquén Al Instante",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUExwYy0wMWlFOHVLVkxkLUlJbFdKSm91eXl3eHo2SERvQnJxRXVmZzZRUk4xRkF4TTBYa3NXWW52WkFmVk00YW45NTFja1hNLUxHTHk4T3hOc1NFdWUzbm9UWk1aLVFoWC1zOEtJY3k1MzRQVENIU1FJYVc5M0E0UGgzR1pVcU10TVNSSnlUSTlRVkRjVGVsWG9zdjFGTGxqd0QxQmpHelJmNlg4d3hxZVlaeVVqVmhva2pDNUxubmw2aXloM19tUmxyQ1NCY0gwUm1pSFZTcnJpTUlXZjl5Z2xWY3JxZlVn0gHuAUFVX3lxTE96QTM4VkIxSm9pclZiSkd4d19sanlIeDFlUUI1YkJDd3I0LU82VTVDUDItSm9IaXBtQmdZek1ZTFJnczc0a3lfME5UU2djR18tRkRqR2FWZ2JneDZGb2ItVVE5QmVxYWxXQzRscjc2VlNVWnJ2Wm12dUNCTGFqc2ZJRElYYmtITXp0a29Md09pVm9RSzhFTm1LYkdyLWpnZk9uRUk2RTJEclNuVkdxaDBYMnVLc1VXY09FOW42LTEza2lzaDYzakZRUXo1ZE8xS2xLY2o2ZUUxTnUwOXM1eWhLY01WckY5WE1ZaWVnRnc?oc=5",
-      "publishedAt": "2026-11-26T19:14:31+00:00",
-      "published": "2026-11-26T19:14:31+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUExwYy0wMWlFOHVLVkxkLUlJbFdKSm91eXl3eHo2SERvQnJxRXVmZzZRUk4xRkF4TTBYa3NXWW52WkFmVk00YW45NTFja1hNLUxHTHk4T3hOc1NFdWUzbm9UWk1aLVFoWC1zOEtJY3k1MzRQVENIU1FJYVc5M0E0UGgzR1pVcU10TVNSSnlUSTlRVkRjVGVsWG9zdjFGTGxqd0QxQmpHelJmNlg4d3hxZVlaeVVqVmhva2pDNUxubmw2aXloM19tUmxyQ1NCY0gwUm1pSFZTcnJpTUlXZjl5Z2xWY3JxZlVn0gHuAUFVX3lxTE96QTM4VkIxSm9pclZiSkd4d19sanlIeDFlUUI1YkJDd3I0LU82VTVDUDItSm9IaXBtQmdZek1ZTFJnczc0a3lfME5UU2djR18tRkRqR2FWZ2JneDZGb2ItVVE5QmVxYWxXQzRscjc2VlNVWnJ2Wm12dUNCTGFqc2ZJRElYYmtITXp0a29Md09pVm9RSzhFTm1LYkdyLWpnZk9uRUk2RTJEclNuVkdxaDBYMnVLc1VXY09FOW42LTEza2lzaDYzakZRUXo1ZE8xS2xLY2o2ZUUxTnUwOXM1eWhLY01WckY5WE1ZaWVnRnc?oc=5\" target=\"_blank\">Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
-      "source": "Neuquén Al Instante",
+      "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - mpfneuquen",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
+      "publishedAt": "2026-11-26T19:07:22+00:00",
+      "published": "2026-11-26T19:07:22+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5\" target=\"_blank\">Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mpfneuquen</font>",
+      "source": "mpfneuquen",
       "sourceType": "BUSCADOR / RESPALDO",
       "sourceUrl": "",
       "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\" Neuquén",
+      "query": "\"San Patricio del Chañar\"",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-29T09:15:11.817963+00:00",
-      "isNew": false,
-      "titleKey": "acuerdan penas condicionales dos hombres vender droga instante",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUExwYy0wMWlFOHVLVkxkLUlJbFdKSm91eXl3eHo2SERvQnJxRXVmZzZRUk4xRkF4TTBYa3NXWW52WkFmVk00YW45NTFja1hNLUxHTHk4T3hOc1NFdWUzbm9UWk1aLVFoWC1zOEtJY3k1MzRQVENIU1FJYVc5M0E0UGgzR1pVcU10TVNSSnlUSTlRVkRjVGVsWG9zdjFGTGxqd0QxQmpHelJmNlg4d3hxZVlaeVVqVmhva2pDNUxubmw2aXloM19tUmxyQ1NCY0gwUm1pSFZTcnJpTUlXZjl5Z2xWY3JxZlVn0gHuAUFVX3lxTE96QTM4VkIxSm9pclZiSkd4d19sanlIeDFlUUI1YkJDd3I0LU82VTVDUDItSm9IaXBtQmdZek1ZTFJnczc0a3lfME5UU2djR18tRkRqR2FWZ2JneDZGb2ItVVE5QmVxYWxXQzRscjc2VlNVWnJ2Wm12dUNCTGFqc2ZJRElYYmtITXp0a29Md09pVm9RSzhFTm1LYkdyLWpnZk9uRUk2RTJEclNuVkdxaDBYMnVLc1VXY09FOW42LTEza2lzaDYzakZRUXo1ZE8xS2xLY2o2ZUUxTnUwOXM1eWhLY01WckY5WE1ZaWVnRnc?oc=5",
+      "firstSeen": "2026-11-30T23:14:06.929233+00:00",
+      "isNew": true,
+      "titleKey": "acuerdan penas condicionales dos hombres vender droga mpfneuquen",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
       "sourcePriority": 3
     },
     {
@@ -5010,6 +4859,25 @@
       "isNew": false,
       "titleKey": "gobierno destino casi 000 millones bomberos voluntarios cuanto recibira cada cuartel minuto",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega - InfoMendoza",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
+      "publishedAt": "2026-11-26T03:03:46+00:00",
+      "published": "2026-11-26T03:03:46+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5\" target=\"_blank\">Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMendoza</font>",
+      "source": "InfoMendoza",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-11-29T09:15:11.817963+00:00",
+      "isNew": false,
+      "titleKey": "bodega familia schroeder presenta mariano diletti nuevo primer enologo bodega infomendoza",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5",
       "sourcePriority": 3
     },
     {
@@ -5254,7 +5122,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-11-30T09:39:50.624915+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "acusan concejal adjudicarse terreno fiscal instante",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFpFNEoyb0NLeU5vaVhQX3hDb1dpU3dJT3ZzeWNKYzlWSWpMaDh0MW1GcVBxY0pfd19NUTRsVHlHNUtaaDRZVS1XQklVZjd2cWtSVm15S21WU0xVNFFDQXNtSjh2N1JIVkJfa2xTc3JYS2FHMFIwTEhROUF0NWpQWWU1cXRzRk8waW5uWjNJbmEweFFPYXZfYmJ6RUIzai1peF9xRnk4MmNoR3I3SlE1d3hlUXFKOUpPVUgzYkM4azBzMnFaTHZQalp3UUpYWmhncDJadXRKdU9sMHMzT1lB0gHkAUFVX3lxTE9nYUJLUXo4SnFVUjdDMXlhbkRNanlJXzZMVUJvVFhxelN0QlNBUnFscXRJcC1zcXVEM1Y3bXZabDRKallieHFBQnBWa196SHRxcHlyekc3SFhaeVAwN0doUlkyMm1kRDg1Y0RTTlZvU1F1MTh2MkxhQ21WdEpVUldiVzQtWDRBUjRJYmdDOXdXdFZsVHZranI3YWJSTkRCLVhPb19WZ0s5ek9aSzg3WVVoVDJxdENTY2RNVVc0YnQ0LXBzdmxPRW5nLWtjbXRCRW02TnZnTmU3QUVoTEpzT09rUDIzNA?oc=5",
       "sourcePriority": 3
@@ -5486,30 +5354,11 @@
       "titleKey": "himno pero identidad chañarense digital",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVmZFJfSVBpRS1YTEtRSUl0eHVrY01UWThaRzNBM0RQTW5hVUlzcWJ1di05NHJfOExNSkdVdFpIUnVnOFhGRkI5U1luZlV5Rm84VHNQSTFQUzR5c210QnRXSEkxSDZQMjJNaXdoM0pkR2pGSTk5UXJWak9jcFRpTS1jOFZ5V3U2MF8xUjQ2OFptX24zUmdhZG9fYkNxOG9PcFFkSzJTLWhZbVhRTjA3UV90QUFYRGFfb1MtcnZ3?oc=5",
       "sourcePriority": 3
-    },
-    {
-      "title": "Licitarán la red de cloacas para 347 lotes en San Patricio del Chañar - NQN3",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMlg0UDI3b1lkT0FyXzNqTnhhbjNKaFFiOEhRVkxlVHNyNUNwdDhaMllhMDNteDJrMFpWRjlZR0xYbUJycUVqeEJrNUk1RWYxV1g4SklFcVpBWnR3Ukp3dmVpbUhrVWY4dnJzVGFEcGxUYjBFQUtleWNjM3IyeVRKdkZYWFA0T21PN21wUVhOaTlPZjNZSTBMbmQyR3kxRHVzak930gGaAUFVX3lxTE5BSENSVXRmOTEyS0lmeDhQSzJjVERjQWk4bHNMclA2YVE2R3NwVVJ4emZGeUdWTTFHRm1JcWxJZXZpX05NRnR4dDJpNE1Ec1czVnNHa3hDbG1YNFdjYU1yS1kweEJKWmtBOXJrRTl4c21wam5NMFFBUFZOQnYyTjRVTmJRZDlscFpqWUduU0VJVGp2WktCSzJ4LUE?oc=5",
-      "publishedAt": "2026-11-16T10:20:46+00:00",
-      "published": "2026-11-16T10:20:46+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOMlg0UDI3b1lkT0FyXzNqTnhhbjNKaFFiOEhRVkxlVHNyNUNwdDhaMllhMDNteDJrMFpWRjlZR0xYbUJycUVqeEJrNUk1RWYxV1g4SklFcVpBWnR3Ukp3dmVpbUhrVWY4dnJzVGFEcGxUYjBFQUtleWNjM3IyeVRKdkZYWFA0T21PN21wUVhOaTlPZjNZSTBMbmQyR3kxRHVzak930gGaAUFVX3lxTE5BSENSVXRmOTEyS0lmeDhQSzJjVERjQWk4bHNMclA2YVE2R3NwVVJ4emZGeUdWTTFHRm1JcWxJZXZpX05NRnR4dDJpNE1Ec1czVnNHa3hDbG1YNFdjYU1yS1kweEJKWmtBOXJrRTl4c21wam5NMFFBUFZOQnYyTjRVTmJRZDlscFpqWUduU0VJVGp2WktCSzJ4LUE?oc=5\" target=\"_blank\">Licitarán la red de cloacas para 347 lotes en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NQN3</font>",
-      "source": "NQN3",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-28T19:47:49.061202+00:00",
-      "isNew": false,
-      "titleKey": "licitaran red cloacas 347 lotes nqn3",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMlg0UDI3b1lkT0FyXzNqTnhhbjNKaFFiOEhRVkxlVHNyNUNwdDhaMllhMDNteDJrMFpWRjlZR0xYbUJycUVqeEJrNUk1RWYxV1g4SklFcVpBWnR3Ukp3dmVpbUhrVWY4dnJzVGFEcGxUYjBFQUtleWNjM3IyeVRKdkZYWFA0T21PN21wUVhOaTlPZjNZSTBMbmQyR3kxRHVzak930gGaAUFVX3lxTE5BSENSVXRmOTEyS0lmeDhQSzJjVERjQWk4bHNMclA2YVE2R3NwVVJ4emZGeUdWTTFHRm1JcWxJZXZpX05NRnR4dDJpNE1Ec1czVnNHa3hDbG1YNFdjYU1yS1kweEJKWmtBOXJrRTl4c21wam5NMFFBUFZOQnYyTjRVTmJRZDlscFpqWUduU0VJVGp2WktCSzJ4LUE?oc=5",
-      "sourcePriority": 3
     }
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-11-30T09:40:02.604560+00:00",
+    "generatedAt": "2026-11-30T23:14:17.416308+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -5536,7 +5385,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 15
+        "eventCount": 14
       },
       {
         "id": "rio-neuquen",
@@ -5745,7 +5594,7 @@
         "aliases": [
           "parque industrial"
         ],
-        "eventCount": 1
+        "eventCount": 0
       },
       {
         "id": "loteo-social",
@@ -6070,43 +5919,32 @@
         "relation": "COOCURRENCIA_TEXTUAL",
         "eventCount": 1,
         "evidence": "menciones de ambos nodos dentro del mismo hecho"
-      },
-      {
-        "from": "parque-industrial",
-        "to": "spc",
-        "relation": "COOCURRENCIA_TEXTUAL",
-        "eventCount": 1,
-        "evidence": "menciones de ambos nodos dentro del mismo hecho"
       }
     ],
     "eventNodes": {
       "CHA-605d8ca1701b": [
         "spc"
       ],
-      "CHA-2f2c9b9949e9": [
-        "spc",
-        "parque-industrial"
-      ],
       "CHA-049d42908ce0": [
+        "spc"
+      ],
+      "CHA-12286ff67d29": [
         "spc"
       ],
       "CHA-ae3c531b7157": [
         "spc"
       ],
-      "CHA-9ebfa8311ce2": [
-        "spc",
-        "bodegas"
-      ],
       "CHA-ec01375819d5": [
         "spc",
         "epet-26"
       ],
-      "CHA-90701bacae07": [
-        "spc"
-      ],
       "CHA-e56ca90dbc8a": [
         "spc",
         "bomberos"
+      ],
+      "CHA-9ebfa8311ce2": [
+        "spc",
+        "bodegas"
       ],
       "CHA-6c9744293869": [
         "spc"
@@ -6118,9 +5956,6 @@
         "spc"
       ],
       "CHA-8cc5c45b6b98": [
-        "spc"
-      ],
-      "CHA-12286ff67d29": [
         "spc"
       ],
       "CHA-04467c42cfdf": [
@@ -6144,18 +5979,18 @@
     },
     "stats": {
       "nodes": 46,
-      "activeNodes": 6,
-      "edges": 5,
-      "eventsLinked": 15,
+      "activeNodes": 5,
+      "edges": 4,
+      "eventsLinked": 13,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
-      "eventsWithSectors": 2,
+      "eventsWithSectors": 1,
       "levelActivity": {
         "localidad": 1,
         "microregion": 0,
         "corredor": 0,
         "microzona": 0,
-        "sector": 2,
+        "sector": 1,
         "barrio": 0,
         "institucion": 2,
         "servicio": 0,
@@ -6166,29 +6001,29 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-11-30T09:40:02.646408+00:00",
+    "updatedAt": "2026-11-30T23:14:17.452351+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 15,
-    "coverage": 38,
-    "coveragePerFact": 2.53,
-    "directAnchorFacts": 15,
+    "facts": 14,
+    "coverage": 36,
+    "coveragePerFact": 2.57,
+    "directAnchorFacts": 14,
     "directAnchorPct": 100.0,
-    "territorySpecificFacts": 4,
-    "territorySpecificPct": 26.7,
+    "territorySpecificFacts": 3,
+    "territorySpecificPct": 21.4,
     "averageSourcesPerFact": 1.93,
-    "activeTerritorialNodes": 6,
+    "activeTerritorialNodes": 5,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 3,
     "examplesAcceptedWithoutLocalEvidence": [
       {
-        "title": "Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega - InfoMendoza",
-        "source": "InfoMendoza",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5"
-      },
-      {
         "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
         "source": "Minuto Neuquén",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5"
+      },
+      {
+        "title": "Bodega Familia Schroeder presenta a Mariano Diletti, el nuevo primer enólogo de la bodega - InfoMendoza",
+        "source": "InfoMendoza",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzd4WlNjbDVjSlVpamNIelNKNk42dXpYRlEyRDlYcGlHMzczRXA5NVZkU3RYaEprSW5VQ1NYc2NMSVMzMFVLSkFzT3lNV3RMcURXdm9TSVQ5Y0lkSlNPYmtDQ2ZIUUdFT3pQYUNwS1lES1pTbTUzdGlHcXoxUWt6TXNaT0hGc2RrMnNKazMtWDA5MF93eHA2NXFyd0VJSkRDVi0yMmtGTFZHSXkxekxtMmxIWWlLdWNnU3RfUUFUVdIBxAFBVV95cUxQLXE5eG45akJLX3F0WFlYRXFWOVNJZkRDblFTNzRtZS1oUTlHdVdBRWY1WGlrMExBRWtmR2NUOGcybWJsRkdlNXdZM1d4MGVJV0NGWDFZLWx2YjBBR1ZISk42dGNQNW10VEFtZWdZX3FzNHJudlJMdUtTMnlKZUUwZlVMRVl6b2cwczNQR2dGRUtNcDk5NnExU2hJd1huQXhnLTE0MGUzZDlEdkJCWTNYSVBhZHpaMlp1bXNodktUMFMxZ3BE?oc=5"
       },
       {
         "title": "Añelo tendrá un nuevo Centro de Salud - Chañar Digital",
