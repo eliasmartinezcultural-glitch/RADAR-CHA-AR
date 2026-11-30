@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:08:04.036283+00:00",
+  "updatedAt": "2026-11-30T00:38:47.612530+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-11-29T18:07:45.237875+00:00",
+      "lastFetch": "2026-11-30T00:38:28.109204+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:HTTPError",
+        "RSS:ParseError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-11-29T18:07:46.238685+00:00",
+      "lastFetch": "2026-11-30T00:38:29.502398+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-11-29T18:07:47.953037+00:00",
+      "lastFetch": "2026-11-30T00:38:31.516452+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-11-29T18:07:48.329681+00:00",
+      "lastFetch": "2026-11-30T00:38:32.323707+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-11-29T18:07:49.449498+00:00",
+      "lastFetch": "2026-11-30T00:38:33.437009+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-11-29T18:07:50.351495+00:00",
+      "lastFetch": "2026-11-30T00:38:34.491704+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-11-29T18:07:51.272934+00:00",
+      "lastFetch": "2026-11-30T00:38:35.338833+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-11-29T18:07:51.475634+00:00",
+      "lastFetch": "2026-11-30T00:38:35.423095+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-11-29T18:07:53.516062+00:00",
+      "lastFetch": "2026-11-30T00:38:37.584707+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-11-29T18:07:53.828115+00:00",
+      "lastFetch": "2026-11-30T00:38:38.385382+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-11-29T18:07:54.318058+00:00",
+      "lastFetch": "2026-11-30T00:38:39.255134+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -709,13 +709,13 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 33,
-      "direct": 33
+      "hits": 34,
+      "direct": 34
     },
     {
       "term": "san patricio del chañar",
-      "hits": 24,
-      "direct": 24
+      "hits": 23,
+      "direct": 23
     },
     {
       "term": "epet 26",
@@ -975,13 +975,14 @@
         "source": "Alerta Digital",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
+        "accepted": 2,
+        "direct": 2,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": [
-          "EDUCACIÓN"
+          "EDUCACIÓN",
+          "SERVICIOS"
         ]
       },
       {
@@ -1228,8 +1229,8 @@
         "source": "MejorInformado.com",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 3,
-        "direct": 3,
+        "accepted": 4,
+        "direct": 4,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1325,8 +1326,8 @@
         "source": "Neuquén Al Instante",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 1,
+        "direct": 1,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1349,27 +1350,14 @@
         "source": "NoticiasNQN",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 4,
-        "direct": 4,
+        "accepted": 3,
+        "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": [
           "INSTITUCIONES",
           "SERVICIOS"
-        ]
-      },
-      {
-        "source": "Oficina Virtual ADUS / IPVU",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "INSTITUCIONES"
         ]
       },
       {
@@ -1461,6 +1449,19 @@
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": []
+      },
+      {
+        "source": "mpfneuquen",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
       }
     ],
     "matrix": [
@@ -1472,21 +1473,21 @@
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "san patricio del chañar",
           "el chañar",
+          "san patricio del chañar",
           "loteo social"
         ]
       },
       {
-        "source": "NoticiasNQN",
+        "source": "MejorInformado.com",
         "topic": "SERVICIOS",
         "accepted": 3,
         "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
+          "el chañar",
+          "san patricio del chañar"
         ]
       },
       {
@@ -1502,19 +1503,7 @@
         ]
       },
       {
-        "source": "MejorInformado.com",
-        "topic": "SERVICIOS",
-        "accepted": 2,
-        "direct": 2,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
-        ]
-      },
-      {
-        "source": "Neuquén Al Instante",
+        "source": "NoticiasNQN",
         "topic": "SERVICIOS",
         "accepted": 2,
         "direct": 2,
@@ -1549,6 +1538,18 @@
           "san patricio del chañar",
           "el chañar",
           "epet 26"
+        ]
+      },
+      {
+        "source": "Alerta Digital",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "el chañar",
+          "san patricio del chañar"
         ]
       },
       {
@@ -1702,6 +1703,18 @@
         ]
       },
       {
+        "source": "Neuquén Al Instante",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "el chañar",
+          "san patricio del chañar"
+        ]
+      },
+      {
         "source": "NoticiasNQN",
         "topic": "INSTITUCIONES",
         "accepted": 1,
@@ -1709,13 +1722,12 @@
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "el chañar",
-          "san patricio del chañar"
+          "el chañar"
         ]
       },
       {
-        "source": "Oficina Virtual ADUS / IPVU",
-        "topic": "INSTITUCIONES",
+        "source": "Patagonia Press",
+        "topic": "SERVICIOS",
         "accepted": 1,
         "direct": 1,
         "anchored": 0,
@@ -1726,7 +1738,7 @@
         ]
       },
       {
-        "source": "Patagonia Press",
+        "source": "mpfneuquen",
         "topic": "SERVICIOS",
         "accepted": 1,
         "direct": 1,
@@ -1741,8 +1753,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 20,
-        "directHits": 20,
+        "acceptedHits": 19,
+        "directHits": 19,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -2081,10 +2093,10 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 36,
-    "direct": 36,
+    "total": 37,
+    "direct": 37,
     "regional": 0,
-    "new": 1,
+    "new": 3,
     "sources": 20,
     "directSignals": 0,
     "localDirectSignals": 0,
@@ -2099,7 +2111,7 @@
       "forecastGustKmh": 28.0,
       "forecastWindDirection": "SO",
       "forecastTemperatureC": 35.0,
-      "retrievedAt": "2026-11-29T18:07:43.404291+00:00",
+      "retrievedAt": "2026-11-30T00:38:26.450207+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -2127,9 +2139,9 @@
       ],
       "currentProgrammedMaxM3s": 450,
       "currentProgrammedMinM3s": 420,
-      "programDate": "2026-11-30",
-      "tableDate": "2026-11-29",
-      "retrievedAt": "2026-11-29T18:07:43.404291+00:00",
+      "programDate": "2026-12-01",
+      "tableDate": "2026-11-30",
+      "retrievedAt": "2026-11-30T00:38:26.450207+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -2149,17 +2161,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-11-29T18:07:43.404291+00:00"
+    "updatedAt": "2026-11-30T00:38:26.450207+00:00"
   },
   "operational": {
-    "updatedAt": "2026-11-29T18:07:43.404291+00:00",
+    "updatedAt": "2026-11-30T00:38:26.450207+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-11-29T18:07:43.404291+00:00",
+      "retrievedAt": "2026-11-30T00:38:26.450207+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2171,7 +2183,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-11-29T18:07:43.404291+00:00",
+      "retrievedAt": "2026-11-30T00:38:26.450207+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2185,7 +2197,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-11-29T18:07:43.404291+00:00"
+      "retrievedAt": "2026-11-30T00:38:26.450207+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -2195,7 +2207,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-11-29T18:07:43.404291+00:00"
+      "retrievedAt": "2026-11-30T00:38:26.450207+00:00"
     },
     "sources": [
       {
@@ -2607,7 +2619,7 @@
       "label": "Conversación general",
       "signal": 16,
       "status": "cobertura editorial",
-      "freshnessHours": 19.7,
+      "freshnessHours": 0.5,
       "mode": "evidencia editorial",
       "evidenceCount": 16,
       "sourceContract": {
@@ -2687,7 +2699,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-11-29T18:07:43.404291+00:00",
+        "retrievedAt": "2026-11-30T00:38:26.450207+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2739,7 +2751,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-11-29T18:07:43.404291+00:00",
+        "retrievedAt": "2026-11-30T00:38:26.450207+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2839,7 +2851,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-11-29T18:07:43.404291+00:00"
+        "retrievedAt": "2026-11-30T00:38:26.450207+00:00"
       }
     },
     {
@@ -2889,7 +2901,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-11-29T18:07:43.404291+00:00"
+        "retrievedAt": "2026-11-30T00:38:26.450207+00:00"
       }
     },
     {
@@ -2897,7 +2909,7 @@
       "label": "Servicios e infraestructura",
       "signal": 1,
       "status": "evidencia de servicio",
-      "freshnessHours": 103.9,
+      "freshnessHours": 110.5,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2937,7 +2949,7 @@
       "label": "Salud",
       "signal": 1,
       "status": "evidencia sanitaria",
-      "freshnessHours": 212.0,
+      "freshnessHours": 218.5,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2977,7 +2989,7 @@
       "label": "Educación",
       "signal": 1,
       "status": "evidencia educativa",
-      "freshnessHours": 126.7,
+      "freshnessHours": 133.2,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -3017,7 +3029,7 @@
       "label": "Producción rural",
       "signal": 2,
       "status": "evidencia productiva",
-      "freshnessHours": 49.2,
+      "freshnessHours": 55.7,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -3057,7 +3069,7 @@
       "label": "Seguridad / emergencias",
       "signal": 1,
       "status": "cobertura de emergencia",
-      "freshnessHours": 75.6,
+      "freshnessHours": 82.2,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -3097,7 +3109,7 @@
       "label": "Territorio / microzonas",
       "signal": 1,
       "status": "hecho territorial",
-      "freshnessHours": 444.1,
+      "freshnessHours": 450.6,
       "mode": "evidencia territorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -3154,11 +3166,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-11-29T18:07:45.237875+00:00",
+        "lastFetch": "2026-11-30T00:38:28.109204+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:HTTPError",
+          "RSS:ParseError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -3170,7 +3182,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-11-29T18:07:46.238685+00:00",
+        "lastFetch": "2026-11-30T00:38:29.502398+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3185,7 +3197,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-11-29T18:07:47.953037+00:00",
+        "lastFetch": "2026-11-30T00:38:31.516452+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3200,7 +3212,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-11-29T18:07:48.329681+00:00",
+        "lastFetch": "2026-11-30T00:38:32.323707+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3216,7 +3228,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-11-29T18:07:49.449498+00:00",
+        "lastFetch": "2026-11-30T00:38:33.437009+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3233,7 +3245,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-11-29T18:07:50.351495+00:00",
+        "lastFetch": "2026-11-30T00:38:34.491704+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3248,7 +3260,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-11-29T18:07:51.272934+00:00",
+        "lastFetch": "2026-11-30T00:38:35.338833+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3263,7 +3275,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-11-29T18:07:51.475634+00:00",
+        "lastFetch": "2026-11-30T00:38:35.423095+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3279,7 +3291,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-11-29T18:07:53.516062+00:00",
+        "lastFetch": "2026-11-30T00:38:37.584707+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3294,7 +3306,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-11-29T18:07:53.828115+00:00",
+        "lastFetch": "2026-11-30T00:38:38.385382+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3310,7 +3322,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-11-29T18:07:54.318058+00:00",
+        "lastFetch": "2026-11-30T00:38:39.255134+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3329,29 +3341,48 @@
   "events": [
     {
       "eventId": "CHA-605d8ca1701b",
-      "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
-      "publishedAt": "2026-11-28T22:26:12+00:00",
+      "title": "Dos allanamientos en El Chañar: secuestraron una moto sin patente y demoraron a un hombre - MejorInformado.com",
+      "publishedAt": "2026-11-30T00:06:18+00:00",
       "firstSeen": "2026-11-27T02:04:50.417993+00:00",
-      "lastSeen": "2026-11-28T22:26:12+00:00",
+      "lastSeen": "2026-11-30T00:06:18+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 87,
-      "coverage": 3,
+      "movement": 100,
+      "coverage": 4,
       "sourceCount": 3,
       "directSourceCount": 0,
       "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar"
+        "el chañar",
+        "san patricio del chañar"
       ],
       "sources": [
         "MejorInformado.com",
         "NoticiasNQN",
         "Chañar Digital"
       ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlVsc0g5SURyZ0ZLZDVsU3NKTzQtaV85T1FvVFpvZWkxTVNxOGZkcUFncVl1VlNfWlJ5WEp1Z2NIcWJEdUc3QVFlb1VxZ3ItRkk3YVJCX0hOeXZCZUZ1ZHR5cVpkS0ZCUzRmTFVVLTBSWnhxTThOTjg0d2ROVmdzY3RBU1FPSWRyQWhzaU4ySmV4eDZqQXRMNjUyeGtoVEtUd1hoV21lbkd3TldMTDluMXhUSzZXTEpH0gG4AUFVX3lxTE5OVWxzSDlJRHJnRktkNWxTc0pPNC1pXzlPUW9UWm9laTFNU3E4ZmRxQWdxWXVWU19aUnlYSnVnY0hxYkR1RzdBUWVvVXFnci1GSTdhUkJfSE55dkJlRnVkdHlxWmRLRkJTNGZMVVUtMFJaeHFNOE5OODR3ZE5WZ3NjdEFTUU9JZHJBaHNpTjJKZXh4NmpBdEw2NTJ4a2hUS1R3WGhXbWVuR3dOV0xMOW4xeFRLNldMSkc?oc=5",
       "items": [
+        {
+          "title": "Dos allanamientos en El Chañar: secuestraron una moto sin patente y demoraron a un hombre - MejorInformado.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlVsc0g5SURyZ0ZLZDVsU3NKTzQtaV85T1FvVFpvZWkxTVNxOGZkcUFncVl1VlNfWlJ5WEp1Z2NIcWJEdUc3QVFlb1VxZ3ItRkk3YVJCX0hOeXZCZUZ1ZHR5cVpkS0ZCUzRmTFVVLTBSWnhxTThOTjg0d2ROVmdzY3RBU1FPSWRyQWhzaU4ySmV4eDZqQXRMNjUyeGtoVEtUd1hoV21lbkd3TldMTDluMXhUSzZXTEpH0gG4AUFVX3lxTE5OVWxzSDlJRHJnRktkNWxTc0pPNC1pXzlPUW9UWm9laTFNU3E4ZmRxQWdxWXVWU19aUnlYSnVnY0hxYkR1RzdBUWVvVXFnci1GSTdhUkJfSE55dkJlRnVkdHlxWmRLRkJTNGZMVVUtMFJaeHFNOE5OODR3ZE5WZ3NjdEFTUU9JZHJBaHNpTjJKZXh4NmpBdEw2NTJ4a2hUS1R3WGhXbWVuR3dOV0xMOW4xeFRLNldMSkc?oc=5",
+          "publishedAt": "2026-11-30T00:06:18+00:00",
+          "published": "2026-11-30T00:06:18+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlVsc0g5SURyZ0ZLZDVsU3NKTzQtaV85T1FvVFpvZWkxTVNxOGZkcUFncVl1VlNfWlJ5WEp1Z2NIcWJEdUc3QVFlb1VxZ3ItRkk3YVJCX0hOeXZCZUZ1ZHR5cVpkS0ZCUzRmTFVVLTBSWnhxTThOTjg0d2ROVmdzY3RBU1FPSWRyQWhzaU4ySmV4eDZqQXRMNjUyeGtoVEtUd1hoV21lbkd3TldMTDluMXhUSzZXTEpH0gG4AUFVX3lxTE5OVWxzSDlJRHJnRktkNWxTc0pPNC1pXzlPUW9UWm9laTFNU3E4ZmRxQWdxWXVWU19aUnlYSnVnY0hxYkR1RzdBUWVvVXFnci1GSTdhUkJfSE55dkJlRnVkdHlxWmRLRkJTNGZMVVUtMFJaeHFNOE5OODR3ZE5WZ3NjdEFTUU9JZHJBaHNpTjJKZXh4NmpBdEw2NTJ4a2hUS1R3WGhXbWVuR3dOV0xMOW4xeFRLNldMSkc?oc=5\" target=\"_blank\">Dos allanamientos en El Chañar: secuestraron una moto sin patente y demoraron a un hombre</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+          "source": "MejorInformado.com",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-11-30T00:38:47.612530+00:00",
+          "isNew": true,
+          "titleKey": "dos allanamientos secuestraron moto sin patente demoraron hombre mejorinformado com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlVsc0g5SURyZ0ZLZDVsU3NKTzQtaV85T1FvVFpvZWkxTVNxOGZkcUFncVl1VlNfWlJ5WEp1Z2NIcWJEdUc3QVFlb1VxZ3ItRkk3YVJCX0hOeXZCZUZ1ZHR5cVpkS0ZCUzRmTFVVLTBSWnhxTThOTjg0d2ROVmdzY3RBU1FPSWRyQWhzaU4ySmV4eDZqQXRMNjUyeGtoVEtUd1hoV21lbkd3TldMTDluMXhUSzZXTEpH0gG4AUFVX3lxTE5OVWxzSDlJRHJnRktkNWxTc0pPNC1pXzlPUW9UWm9laTFNU3E4ZmRxQWdxWXVWU19aUnlYSnVnY0hxYkR1RzdBUWVvVXFnci1GSTdhUkJfSE55dkJlRnVkdHlxWmRLRkJTNGZMVVUtMFJaeHFNOE5OODR3ZE5WZ3NjdEFTUU9JZHJBaHNpTjJKZXh4NmpBdEw2NTJ4a2hUS1R3WGhXbWVuR3dOV0xMOW4xeFRLNldMSkc?oc=5",
+          "sourcePriority": 3
+        },
         {
           "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
@@ -3411,7 +3442,7 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": -3,
+      "movementDelta": 13,
       "previousCoverage": 3,
       "newSources": [],
       "sourceDiversity": 3,
@@ -3456,7 +3487,7 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 55,
-      "coverage": 15,
+      "coverage": 16,
       "sourceCount": 8,
       "directSourceCount": 0,
       "territorialAnchors": [
@@ -3467,11 +3498,11 @@
         "Patagonia Press",
         "Chañar Digital",
         "La Tecla Patagonia",
-        "Neuquén Al Instante",
         "HolaSalta Noticias",
         "Diario Neuquino",
-        "NoticiasNQN",
-        "Infobae"
+        "mpfneuquen",
+        "Infobae",
+        "Alerta Digital"
       ],
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQVFscFZQaHBlU2NGbVRRZ1dwVlRlbGlka0dINVYxSHFvZlN5RlhwbGNYY2dnVEdIcUVndTJqMVFyTGJrX2hpeDhjOFJqamhhbnVIcFlZTEl6X0ZBNzAta1dQSDVmcEE3dVFHSGZkVFBMdUROeGZQTmpSNXZpSEJ6dGVzN1hiWDU2YS02dWF2WU9XbnJzLTF1MVVOWU9oSjE3UGRfakpHZERFVlY5NFFEZzFLY2tReW4xYng4b1ExRDJTUm1tQWVqdkFDWE5pTDJkX2QzeXcwbGM?oc=5",
       "items": [
@@ -3533,25 +3564,6 @@
           "sourcePriority": 3
         },
         {
-          "title": "Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - Neuquén Al Instante",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFpFNEoyb0NLeU5vaVhQX3hDb1dpU3dJT3ZzeWNKYzlWSWpMaDh0MW1GcVBxY0pfd19NUTRsVHlHNUtaaDRZVS1XQklVZjd2cWtSVm15S21WU0xVNFFDQXNtSjh2N1JIVkJfa2xTc3JYS2FHMFIwTEhROUF0NWpQWWU1cXRzRk8waW5uWjNJbmEweFFPYXZfYmJ6RUIzai1peF9xRnk4MmNoR3I3SlE1d3hlUXFKOUpPVUgzYkM4azBzMnFaTHZQalp3UUpYWmhncDJadXRKdU9sMHMzT1lB0gHkAUFVX3lxTE9nYUJLUXo4SnFVUjdDMXlhbkRNanlJXzZMVUJvVFhxelN0QlNBUnFscXRJcC1zcXVEM1Y3bXZabDRKallieHFBQnBWa196SHRxcHlyekc3SFhaeVAwN0doUlkyMm1kRDg1Y0RTTlZvU1F1MTh2MkxhQ21WdEpVUldiVzQtWDRBUjRJYmdDOXdXdFZsVHZranI3YWJSTkRCLVhPb19WZ0s5ek9aSzg3WVVoVDJxdENTY2RNVVc0YnQ0LXBzdmxPRW5nLWtjbXRCRW02TnZnTmU3QUVoTEpzT09rUDIzNA?oc=5",
-          "publishedAt": "2026-11-18T08:00:00+00:00",
-          "published": "2026-11-18T08:00:00+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFpFNEoyb0NLeU5vaVhQX3hDb1dpU3dJT3ZzeWNKYzlWSWpMaDh0MW1GcVBxY0pfd19NUTRsVHlHNUtaaDRZVS1XQklVZjd2cWtSVm15S21WU0xVNFFDQXNtSjh2N1JIVkJfa2xTc3JYS2FHMFIwTEhROUF0NWpQWWU1cXRzRk8waW5uWjNJbmEweFFPYXZfYmJ6RUIzai1peF9xRnk4MmNoR3I3SlE1d3hlUXFKOUpPVUgzYkM4azBzMnFaTHZQalp3UUpYWmhncDJadXRKdU9sMHMzT1lB0gHkAUFVX3lxTE9nYUJLUXo4SnFVUjdDMXlhbkRNanlJXzZMVUJvVFhxelN0QlNBUnFscXRJcC1zcXVEM1Y3bXZabDRKallieHFBQnBWa196SHRxcHlyekc3SFhaeVAwN0doUlkyMm1kRDg1Y0RTTlZvU1F1MTh2MkxhQ21WdEpVUldiVzQtWDRBUjRJYmdDOXdXdFZsVHZranI3YWJSTkRCLVhPb19WZ0s5ek9aSzg3WVVoVDJxdENTY2RNVVc0YnQ0LXBzdmxPRW5nLWtjbXRCRW02TnZnTmU3QUVoTEpzT09rUDIzNA?oc=5\" target=\"_blank\">Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
-          "source": "Neuquén Al Instante",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\" Neuquén",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-29T18:08:04.036283+00:00",
-          "isNew": true,
-          "titleKey": "acusan concejal adjudicarse terreno fiscal instante",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFpFNEoyb0NLeU5vaVhQX3hDb1dpU3dJT3ZzeWNKYzlWSWpMaDh0MW1GcVBxY0pfd19NUTRsVHlHNUtaaDRZVS1XQklVZjd2cWtSVm15S21WU0xVNFFDQXNtSjh2N1JIVkJfa2xTc3JYS2FHMFIwTEhROUF0NWpQWWU1cXRzRk8waW5uWjNJbmEweFFPYXZfYmJ6RUIzai1peF9xRnk4MmNoR3I3SlE1d3hlUXFKOUpPVUgzYkM4azBzMnFaTHZQalp3UUpYWmhncDJadXRKdU9sMHMzT1lB0gHkAUFVX3lxTE9nYUJLUXo4SnFVUjdDMXlhbkRNanlJXzZMVUJvVFhxelN0QlNBUnFscXRJcC1zcXVEM1Y3bXZabDRKallieHFBQnBWa196SHRxcHlyekc3SFhaeVAwN0doUlkyMm1kRDg1Y0RTTlZvU1F1MTh2MkxhQ21WdEpVUldiVzQtWDRBUjRJYmdDOXdXdFZsVHZranI3YWJSTkRCLVhPb19WZ0s5ek9aSzg3WVVoVDJxdENTY2RNVVc0YnQ0LXBzdmxPRW5nLWtjbXRCRW02TnZnTmU3QUVoTEpzT09rUDIzNA?oc=5",
-          "sourcePriority": 3
-        },
-        {
           "title": "Imputaron a una concejal por adjudicarse un lote fiscal en San Patricio del Chañar - HolaSalta Noticias",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3Ezbk9Xcy1GRkJ3RXA4b1F3NmZfQzlNaGVWamF1Q0tBNWU2TU05RWJYeEUyU0lRSmVEb25lc2F1VUtqOHppN29VY3RYMmZXRDJjWENwWV84b2ZMVUJJb3ZCMS1jX0JtV0RyQmdDc1ZQQnVGMVptMk9KZ2huVDF6TTdaRUZPaEpfMW00a2JUcGZOUVM2Y2trRGhzWFBEbHRTU0JyVXhyR3c1Wm5WV3FR?oc=5",
           "publishedAt": "2026-11-18T07:15:17+00:00",
@@ -3590,22 +3602,22 @@
           "sourcePriority": 3
         },
         {
-          "title": "Imputaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - NoticiasNQN",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5",
-          "publishedAt": "2026-11-17T15:54:45+00:00",
-          "published": "2026-11-17T15:54:45+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5\" target=\"_blank\">Imputaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NoticiasNQN</font>",
-          "source": "NoticiasNQN",
+          "title": "Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - mpfneuquen",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS0txUkFaeDF3OU1GTGZocUFiMldMZHFwLWdsalBvT1p5T29xbTA1cDZNc0FNOWlwelZvaVlZNmVYa09zNXNMeHdiLV9QeWZ4TjhpdUx2N3NubE85U3NzUktDQVI1MWR5UkpHMko3R1FoZ19Ub3VnajBQRmM0RVJSWlluVFRCbk12NFBMSTBLUVpXTVh1ekZCM21rTi1MRGRqaTlqZzF2NU1Hcl94a2Nrc2tYN1JVaWtMd1A3Wm5ZZlFtUHVNRW53UEhQUU9ZeWtKTjBaZlhDdWdvU0prTnpnT2RqS3JYcUtyLU02NG1YcEJ0eVVWQm1UY3Y1OA?oc=5",
+          "publishedAt": "2026-11-17T17:48:56+00:00",
+          "published": "2026-11-17T17:48:56+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS0txUkFaeDF3OU1GTGZocUFiMldMZHFwLWdsalBvT1p5T29xbTA1cDZNc0FNOWlwelZvaVlZNmVYa09zNXNMeHdiLV9QeWZ4TjhpdUx2N3NubE85U3NzUktDQVI1MWR5UkpHMko3R1FoZ19Ub3VnajBQRmM0RVJSWlluVFRCbk12NFBMSTBLUVpXTVh1ekZCM21rTi1MRGRqaTlqZzF2NU1Hcl94a2Nrc2tYN1JVaWtMd1A3Wm5ZZlFtUHVNRW53UEhQUU9ZeWtKTjBaZlhDdWdvU0prTnpnT2RqS3JYcUtyLU02NG1YcEJ0eVVWQm1UY3Y1OA?oc=5\" target=\"_blank\">Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mpfneuquen</font>",
+          "source": "mpfneuquen",
           "sourceType": "BUSCADOR / RESPALDO",
           "sourceUrl": "",
           "collection": "BUSCADOR",
           "query": "\"San Patricio del Chañar\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-29T09:15:11.817963+00:00",
-          "isNew": false,
-          "titleKey": "imputaron concejal adjudicarse terreno fiscal noticiasnqn",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5",
+          "firstSeen": "2026-11-30T00:38:47.612530+00:00",
+          "isNew": true,
+          "titleKey": "acusan concejal adjudicarse terreno fiscal mpfneuquen",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS0txUkFaeDF3OU1GTGZocUFiMldMZHFwLWdsalBvT1p5T29xbTA1cDZNc0FNOWlwelZvaVlZNmVYa09zNXNMeHdiLV9QeWZ4TjhpdUx2N3NubE85U3NzUktDQVI1MWR5UkpHMko3R1FoZ19Ub3VnajBQRmM0RVJSWlluVFRCbk12NFBMSTBLUVpXTVh1ekZCM21rTi1MRGRqaTlqZzF2NU1Hcl94a2Nrc2tYN1JVaWtMd1A3Wm5ZZlFtUHVNRW53UEhQUU9ZeWtKTjBaZlhDdWdvU0prTnpnT2RqS3JYcUtyLU02NG1YcEJ0eVVWQm1UY3Y1OA?oc=5",
           "sourcePriority": 3
         },
         {
@@ -3626,6 +3638,25 @@
           "titleKey": "imputaron concejal haberse adjudicado lote fiscal infobae",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEwyMzRiUlFwTEc5NENDOXdvSXplOHFHbk5YOVRUeUo4Q3JRdlM3aTV6VURoY2tfNjNOQ3pIbHUxbmRNVTd4R0FFeVZIaUVmWUc3Wlo1MlNHeXBKTTdlWW1SZTkyRUdINVBNcW82bHAzd3BSVlRDbzRYMjI2b3l2NHZ2ZFNrcHZzLWVVYmQ0OExRMVRNQ1ZTWGVuMGFTQjZvaEdnN2ZCV2FkUUJzZ2NPTWVzb0lrd05Ya3dNM0dkSmNiYjJCVzh4SUFzeS1RYmtvMTJRRml0XzZrdGIxMHfSAfgBQVVfeXFMT0Q1MHFvYW0xVHNDZlNyZWNPQ2FPQXE0bXdzM3lOcWlkblh2S1kxZ1dWcHNIbVVjRjU2VVp4Mkd2ZjVCd21nV3E1Vm5FeFJlamhaQzd4X3hQSjB5NndHY0JHMlJGZmxLY2lJUkF2SG5hOUVYd0FpTzdOSmVaRVh6ZEoyMVUtU0oxWUpRRlhVZGlvMWpQUFNuX1JKSC1BYWxtc3hzNnFNWXlUa0VVRC1NQXRJTklISE1SM3dXWWlJME1oOEc0ODl4R3F3RUhxdWZ5a0stTDlDb0JXSDg5U0Y5UXF0TGdad3dpcWNrYklqTmp5c0FIaE5RdUE?oc=5",
           "sourcePriority": 3
+        },
+        {
+          "title": "San Patricio del Chañar: imputaron a una concejal que habría votado a favor de adjudicarse un terreno fiscal - Alerta Digital",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVUZ5djRsZW5wTGxvLWxBWER1Q0gzYzd6VUNsY2tMSUd0RmxsXzdZclh5VHVNN3NXZVBnY3JXRWpnbDg3LWEwZGxkUTNleUVheGIwM1dwYkV1d29Wekk2WmRwcWJvaHAwODEybE8xbmlOYVpDWG03bERuY2R4Z29sbGhFeEhwMXJ2Y3pSMGsyaE5zRmFqSDFYSUliOEJFX0lLS3pCTnpFNWRSQnl1eUdKSDV4cWVZUmRGM1ZGTWR0UzY3QzIyTjc4b201LWVXTzBoeFBYZWtUYlZEcUZrajhSYnAzYW10dUQyOUV0OTh0QXdzOS1DU2fSAfsBQVVfeXFMUG5ELWc0aDZ0OVk4YWlvVXdXMnJhaVAxWGxVUmRGMm92ZEttMTRlV2JTQ08zZVBleHhtSnk5WDRBZFNDR2laRG93OXdJbjBINk1aUFpLd1NYOGxxQVpFd1Q2T1RfUGtBSWM2NXN5SmZHVmtHZlgwaGsyLXVuQ2dOcnRoNW1yZWhOY0J4MUY1NVRmX3QxZTZOTlItRDN6ak5qU2N4bXJvNG4xLTRqQ0xEVG5HdUJTY1Y0RU9YTktkREJvc213WnBNTl91MDJJY3R0ZUcwM3R1UDItRzhpMjc5alJSLWRISndTRFd3a3R1TUhWbkVBR2djclRkSlU?oc=5",
+          "publishedAt": "2026-11-17T08:00:00+00:00",
+          "published": "2026-11-17T08:00:00+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVUZ5djRsZW5wTGxvLWxBWER1Q0gzYzd6VUNsY2tMSUd0RmxsXzdZclh5VHVNN3NXZVBnY3JXRWpnbDg3LWEwZGxkUTNleUVheGIwM1dwYkV1d29Wekk2WmRwcWJvaHAwODEybE8xbmlOYVpDWG03bERuY2R4Z29sbGhFeEhwMXJ2Y3pSMGsyaE5zRmFqSDFYSUliOEJFX0lLS3pCTnpFNWRSQnl1eUdKSDV4cWVZUmRGM1ZGTWR0UzY3QzIyTjc4b201LWVXTzBoeFBYZWtUYlZEcUZrajhSYnAzYW10dUQyOUV0OTh0QXdzOS1DU2fSAfsBQVVfeXFMUG5ELWc0aDZ0OVk4YWlvVXdXMnJhaVAxWGxVUmRGMm92ZEttMTRlV2JTQ08zZVBleHhtSnk5WDRBZFNDR2laRG93OXdJbjBINk1aUFpLd1NYOGxxQVpFd1Q2T1RfUGtBSWM2NXN5SmZHVmtHZlgwaGsyLXVuQ2dOcnRoNW1yZWhOY0J4MUY1NVRmX3QxZTZOTlItRDN6ak5qU2N4bXJvNG4xLTRqQ0xEVG5HdUJTY1Y0RU9YTktkREJvc213WnBNTl91MDJJY3R0ZUcwM3R1UDItRzhpMjc5alJSLWRISndTRFd3a3R1TUhWbkVBR2djclRkSlU?oc=5\" target=\"_blank\">San Patricio del Chañar: imputaron a una concejal que habría votado a favor de adjudicarse un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alerta Digital</font>",
+          "source": "Alerta Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-11-24T01:34:05.122135+00:00",
+          "isNew": false,
+          "titleKey": "imputaron concejal habria votado favor adjudicarse terreno fiscal alerta digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVUZ5djRsZW5wTGxvLWxBWER1Q0gzYzd6VUNsY2tMSUd0RmxsXzdZclh5VHVNN3NXZVBnY3JXRWpnbDg3LWEwZGxkUTNleUVheGIwM1dwYkV1d29Wekk2WmRwcWJvaHAwODEybE8xbmlOYVpDWG03bERuY2R4Z29sbGhFeEhwMXJ2Y3pSMGsyaE5zRmFqSDFYSUliOEJFX0lLS3pCTnpFNWRSQnl1eUdKSDV4cWVZUmRGM1ZGTWR0UzY3QzIyTjc4b201LWVXTzBoeFBYZWtUYlZEcUZrajhSYnAzYW10dUQyOUV0OTh0QXdzOS1DU2fSAfsBQVVfeXFMUG5ELWc0aDZ0OVk4YWlvVXdXMnJhaVAxWGxVUmRGMm92ZEttMTRlV2JTQ08zZVBleHhtSnk5WDRBZFNDR2laRG93OXdJbjBINk1aUFpLd1NYOGxxQVpFd1Q2T1RfUGtBSWM2NXN5SmZHVmtHZlgwaGsyLXVuQ2dOcnRoNW1yZWhOY0J4MUY1NVRmX3QxZTZOTlItRDN6ak5qU2N4bXJvNG4xLTRqQ0xEVG5HdUJTY1Y0RU9YTktkREJvc213WnBNTl91MDJJY3R0ZUcwM3R1UDItRzhpMjc5alJSLWRISndTRFd3a3R1TUhWbkVBR2djclRkSlU?oc=5",
+          "sourcePriority": 3
         }
       ],
       "lifecycle": "ACTIVO",
@@ -3634,12 +3665,12 @@
       "newSources": [
         "Patagonia Press",
         "La Tecla Patagonia",
-        "Neuquén Al Instante",
         "HolaSalta Noticias",
         "Diario Neuquino",
-        "NoticiasNQN",
+        "mpfneuquen",
         "Infobae",
-        "Alerta Digital"
+        "Alerta Digital",
+        "NoticiasNQN"
       ],
       "sourceDiversity": 8,
       "memoryMatched": true,
@@ -3682,7 +3713,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "CULTURA / TURISMO",
-      "movement": 54,
+      "movement": 52,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3714,7 +3745,7 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "EMERGENTE",
+      "lifecycle": "SOSTENIDO",
       "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
@@ -3759,7 +3790,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 48,
+      "movement": 46,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3844,7 +3875,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "EDUCACIÓN",
-      "movement": 43,
+      "movement": 41,
       "coverage": 2,
       "sourceCount": 2,
       "directSourceCount": 0,
@@ -3951,7 +3982,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 42,
+      "movement": 40,
       "coverage": 3,
       "sourceCount": 3,
       "directSourceCount": 0,
@@ -4025,10 +4056,9 @@
         }
       ],
       "lifecycle": "SOSTENIDO",
-      "movementDelta": -3,
+      "movementDelta": -2,
       "previousCoverage": 3,
       "newSources": [
-        "Neuquén Al Instante",
         "MejorInformado.com"
       ],
       "sourceDiversity": 3,
@@ -4072,7 +4102,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 41,
+      "movement": 39,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -4157,7 +4187,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "DEPORTE",
-      "movement": 33,
+      "movement": 31,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -4189,7 +4219,7 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "RECIENTE",
+      "lifecycle": "EN DESCENSO",
       "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
@@ -4234,7 +4264,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 27,
+      "movement": 25,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -4540,8 +4570,8 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": -16,
-      "previousCoverage": 3,
+      "movementDelta": 0,
+      "previousCoverage": 2,
       "newSources": [
         "Diario Río Negro",
         "Chañar Digital",
@@ -4589,16 +4619,14 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "INSTITUCIONES",
       "movement": 16,
-      "coverage": 2,
-      "sourceCount": 2,
+      "coverage": 1,
+      "sourceCount": 1,
       "directSourceCount": 0,
       "territorialAnchors": [
-        "el chañar",
-        "san patricio del chañar"
+        "el chañar"
       ],
       "sources": [
-        "NoticiasNQN",
-        "Oficina Virtual ADUS / IPVU"
+        "NoticiasNQN"
       ],
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaFVRQlJwZWs1TjlCYnVlS1Jobk5obkt3a3U0THpsZ2Z5dkd6VEZEWVRiUjVaRGdhUzRpNlJIM0hwUGZHMWVYUjI3YUJvbURRc3FKMVRnNlpfekRobjg1OE5oRHpTVVdEVmJlSk44SnpUaWpZNmRyNUZwQVhkOU1aSEx2Zi1qQURUMFRodVktdkhkVzVfLXdDM0ZEU0Y1UDhTV1MxVThMa2NxOV9ILUd2UEVRUFhHQTlZUC12bmxNTDQ2ZXYxRXJXbnI4ekhYRjVJWkhiQ0RwYkU1RWZxaW9pblgzbEpRQdIB6wFBVV95cUxONGlkbjNPVUlzUWw3MWJaa1RnS0Qxd0w5OU1SQ085TFlTTXRmLThmbk8xVkhWOTNPdXhIYjJSd2pKcnRGcUJlZHNMT0lxd3FqU1JkOEVpNHoyVk1kcmoyRnVOY0hQNU1FTUVuN0tWRzdONms1c2YxdUJTRVJaTy1najM4a1JpbEhjN2ZmWjdVVHNneW9ZOFl2MHNXazMyemRWNVItYzhhS3ZFbnpYNG9uNXAyaEg1aTdXLWl5RU9uYXJnRXN2Y0p5Vmczc0s5d3Q0Um9wVEVQbjltajBpLW9aWldGd0g5QWdMRXVv?oc=5",
       "items": [
@@ -4620,35 +4648,15 @@
           "titleKey": "silvana cerda busca convertirse primera mujer conducir municipalidad noticiasnqn",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaFVRQlJwZWs1TjlCYnVlS1Jobk5obkt3a3U0THpsZ2Z5dkd6VEZEWVRiUjVaRGdhUzRpNlJIM0hwUGZHMWVYUjI3YUJvbURRc3FKMVRnNlpfekRobjg1OE5oRHpTVVdEVmJlSk44SnpUaWpZNmRyNUZwQVhkOU1aSEx2Zi1qQURUMFRodVktdkhkVzVfLXdDM0ZEU0Y1UDhTV1MxVThMa2NxOV9ILUd2UEVRUFhHQTlZUC12bmxNTDQ2ZXYxRXJXbnI4ekhYRjVJWkhiQ0RwYkU1RWZxaW9pblgzbEpRQdIB6wFBVV95cUxONGlkbjNPVUlzUWw3MWJaa1RnS0Qxd0w5OU1SQ085TFlTTXRmLThmbk8xVkhWOTNPdXhIYjJSd2pKcnRGcUJlZHNMT0lxd3FqU1JkOEVpNHoyVk1kcmoyRnVOY0hQNU1FTUVuN0tWRzdONms1c2YxdUJTRVJaTy1najM4a1JpbEhjN2ZmWjdVVHNneW9ZOFl2MHNXazMyemRWNVItYzhhS3ZFbnpYNG9uNXAyaEg1aTdXLWl5RU9uYXJnRXN2Y0p5Vmczc0s5d3Q0Um9wVEVQbjltajBpLW9aWldGd0g5QWdMRXVv?oc=5",
           "sourcePriority": 3
-        },
-        {
-          "title": "LICITACION PUBLICA Nº11/26 - \"RED DE CLOACAS PARA 347 LOTES EN SAN PATRICIO DEL CHAÑAR\" - Oficina Virtual ADUS / IPVU",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wSVo0YXNfbjV1UFdRVzZDdjh4Vkl4WEhpUUx6Q3BYMURLQlNvVm9xUWhaWW03dDBweDRLV1gtSDJ3TnF1U1Rpd0pDRW8tZWozTi1CWDNsaUd0R0V2MExWOTNQX3NDWlpseFVaLVAyWHY?oc=5",
-          "publishedAt": "2026-11-15T21:30:29+00:00",
-          "published": "2026-11-15T21:30:29+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1wSVo0YXNfbjV1UFdRVzZDdjh4Vkl4WEhpUUx6Q3BYMURLQlNvVm9xUWhaWW03dDBweDRLV1gtSDJ3TnF1U1Rpd0pDRW8tZWozTi1CWDNsaUd0R0V2MExWOTNQX3NDWlpseFVaLVAyWHY?oc=5\" target=\"_blank\">LICITACION PUBLICA Nº11/26 - \"RED DE CLOACAS PARA 347 LOTES EN SAN PATRICIO DEL CHAÑAR\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Oficina Virtual ADUS / IPVU</font>",
-          "source": "Oficina Virtual ADUS / IPVU",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-23T03:00:33.204005+00:00",
-          "isNew": false,
-          "titleKey": "licitacion publica red cloacas 347 lotes oficina virtual adus ipvu",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wSVo0YXNfbjV1UFdRVzZDdjh4Vkl4WEhpUUx6Q3BYMURLQlNvVm9xUWhaWW03dDBweDRLV1gtSDJ3TnF1U1Rpd0pDRW8tZWozTi1CWDNsaUd0R0V2MExWOTNQX3NDWlpseFVaLVAyWHY?oc=5",
-          "sourcePriority": 3
         }
       ],
       "lifecycle": "ACTIVO",
       "movementDelta": 0,
       "previousCoverage": 0,
       "newSources": [
-        "NoticiasNQN",
-        "Oficina Virtual ADUS / IPVU"
+        "NoticiasNQN"
       ],
-      "sourceDiversity": 2,
+      "sourceDiversity": 1,
       "memoryMatched": false,
       "isNew": true,
       "view": "INCIDENCIA",
@@ -4930,6 +4938,25 @@
     }
   ],
   "items": [
+    {
+      "title": "Dos allanamientos en El Chañar: secuestraron una moto sin patente y demoraron a un hombre - MejorInformado.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlVsc0g5SURyZ0ZLZDVsU3NKTzQtaV85T1FvVFpvZWkxTVNxOGZkcUFncVl1VlNfWlJ5WEp1Z2NIcWJEdUc3QVFlb1VxZ3ItRkk3YVJCX0hOeXZCZUZ1ZHR5cVpkS0ZCUzRmTFVVLTBSWnhxTThOTjg0d2ROVmdzY3RBU1FPSWRyQWhzaU4ySmV4eDZqQXRMNjUyeGtoVEtUd1hoV21lbkd3TldMTDluMXhUSzZXTEpH0gG4AUFVX3lxTE5OVWxzSDlJRHJnRktkNWxTc0pPNC1pXzlPUW9UWm9laTFNU3E4ZmRxQWdxWXVWU19aUnlYSnVnY0hxYkR1RzdBUWVvVXFnci1GSTdhUkJfSE55dkJlRnVkdHlxWmRLRkJTNGZMVVUtMFJaeHFNOE5OODR3ZE5WZ3NjdEFTUU9JZHJBaHNpTjJKZXh4NmpBdEw2NTJ4a2hUS1R3WGhXbWVuR3dOV0xMOW4xeFRLNldMSkc?oc=5",
+      "publishedAt": "2026-11-30T00:06:18+00:00",
+      "published": "2026-11-30T00:06:18+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlVsc0g5SURyZ0ZLZDVsU3NKTzQtaV85T1FvVFpvZWkxTVNxOGZkcUFncVl1VlNfWlJ5WEp1Z2NIcWJEdUc3QVFlb1VxZ3ItRkk3YVJCX0hOeXZCZUZ1ZHR5cVpkS0ZCUzRmTFVVLTBSWnhxTThOTjg0d2ROVmdzY3RBU1FPSWRyQWhzaU4ySmV4eDZqQXRMNjUyeGtoVEtUd1hoV21lbkd3TldMTDluMXhUSzZXTEpH0gG4AUFVX3lxTE5OVWxzSDlJRHJnRktkNWxTc0pPNC1pXzlPUW9UWm9laTFNU3E4ZmRxQWdxWXVWU19aUnlYSnVnY0hxYkR1RzdBUWVvVXFnci1GSTdhUkJfSE55dkJlRnVkdHlxWmRLRkJTNGZMVVUtMFJaeHFNOE5OODR3ZE5WZ3NjdEFTUU9JZHJBaHNpTjJKZXh4NmpBdEw2NTJ4a2hUS1R3WGhXbWVuR3dOV0xMOW4xeFRLNldMSkc?oc=5\" target=\"_blank\">Dos allanamientos en El Chañar: secuestraron una moto sin patente y demoraron a un hombre</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+      "source": "MejorInformado.com",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-11-30T00:38:47.612530+00:00",
+      "isNew": true,
+      "titleKey": "dos allanamientos secuestraron moto sin patente demoraron hombre mejorinformado com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlVsc0g5SURyZ0ZLZDVsU3NKTzQtaV85T1FvVFpvZWkxTVNxOGZkcUFncVl1VlNfWlJ5WEp1Z2NIcWJEdUc3QVFlb1VxZ3ItRkk3YVJCX0hOeXZCZUZ1ZHR5cVpkS0ZCUzRmTFVVLTBSWnhxTThOTjg0d2ROVmdzY3RBU1FPSWRyQWhzaU4ySmV4eDZqQXRMNjUyeGtoVEtUd1hoV21lbkd3TldMTDluMXhUSzZXTEpH0gG4AUFVX3lxTE5OVWxzSDlJRHJnRktkNWxTc0pPNC1pXzlPUW9UWm9laTFNU3E4ZmRxQWdxWXVWU19aUnlYSnVnY0hxYkR1RzdBUWVvVXFnci1GSTdhUkJfSE55dkJlRnVkdHlxWmRLRkJTNGZMVVUtMFJaeHFNOE5OODR3ZE5WZ3NjdEFTUU9JZHJBaHNpTjJKZXh4NmpBdEw2NTJ4a2hUS1R3WGhXbWVuR3dOV0xMOW4xeFRLNldMSkc?oc=5",
+      "sourcePriority": 3
+    },
     {
       "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
@@ -5330,25 +5357,6 @@
       "sourcePriority": 3
     },
     {
-      "title": "Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - Neuquén Al Instante",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFpFNEoyb0NLeU5vaVhQX3hDb1dpU3dJT3ZzeWNKYzlWSWpMaDh0MW1GcVBxY0pfd19NUTRsVHlHNUtaaDRZVS1XQklVZjd2cWtSVm15S21WU0xVNFFDQXNtSjh2N1JIVkJfa2xTc3JYS2FHMFIwTEhROUF0NWpQWWU1cXRzRk8waW5uWjNJbmEweFFPYXZfYmJ6RUIzai1peF9xRnk4MmNoR3I3SlE1d3hlUXFKOUpPVUgzYkM4azBzMnFaTHZQalp3UUpYWmhncDJadXRKdU9sMHMzT1lB0gHkAUFVX3lxTE9nYUJLUXo4SnFVUjdDMXlhbkRNanlJXzZMVUJvVFhxelN0QlNBUnFscXRJcC1zcXVEM1Y3bXZabDRKallieHFBQnBWa196SHRxcHlyekc3SFhaeVAwN0doUlkyMm1kRDg1Y0RTTlZvU1F1MTh2MkxhQ21WdEpVUldiVzQtWDRBUjRJYmdDOXdXdFZsVHZranI3YWJSTkRCLVhPb19WZ0s5ek9aSzg3WVVoVDJxdENTY2RNVVc0YnQ0LXBzdmxPRW5nLWtjbXRCRW02TnZnTmU3QUVoTEpzT09rUDIzNA?oc=5",
-      "publishedAt": "2026-11-18T08:00:00+00:00",
-      "published": "2026-11-18T08:00:00+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFpFNEoyb0NLeU5vaVhQX3hDb1dpU3dJT3ZzeWNKYzlWSWpMaDh0MW1GcVBxY0pfd19NUTRsVHlHNUtaaDRZVS1XQklVZjd2cWtSVm15S21WU0xVNFFDQXNtSjh2N1JIVkJfa2xTc3JYS2FHMFIwTEhROUF0NWpQWWU1cXRzRk8waW5uWjNJbmEweFFPYXZfYmJ6RUIzai1peF9xRnk4MmNoR3I3SlE1d3hlUXFKOUpPVUgzYkM4azBzMnFaTHZQalp3UUpYWmhncDJadXRKdU9sMHMzT1lB0gHkAUFVX3lxTE9nYUJLUXo4SnFVUjdDMXlhbkRNanlJXzZMVUJvVFhxelN0QlNBUnFscXRJcC1zcXVEM1Y3bXZabDRKallieHFBQnBWa196SHRxcHlyekc3SFhaeVAwN0doUlkyMm1kRDg1Y0RTTlZvU1F1MTh2MkxhQ21WdEpVUldiVzQtWDRBUjRJYmdDOXdXdFZsVHZranI3YWJSTkRCLVhPb19WZ0s5ek9aSzg3WVVoVDJxdENTY2RNVVc0YnQ0LXBzdmxPRW5nLWtjbXRCRW02TnZnTmU3QUVoTEpzT09rUDIzNA?oc=5\" target=\"_blank\">Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
-      "source": "Neuquén Al Instante",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\" Neuquén",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-29T18:08:04.036283+00:00",
-      "isNew": true,
-      "titleKey": "acusan concejal adjudicarse terreno fiscal instante",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFpFNEoyb0NLeU5vaVhQX3hDb1dpU3dJT3ZzeWNKYzlWSWpMaDh0MW1GcVBxY0pfd19NUTRsVHlHNUtaaDRZVS1XQklVZjd2cWtSVm15S21WU0xVNFFDQXNtSjh2N1JIVkJfa2xTc3JYS2FHMFIwTEhROUF0NWpQWWU1cXRzRk8waW5uWjNJbmEweFFPYXZfYmJ6RUIzai1peF9xRnk4MmNoR3I3SlE1d3hlUXFKOUpPVUgzYkM4azBzMnFaTHZQalp3UUpYWmhncDJadXRKdU9sMHMzT1lB0gHkAUFVX3lxTE9nYUJLUXo4SnFVUjdDMXlhbkRNanlJXzZMVUJvVFhxelN0QlNBUnFscXRJcC1zcXVEM1Y3bXZabDRKallieHFBQnBWa196SHRxcHlyekc3SFhaeVAwN0doUlkyMm1kRDg1Y0RTTlZvU1F1MTh2MkxhQ21WdEpVUldiVzQtWDRBUjRJYmdDOXdXdFZsVHZranI3YWJSTkRCLVhPb19WZ0s5ek9aSzg3WVVoVDJxdENTY2RNVVc0YnQ0LXBzdmxPRW5nLWtjbXRCRW02TnZnTmU3QUVoTEpzT09rUDIzNA?oc=5",
-      "sourcePriority": 3
-    },
-    {
       "title": "Imputaron a una concejal por adjudicarse un lote fiscal en San Patricio del Chañar - HolaSalta Noticias",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3Ezbk9Xcy1GRkJ3RXA4b1F3NmZfQzlNaGVWamF1Q0tBNWU2TU05RWJYeEUyU0lRSmVEb25lc2F1VUtqOHppN29VY3RYMmZXRDJjWENwWV84b2ZMVUJJb3ZCMS1jX0JtV0RyQmdDc1ZQQnVGMVptMk9KZ2huVDF6TTdaRUZPaEpfMW00a2JUcGZOUVM2Y2trRGhzWFBEbHRTU0JyVXhyR3c1Wm5WV3FR?oc=5",
       "publishedAt": "2026-11-18T07:15:17+00:00",
@@ -5387,22 +5395,22 @@
       "sourcePriority": 3
     },
     {
-      "title": "Imputaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5",
-      "publishedAt": "2026-11-17T15:54:45+00:00",
-      "published": "2026-11-17T15:54:45+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5\" target=\"_blank\">Imputaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NoticiasNQN</font>",
-      "source": "NoticiasNQN",
+      "title": "Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - mpfneuquen",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS0txUkFaeDF3OU1GTGZocUFiMldMZHFwLWdsalBvT1p5T29xbTA1cDZNc0FNOWlwelZvaVlZNmVYa09zNXNMeHdiLV9QeWZ4TjhpdUx2N3NubE85U3NzUktDQVI1MWR5UkpHMko3R1FoZ19Ub3VnajBQRmM0RVJSWlluVFRCbk12NFBMSTBLUVpXTVh1ekZCM21rTi1MRGRqaTlqZzF2NU1Hcl94a2Nrc2tYN1JVaWtMd1A3Wm5ZZlFtUHVNRW53UEhQUU9ZeWtKTjBaZlhDdWdvU0prTnpnT2RqS3JYcUtyLU02NG1YcEJ0eVVWQm1UY3Y1OA?oc=5",
+      "publishedAt": "2026-11-17T17:48:56+00:00",
+      "published": "2026-11-17T17:48:56+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS0txUkFaeDF3OU1GTGZocUFiMldMZHFwLWdsalBvT1p5T29xbTA1cDZNc0FNOWlwelZvaVlZNmVYa09zNXNMeHdiLV9QeWZ4TjhpdUx2N3NubE85U3NzUktDQVI1MWR5UkpHMko3R1FoZ19Ub3VnajBQRmM0RVJSWlluVFRCbk12NFBMSTBLUVpXTVh1ekZCM21rTi1MRGRqaTlqZzF2NU1Hcl94a2Nrc2tYN1JVaWtMd1A3Wm5ZZlFtUHVNRW53UEhQUU9ZeWtKTjBaZlhDdWdvU0prTnpnT2RqS3JYcUtyLU02NG1YcEJ0eVVWQm1UY3Y1OA?oc=5\" target=\"_blank\">Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mpfneuquen</font>",
+      "source": "mpfneuquen",
       "sourceType": "BUSCADOR / RESPALDO",
       "sourceUrl": "",
       "collection": "BUSCADOR",
       "query": "\"San Patricio del Chañar\"",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-29T09:15:11.817963+00:00",
-      "isNew": false,
-      "titleKey": "imputaron concejal adjudicarse terreno fiscal noticiasnqn",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5",
+      "firstSeen": "2026-11-30T00:38:47.612530+00:00",
+      "isNew": true,
+      "titleKey": "acusan concejal adjudicarse terreno fiscal mpfneuquen",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS0txUkFaeDF3OU1GTGZocUFiMldMZHFwLWdsalBvT1p5T29xbTA1cDZNc0FNOWlwelZvaVlZNmVYa09zNXNMeHdiLV9QeWZ4TjhpdUx2N3NubE85U3NzUktDQVI1MWR5UkpHMko3R1FoZ19Ub3VnajBQRmM0RVJSWlluVFRCbk12NFBMSTBLUVpXTVh1ekZCM21rTi1MRGRqaTlqZzF2NU1Hcl94a2Nrc2tYN1JVaWtMd1A3Wm5ZZlFtUHVNRW53UEhQUU9ZeWtKTjBaZlhDdWdvU0prTnpnT2RqS3JYcUtyLU02NG1YcEJ0eVVWQm1UY3Y1OA?oc=5",
       "sourcePriority": 3
     },
     {
@@ -5501,6 +5509,25 @@
       "sourcePriority": 3
     },
     {
+      "title": "Imputaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - NoticiasNQN",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5",
+      "publishedAt": "2026-11-17T08:00:00+00:00",
+      "published": "2026-11-17T08:00:00+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5\" target=\"_blank\">Imputaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NoticiasNQN</font>",
+      "source": "NoticiasNQN",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-11-29T09:15:11.817963+00:00",
+      "isNew": false,
+      "titleKey": "imputaron concejal adjudicarse terreno fiscal noticiasnqn",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmdIT05wSU9KeU5WTk1ZTGdNUzNmODhSMXE2WDEwZjU1bnlETnJuNkc4a2FOWTBxdWpQM0JjSmswTVRzaWdCTmltYlhiWktsX3pXd3dfWnhDSDBscWJxZ09kZ2ZyUjlkZkcwTmg5cnVaTWZUSzllTXNOR3dXeFpiQUpRODFkUlFuMmZnNmlSRml4OF9COWt5N25iVFQ4R3dHQXVZQ0pYQjJmbWdJS21pOXdIOXRzMGhzUWxqUklQdW11ZUt0MkdZS1d2TExVaEpRQ3kyZU43VEVvZGvSAeABQVVfeXFMT3lGNUtfRFB6OTZKbnpRamdxMUQ2NnJlUlJKazB1NG5NVlFrZ2VQMG1GNFRPMjBURkFkYkhwb3M0ZWJtRG95Y3RwcXJNdDlheERWbUM2LUtzNmtKRlJsUktUM19Ndk5uQWg3QlVhNWtBR0tnd19uNXRZbmpjUHpDNXd0WUUxZDdRV1JEcTV3ZWNTdXI4VER6c2VwSVp5bGM3NGFweXQyeUR5YzNXcFRLSGZXOWwxS1JpR19fVndCMjcyUnJhSTloemhTYzlQdm9jcVZ2ZFVTSnVpa2lLSTFDSXU?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "Silvana Cerda busca convertirse en la primera mujer en conducir la Municipalidad de El Chañar - NoticiasNQN",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaFVRQlJwZWs1TjlCYnVlS1Jobk5obkt3a3U0THpsZ2Z5dkd6VEZEWVRiUjVaRGdhUzRpNlJIM0hwUGZHMWVYUjI3YUJvbURRc3FKMVRnNlpfekRobjg1OE5oRHpTVVdEVmJlSk44SnpUaWpZNmRyNUZwQVhkOU1aSEx2Zi1qQURUMFRodVktdkhkVzVfLXdDM0ZEU0Y1UDhTV1MxVThMa2NxOV9ILUd2UEVRUFhHQTlZUC12bmxNTDQ2ZXYxRXJXbnI4ekhYRjVJWkhiQ0RwYkU1RWZxaW9pblgzbEpRQdIB6wFBVV95cUxONGlkbjNPVUlzUWw3MWJaa1RnS0Qxd0w5OU1SQ085TFlTTXRmLThmbk8xVkhWOTNPdXhIYjJSd2pKcnRGcUJlZHNMT0lxd3FqU1JkOEVpNHoyVk1kcmoyRnVOY0hQNU1FTUVuN0tWRzdONms1c2YxdUJTRVJaTy1najM4a1JpbEhjN2ZmWjdVVHNneW9ZOFl2MHNXazMyemRWNVItYzhhS3ZFbnpYNG9uNXAyaEg1aTdXLWl5RU9uYXJnRXN2Y0p5Vmczc0s5d3Q0Um9wVEVQbjltajBpLW9aWldGd0g5QWdMRXVv?oc=5",
       "publishedAt": "2026-11-17T08:00:00+00:00",
@@ -5536,6 +5563,25 @@
       "isNew": false,
       "titleKey": "elecciones 2027 ramon soto intendencia alineado plan gaido figueroa lmneuquen com",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSmd1QWh0TU5oRnNuNF9qLTB4dkdGTDNUa2hfeWc5RnREZmxCSXo0UGhXaFZQdDhEOU5EZ1pWZXhfZm1UNmV2d0kwTk0xTVVZd3NIc0lfUGd4TUZNSWNZWERpVXZrRWdqUGdaeTVwTTloMXBmYldhWjBrbFhZN09NUUktMEo3cmszdzQ4c3lSUXBrcExGU2NSZVE2eGtsR0VOcTZuYUJuZ3dDcl9oaWIySVpRVnQtbFVUaExxQjhaSGFwUkptUTd4MVNId9IB0AFBVV95cUxOM1BvenpwSWhOaGZoU0tvRGpHakFuNW5OdHVjVlNtZnlyOHBHVmROS1FSaUxTLUNueDUzd01OZGl6cjQ3Z0dpY3MzUWVjeW5OTkNodkhqUWdnMDQ3Q2YtTFZkVlEwRGpNRDUtdFVCTjNneDh0S3AtYUprZWJhQTh0ZnlIZVVfRFVlRUoyQlgtU3V3MVZyQU03QTVsNzFpbmhaWERLZWYzQi11a1ludlk1OG5VMjNqS1B6UHhDYlRxRE14Smx2VUVuX3J5bnlubnY0?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Imputaron a una concejal de El Chañar por votarse a sí misma la adjudicación de un terreno fiscal - Lmneuquen.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUhHeUd4N1haSndrNTZZSUVpeTRqRncyNklucVN4VVVCazhYdFVsaTBJSFFQNDltN1lHZ19sa2llUWpIcENrVi1CaEFyU0NZM2w5aE1GQ20wZUhxQXh2N1NRNERXdVBZc0txV1VEbnh6VU90MGo1T290WmZIRVlIeXJSUU5HTWY5YTJIbzFIdnJDdHBVcVMzcGJtQ0lnZWgyRGcxZXh5NjZLZm1ONXNmdGVaZGhQQWhDMFZ0ckJyVnYta2lB0gHKAUFVX3lxTE5KVldteDJuVTZjZG01X1gza2JMeWhxcXhlNXpKTzdhaVpjbmxhdC04ZHF0RmZ1Mk5UaXktLXNmMDdCZVFiNmVXT05wcWFEbHZ6YzFWUVROV3E1QmRrYjM4aXBvQzRQWUl1c0Z6QkRkenRJTlFlVU1nVUs2MnBCdnRlZExielYzcU1GTG4zQVJ1Y3dJdDRteDJzdEdqWEF0TjZOQ0NvZ3VueEh2MmU4dnYzanpSdTNac2IyUlZPVVNQSUF4UklRY3JIRUE?oc=5",
+      "publishedAt": "2026-11-17T08:00:00+00:00",
+      "published": "2026-11-17T08:00:00+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUhHeUd4N1haSndrNTZZSUVpeTRqRncyNklucVN4VVVCazhYdFVsaTBJSFFQNDltN1lHZ19sa2llUWpIcENrVi1CaEFyU0NZM2w5aE1GQ20wZUhxQXh2N1NRNERXdVBZc0txV1VEbnh6VU90MGo1T290WmZIRVlIeXJSUU5HTWY5YTJIbzFIdnJDdHBVcVMzcGJtQ0lnZWgyRGcxZXh5NjZLZm1ONXNmdGVaZGhQQWhDMFZ0ckJyVnYta2lB0gHKAUFVX3lxTE5KVldteDJuVTZjZG01X1gza2JMeWhxcXhlNXpKTzdhaVpjbmxhdC04ZHF0RmZ1Mk5UaXktLXNmMDdCZVFiNmVXT05wcWFEbHZ6YzFWUVROV3E1QmRrYjM4aXBvQzRQWUl1c0Z6QkRkenRJTlFlVU1nVUs2MnBCdnRlZExielYzcU1GTG4zQVJ1Y3dJdDRteDJzdEdqWEF0TjZOQ0NvZ3VueEh2MmU4dnYzanpSdTNac2IyUlZPVVNQSUF4UklRY3JIRUE?oc=5\" target=\"_blank\">Imputaron a una concejal de El Chañar por votarse a sí misma la adjudicación de un terreno fiscal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lmneuquen.com</font>",
+      "source": "Lmneuquen.com",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:lmneuquen.com \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-11-30T00:38:47.612530+00:00",
+      "isNew": true,
+      "titleKey": "imputaron concejal votarse misma adjudicacion terreno fiscal lmneuquen com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUhHeUd4N1haSndrNTZZSUVpeTRqRncyNklucVN4VVVCazhYdFVsaTBJSFFQNDltN1lHZ19sa2llUWpIcENrVi1CaEFyU0NZM2w5aE1GQ20wZUhxQXh2N1NRNERXdVBZc0txV1VEbnh6VU90MGo1T290WmZIRVlIeXJSUU5HTWY5YTJIbzFIdnJDdHBVcVMzcGJtQ0lnZWgyRGcxZXh5NjZLZm1ONXNmdGVaZGhQQWhDMFZ0ckJyVnYta2lB0gHKAUFVX3lxTE5KVldteDJuVTZjZG01X1gza2JMeWhxcXhlNXpKTzdhaVpjbmxhdC04ZHF0RmZ1Mk5UaXktLXNmMDdCZVFiNmVXT05wcWFEbHZ6YzFWUVROV3E1QmRrYjM4aXBvQzRQWUl1c0Z6QkRkenRJTlFlVU1nVUs2MnBCdnRlZExielYzcU1GTG4zQVJ1Y3dJdDRteDJzdEdqWEF0TjZOQ0NvZ3VueEh2MmU4dnYzanpSdTNac2IyUlZPVVNQSUF4UklRY3JIRUE?oc=5",
       "sourcePriority": 3
     },
     {
@@ -5594,30 +5640,11 @@
       "titleKey": "salazar gano general llanos consagro tricampeon cutral instante",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelBtV3ZmSVA2N2N6V2Z3VTBxRTduUU1zUEM4TFRUVXJXTk1JN2l4VzJYaGxzYnVxamhKajROYnRaVW8tU1YzYVBLT2VySE5uLTdZWWpVZnEwTTZWTm90Z1dlZG9jX3lYbUo2V3BlOGJpVVhvb2FhRm9KeTZ0Q3g5UVpMV3U5TmJQY2FwYUJIdVJ2bEQ5d01EVjdBRFhYYXFRWFFMMnMySmtObW83cVpPSzJaRTBfN3l4SklseU1rYlo5Y25TRTVqUjB6cWcxYm1yWUNCUw?oc=5",
       "sourcePriority": 3
-    },
-    {
-      "title": "LICITACION PUBLICA Nº11/26 - \"RED DE CLOACAS PARA 347 LOTES EN SAN PATRICIO DEL CHAÑAR\" - Oficina Virtual ADUS / IPVU",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wSVo0YXNfbjV1UFdRVzZDdjh4Vkl4WEhpUUx6Q3BYMURLQlNvVm9xUWhaWW03dDBweDRLV1gtSDJ3TnF1U1Rpd0pDRW8tZWozTi1CWDNsaUd0R0V2MExWOTNQX3NDWlpseFVaLVAyWHY?oc=5",
-      "publishedAt": "2026-11-15T21:30:29+00:00",
-      "published": "2026-11-15T21:30:29+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1wSVo0YXNfbjV1UFdRVzZDdjh4Vkl4WEhpUUx6Q3BYMURLQlNvVm9xUWhaWW03dDBweDRLV1gtSDJ3TnF1U1Rpd0pDRW8tZWozTi1CWDNsaUd0R0V2MExWOTNQX3NDWlpseFVaLVAyWHY?oc=5\" target=\"_blank\">LICITACION PUBLICA Nº11/26 - \"RED DE CLOACAS PARA 347 LOTES EN SAN PATRICIO DEL CHAÑAR\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Oficina Virtual ADUS / IPVU</font>",
-      "source": "Oficina Virtual ADUS / IPVU",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-23T03:00:33.204005+00:00",
-      "isNew": false,
-      "titleKey": "licitacion publica red cloacas 347 lotes oficina virtual adus ipvu",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wSVo0YXNfbjV1UFdRVzZDdjh4Vkl4WEhpUUx6Q3BYMURLQlNvVm9xUWhaWW03dDBweDRLV1gtSDJ3TnF1U1Rpd0pDRW8tZWozTi1CWDNsaUd0R0V2MExWOTNQX3NDWlpseFVaLVAyWHY?oc=5",
-      "sourcePriority": 3
     }
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-11-29T18:08:13.838248+00:00",
+    "generatedAt": "2026-11-30T00:38:58.292309+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -6269,16 +6296,16 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-11-29T18:08:13.877788+00:00",
+    "updatedAt": "2026-11-30T00:38:58.327015+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
     "facts": 16,
-    "coverage": 38,
-    "coveragePerFact": 2.38,
+    "coverage": 39,
+    "coveragePerFact": 2.44,
     "directAnchorFacts": 16,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 3,
     "territorySpecificPct": 18.8,
-    "averageSourcesPerFact": 1.94,
+    "averageSourcesPerFact": 1.88,
     "activeTerritorialNodes": 5,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 3,
