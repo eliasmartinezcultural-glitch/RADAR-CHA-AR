@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:25:48.466949+00:00",
+  "updatedAt": "2026-12-05T23:25:15.043388+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,7 +49,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-05T17:25:28.079131+00:00",
+      "lastFetch": "2026-12-05T23:24:54.827251+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-05T17:25:29.484751+00:00",
+      "lastFetch": "2026-12-05T23:24:56.368878+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-05T17:25:31.196021+00:00",
+      "lastFetch": "2026-12-05T23:24:58.078817+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-05T17:25:31.883591+00:00",
+      "lastFetch": "2026-12-05T23:24:58.690799+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-05T17:25:33.712384+00:00",
+      "lastFetch": "2026-12-05T23:25:00.874951+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-05T17:25:34.752720+00:00",
+      "lastFetch": "2026-12-05T23:25:01.820487+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-05T17:25:35.813674+00:00",
+      "lastFetch": "2026-12-05T23:25:03.025175+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-05T17:25:36.019381+00:00",
+      "lastFetch": "2026-12-05T23:25:03.253185+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-05T17:25:38.248026+00:00",
+      "lastFetch": "2026-12-05T23:25:05.918707+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-05T17:25:38.922575+00:00",
+      "lastFetch": "2026-12-05T23:25:06.617328+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-05T17:25:39.659270+00:00",
+      "lastFetch": "2026-12-05T23:25:07.330420+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -709,8 +709,8 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 22,
-      "direct": 22
+      "hits": 21,
+      "direct": 21
     },
     {
       "term": "san patricio del chañar",
@@ -729,6 +729,11 @@
     },
     {
       "term": "chacra",
+      "hits": 1,
+      "direct": 1
+    },
+    {
+      "term": "bomberos voluntarios",
       "hits": 1,
       "direct": 1
     },
@@ -889,11 +894,6 @@
     },
     {
       "term": "centro de salud",
-      "hits": 0,
-      "direct": 0
-    },
-    {
-      "term": "bomberos voluntarios",
       "hits": 0,
       "direct": 0
     },
@@ -1191,13 +1191,12 @@
         "source": "MejorInformado.com",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 4,
-        "direct": 4,
+        "accepted": 3,
+        "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": [
-          "DEPORTE",
           "PRODUCCIÓN",
           "SERVICIOS"
         ]
@@ -1223,6 +1222,19 @@
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": []
+      },
+      {
+        "source": "Minuto Neuquén",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SEGURIDAD / EMERGENCIAS"
+        ]
       },
       {
         "source": "Municipalidad de San Patricio del Chañar",
@@ -1536,17 +1548,6 @@
       },
       {
         "source": "MejorInformado.com",
-        "topic": "DEPORTE",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "el chañar"
-        ]
-      },
-      {
-        "source": "MejorInformado.com",
         "topic": "PRODUCCIÓN",
         "accepted": 1,
         "direct": 1,
@@ -1555,6 +1556,17 @@
         "territorialTerms": [
           "el chañar",
           "chacra"
+        ]
+      },
+      {
+        "source": "Minuto Neuquén",
+        "topic": "SEGURIDAD / EMERGENCIAS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "bomberos voluntarios"
         ]
       },
       {
@@ -1622,8 +1634,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 22,
-        "directHits": 22,
+        "acceptedHits": 21,
+        "directHits": 21,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1832,8 +1844,8 @@
       },
       {
         "term": "bomberos voluntarios",
-        "acceptedHits": 0,
-        "directHits": 0,
+        "acceptedHits": 1,
+        "directHits": 1,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1952,7 +1964,7 @@
     "direct": 22,
     "regional": 0,
     "new": 1,
-    "sources": 14,
+    "sources": 15,
     "directSignals": 0,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
@@ -1966,7 +1978,7 @@
       "forecastGustKmh": 35.0,
       "forecastWindDirection": "SO",
       "forecastTemperatureC": 32.0,
-      "retrievedAt": "2026-12-05T17:25:25.971181+00:00",
+      "retrievedAt": "2026-12-05T23:24:52.232374+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1996,7 +2008,7 @@
       "currentProgrammedMinM3s": 400,
       "programDate": "2026-12-06",
       "tableDate": "2026-12-05",
-      "retrievedAt": "2026-12-05T17:25:25.971181+00:00",
+      "retrievedAt": "2026-12-05T23:24:52.232374+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -2016,17 +2028,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-05T17:25:25.971181+00:00"
+    "updatedAt": "2026-12-05T23:24:52.232374+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-05T17:25:25.971181+00:00",
+    "updatedAt": "2026-12-05T23:24:52.232374+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-05T17:25:25.971181+00:00",
+      "retrievedAt": "2026-12-05T23:24:52.232374+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2038,7 +2050,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-05T17:25:25.971181+00:00",
+      "retrievedAt": "2026-12-05T23:24:52.232374+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2052,7 +2064,7 @@
       "eventType": "scheduled_outage",
       "detail": "5-03:00 Corte programado en sectores de Rincón de los Sauces el 3/12/26 Prensa EPEN 2026-12-01T14:42:48-03:00 Prensa EPEN 2026-12-01T14:42:48-03:00 Corte programado en sectores de San Patricio del Chañar el 3/12/26 Prensa EPEN 2026-12-01T12:42:29-03:00 Prensa EPEN 2026-12-01T12:42:29-03:00 1 2 Siguiente Load More Posts Page load link var fusionNavIsCollapsed=function(e){var t,n;window.innerWidth {e.classList.remove(\"no-wrapper-transition\")},400),e.classList.remove(\"loading\")},fusionRunNavIsCollapsed=function(){var e,t=document.querySelectorAll(\".awb-menu\");for(e=0;e window.RS_MODULES = window.RS_MODULES || {}; windo",
       "publicationState": "specific_local_notice_found",
-      "retrievedAt": "2026-12-05T17:25:25.971181+00:00"
+      "retrievedAt": "2026-12-05T23:24:52.232374+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -2062,7 +2074,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-05T17:25:25.971181+00:00"
+      "retrievedAt": "2026-12-05T23:24:52.232374+00:00"
     },
     "sources": [
       {
@@ -2474,7 +2486,7 @@
       "label": "Conversación general",
       "signal": 15,
       "status": "cobertura editorial",
-      "freshnessHours": 18.1,
+      "freshnessHours": 24.1,
       "mode": "evidencia editorial",
       "evidenceCount": 15,
       "sourceContract": {
@@ -2554,7 +2566,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-05T17:25:25.971181+00:00",
+        "retrievedAt": "2026-12-05T23:24:52.232374+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2606,7 +2618,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-05T17:25:25.971181+00:00",
+        "retrievedAt": "2026-12-05T23:24:52.232374+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2706,7 +2718,7 @@
         "eventType": "scheduled_outage",
         "detail": "5-03:00 Corte programado en sectores de Rincón de los Sauces el 3/12/26 Prensa EPEN 2026-12-01T14:42:48-03:00 Prensa EPEN 2026-12-01T14:42:48-03:00 Corte programado en sectores de San Patricio del Chañar el 3/12/26 Prensa EPEN 2026-12-01T12:42:29-03:00 Prensa EPEN 2026-12-01T12:42:29-03:00 1 2 Siguiente Load More Posts Page load link var fusionNavIsCollapsed=function(e){var t,n;window.innerWidth {e.classList.remove(\"no-wrapper-transition\")},400),e.classList.remove(\"loading\")},fusionRunNavIsCollapsed=function(){var e,t=document.querySelectorAll(\".awb-menu\");for(e=0;e window.RS_MODULES = window.RS_MODULES || {}; windo",
         "publicationState": "specific_local_notice_found",
-        "retrievedAt": "2026-12-05T17:25:25.971181+00:00"
+        "retrievedAt": "2026-12-05T23:24:52.232374+00:00"
       }
     },
     {
@@ -2756,7 +2768,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-05T17:25:25.971181+00:00"
+        "retrievedAt": "2026-12-05T23:24:52.232374+00:00"
       }
     },
     {
@@ -2764,7 +2776,7 @@
       "label": "Servicios e infraestructura",
       "signal": 1,
       "status": "evidencia de servicio",
-      "freshnessHours": 247.2,
+      "freshnessHours": 253.2,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2804,7 +2816,7 @@
       "label": "Salud",
       "signal": 1,
       "status": "evidencia sanitaria",
-      "freshnessHours": 355.3,
+      "freshnessHours": 361.3,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2844,7 +2856,7 @@
       "label": "Educación",
       "signal": 1,
       "status": "evidencia educativa",
-      "freshnessHours": 270.0,
+      "freshnessHours": 276.0,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2884,7 +2896,7 @@
       "label": "Producción rural",
       "signal": 2,
       "status": "evidencia productiva",
-      "freshnessHours": 52.3,
+      "freshnessHours": 58.3,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2922,11 +2934,11 @@
     {
       "id": "EMERGENCIAS",
       "label": "Seguridad / emergencias",
-      "signal": 0,
+      "signal": 1,
       "status": "cobertura de emergencia",
-      "freshnessHours": null,
+      "freshnessHours": 224.9,
       "mode": "evidencia editorial",
-      "evidenceCount": 0,
+      "evidenceCount": 1,
       "sourceContract": {
         "primary": "Secretaría de Emergencias y Gestión de Riesgos de la Provincia del Neuquén",
         "secondary": "Bomberos Voluntarios de San Patricio del Chañar",
@@ -2964,7 +2976,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 105.4,
+      "freshnessHours": 111.4,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -3021,7 +3033,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-05T17:25:28.079131+00:00",
+        "lastFetch": "2026-12-05T23:24:54.827251+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3037,7 +3049,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-05T17:25:29.484751+00:00",
+        "lastFetch": "2026-12-05T23:24:56.368878+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3052,7 +3064,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-05T17:25:31.196021+00:00",
+        "lastFetch": "2026-12-05T23:24:58.078817+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3067,7 +3079,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-05T17:25:31.883591+00:00",
+        "lastFetch": "2026-12-05T23:24:58.690799+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3083,7 +3095,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-05T17:25:33.712384+00:00",
+        "lastFetch": "2026-12-05T23:25:00.874951+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3100,7 +3112,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-05T17:25:34.752720+00:00",
+        "lastFetch": "2026-12-05T23:25:01.820487+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3115,7 +3127,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-05T17:25:35.813674+00:00",
+        "lastFetch": "2026-12-05T23:25:03.025175+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3130,7 +3142,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-05T17:25:36.019381+00:00",
+        "lastFetch": "2026-12-05T23:25:03.253185+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3146,7 +3158,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-05T17:25:38.248026+00:00",
+        "lastFetch": "2026-12-05T23:25:05.918707+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3161,7 +3173,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-05T17:25:38.922575+00:00",
+        "lastFetch": "2026-12-05T23:25:06.617328+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3177,7 +3189,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-05T17:25:39.659270+00:00",
+        "lastFetch": "2026-12-05T23:25:07.330420+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3204,7 +3216,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 95,
+      "movement": 94,
       "coverage": 4,
       "sourceCount": 4,
       "directSourceCount": 0,
@@ -3272,7 +3284,7 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-05T17:25:48.466949+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "lucas werro presento candidatura intendente digital",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
           "sourcePriority": 3
@@ -3298,11 +3310,9 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 5,
-      "previousCoverage": 3,
-      "newSources": [
-        "Chañar Digital"
-      ],
+      "movementDelta": -1,
+      "previousCoverage": 4,
+      "newSources": [],
       "sourceDiversity": 4,
       "memoryMatched": true,
       "isNew": false,
@@ -3462,7 +3472,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 47,
+      "movement": 45,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3540,7 +3550,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 35,
+      "movement": 34,
       "coverage": 3,
       "sourceCount": 3,
       "directSourceCount": 0,
@@ -3613,8 +3623,8 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "SOSTENIDO",
-      "movementDelta": -3,
+      "lifecycle": "RECIENTE",
+      "movementDelta": -1,
       "previousCoverage": 3,
       "newSources": [
         "EPEN",
@@ -3661,7 +3671,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "MOVILIDAD",
-      "movement": 35,
+      "movement": 33,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3694,7 +3704,7 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "SOSTENIDO",
+      "lifecycle": "RECIENTE",
       "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
@@ -3730,6 +3740,116 @@
       }
     },
     {
+      "eventId": "CHA-ec01375819d5",
+      "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
+      "publishedAt": "2026-11-24T11:25:53+00:00",
+      "firstSeen": "2026-11-24T12:15:22.008525+00:00",
+      "lastSeen": "2026-11-24T11:25:53+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "EDUCACIÓN",
+      "movement": 32,
+      "coverage": 2,
+      "sourceCount": 2,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar",
+        "epet 26"
+      ],
+      "sources": [
+        "AMCUMBRE 1400",
+        "Alerta Digital"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
+      "items": [
+        {
+          "title": "Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo - AMCUMBRE 1400",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5",
+          "publishedAt": "2026-11-24T11:25:53+00:00",
+          "published": "2026-11-24T11:25:53+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5\" target=\"_blank\">Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AMCUMBRE 1400</font>",
+          "source": "AMCUMBRE 1400",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-11-24T22:41:59.700922+00:00",
+          "isNew": false,
+          "titleKey": "figueroa recorrio obras nueva epet viviendas centro deportivo amcumbre 1400",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
+          "publishedAt": "2026-11-24T11:20:03+00:00",
+          "published": "2026-11-24T11:20:03+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5\" target=\"_blank\">Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alerta Digital</font>",
+          "source": "Alerta Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-11-24T12:15:22.008525+00:00",
+          "isNew": false,
+          "titleKey": "figueroa destaco nueva epet inversion viviendas espacios deportivos alerta digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "ACTIVO",
+      "movementDelta": 16,
+      "previousCoverage": 1,
+      "newSources": [
+        "AMCUMBRE 1400",
+        "Alerta Digital"
+      ],
+      "sourceDiversity": 2,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar",
+          "EPET 26"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [
+          "EPET 26"
+        ],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar → EPET 26",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          },
+          {
+            "node": "EPET 26",
+            "level": "institucion",
+            "evidence": "TEXTUAL"
+          }
+        ]
+      }
+    },
+    {
       "eventId": "CHA-2abb896b0e6b",
       "title": "Parque industrial de San Patricio del Chañar: 400 hectáreas - Agroempresario",
       "publishedAt": "2026-12-01T08:00:00+00:00",
@@ -3739,7 +3859,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 33,
+      "movement": 31,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3811,113 +3931,6 @@
           {
             "node": "Parque Industrial",
             "level": "sector",
-            "evidence": "TEXTUAL"
-          }
-        ]
-      }
-    },
-    {
-      "eventId": "CHA-ec01375819d5",
-      "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
-      "publishedAt": "2026-11-24T11:25:53+00:00",
-      "firstSeen": "2026-11-24T12:15:22.008525+00:00",
-      "lastSeen": "2026-11-24T11:25:53+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "EDUCACIÓN",
-      "movement": 32,
-      "coverage": 2,
-      "sourceCount": 2,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar",
-        "epet 26"
-      ],
-      "sources": [
-        "AMCUMBRE 1400",
-        "Alerta Digital"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-      "items": [
-        {
-          "title": "Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo - AMCUMBRE 1400",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5",
-          "publishedAt": "2026-11-24T11:25:53+00:00",
-          "published": "2026-11-24T11:25:53+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5\" target=\"_blank\">Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AMCUMBRE 1400</font>",
-          "source": "AMCUMBRE 1400",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-24T22:41:59.700922+00:00",
-          "isNew": false,
-          "titleKey": "figueroa recorrio obras nueva epet viviendas centro deportivo amcumbre 1400",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5",
-          "sourcePriority": 3
-        },
-        {
-          "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-          "publishedAt": "2026-11-24T11:20:03+00:00",
-          "published": "2026-11-24T11:20:03+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5\" target=\"_blank\">Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alerta Digital</font>",
-          "source": "Alerta Digital",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-24T12:15:22.008525+00:00",
-          "isNew": false,
-          "titleKey": "figueroa destaco nueva epet inversion viviendas espacios deportivos alerta digital",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "EN DESCENSO",
-      "movementDelta": 0,
-      "previousCoverage": 2,
-      "newSources": [],
-      "sourceDiversity": 2,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar",
-          "EPET 26"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [
-          "EPET 26"
-        ],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar → EPET 26",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          },
-          {
-            "node": "EPET 26",
-            "level": "institucion",
             "evidence": "TEXTUAL"
           }
         ]
@@ -4030,7 +4043,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 17,
+      "movement": 16,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -4064,7 +4077,7 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": -3,
+      "movementDelta": -1,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -4141,7 +4154,7 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": -2,
+      "movementDelta": 0,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -4171,6 +4184,93 @@
             "node": "San Patricio del Chañar",
             "level": "localidad",
             "evidence": "DIRECTA"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-e56ca90dbc8a",
+      "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
+      "publishedAt": "2026-11-26T14:29:29+00:00",
+      "firstSeen": "2026-12-05T23:25:15.043388+00:00",
+      "lastSeen": "2026-11-26T14:29:29+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "SEGURIDAD / EMERGENCIAS",
+      "movement": 16,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "bomberos voluntarios"
+      ],
+      "sources": [
+        "Minuto Neuquén"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
+      "items": [
+        {
+          "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
+          "publishedAt": "2026-11-26T14:29:29+00:00",
+          "published": "2026-11-26T14:29:29+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5\" target=\"_blank\">El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
+          "source": "Minuto Neuquén",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\" seguridad bomberos policía",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-05T23:25:15.043388+00:00",
+          "isNew": true,
+          "titleKey": "gobierno destino casi 000 millones bomberos voluntarios cuanto recibira cada cuartel minuto",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "RECIENTE",
+      "movementDelta": -16,
+      "previousCoverage": 2,
+      "newSources": [
+        "Minuto Neuquén"
+      ],
+      "sourceDiversity": 1,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar",
+          "Bomberos Voluntarios"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [
+          "Bomberos Voluntarios"
+        ],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar → Bomberos Voluntarios",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          },
+          {
+            "node": "Bomberos Voluntarios",
+            "level": "institucion",
+            "evidence": "TEXTUAL"
           }
         ]
       }
@@ -4308,83 +4408,6 @@
       "incidenceEligible": true,
       "signalReason": "reservado a incidencia territorial",
       "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          }
-        ]
-      }
-    },
-    {
-      "eventId": "CHA-2a584b3bb2cb",
-      "title": "Copa Neuquén: Deportivo Rincón y San Patricio de El Chañar accedieron a semifinales - MejorInformado.com",
-      "publishedAt": "2026-11-21T19:27:41+00:00",
-      "firstSeen": "2026-11-28T11:31:38.729440+00:00",
-      "lastSeen": "2026-11-21T19:27:41+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "DEPORTE",
-      "movement": 16,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "el chañar"
-      ],
-      "sources": [
-        "MejorInformado.com"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFQcGVIMlU3Y1liS3dIVmpIb1RUMjJVTk5reG1nTlhjbnVBWk1qQzN2S3c4TzFPNjI5Q1RzWFNNNXkwajFfUTRpYXVNeFJPMGtZY1ZSSGxTV0ExaTVEclI1b3FzWDF6dU9ZV3Vydjkwd2pVQTZmQ0J6Y1ZMeWh2NU15MmZaS0xOdjJPYVYweFMyVXA3TjRGX1Jiek9RNU1WRGF3V2dSa01ERU5iMmN6bk5ac2NjbEJ3a2o4Wm9sZU7SAcABQVVfeXFMTWZhUHBlSDJVN2NZYkt3SFZqSG9UVDIyVU5Oa3htZ05YY251QVpNakMzdkt3OE8xTzYyOUNUc1hTTTV5MGoxX1E0aWF1TXhSTzBrWWNWUkhsU1dBMWk1RHJSNW9xc1gxenVPWVd1cnY5MHdqVUE2ZkNCemNWTHlodjVNeTJmWktMTnYyT2FWMHhTMlVwN040Rl9SYnpPUTVNVkRhd1dnUmtNREVOYjJjem5OWnNjY2xCd2tqOFpvbGVO?oc=5",
-      "items": [
-        {
-          "title": "Copa Neuquén: Deportivo Rincón y San Patricio de El Chañar accedieron a semifinales - MejorInformado.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFQcGVIMlU3Y1liS3dIVmpIb1RUMjJVTk5reG1nTlhjbnVBWk1qQzN2S3c4TzFPNjI5Q1RzWFNNNXkwajFfUTRpYXVNeFJPMGtZY1ZSSGxTV0ExaTVEclI1b3FzWDF6dU9ZV3Vydjkwd2pVQTZmQ0J6Y1ZMeWh2NU15MmZaS0xOdjJPYVYweFMyVXA3TjRGX1Jiek9RNU1WRGF3V2dSa01ERU5iMmN6bk5ac2NjbEJ3a2o4Wm9sZU7SAcABQVVfeXFMTWZhUHBlSDJVN2NZYkt3SFZqSG9UVDIyVU5Oa3htZ05YY251QVpNakMzdkt3OE8xTzYyOUNUc1hTTTV5MGoxX1E0aWF1TXhSTzBrWWNWUkhsU1dBMWk1RHJSNW9xc1gxenVPWVd1cnY5MHdqVUE2ZkNCemNWTHlodjVNeTJmWktMTnYyT2FWMHhTMlVwN040Rl9SYnpPUTVNVkRhd1dnUmtNREVOYjJjem5OWnNjY2xCd2tqOFpvbGVO?oc=5",
-          "publishedAt": "2026-11-21T19:27:41+00:00",
-          "published": "2026-11-21T19:27:41+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFQcGVIMlU3Y1liS3dIVmpIb1RUMjJVTk5reG1nTlhjbnVBWk1qQzN2S3c4TzFPNjI5Q1RzWFNNNXkwajFfUTRpYXVNeFJPMGtZY1ZSSGxTV0ExaTVEclI1b3FzWDF6dU9ZV3Vydjkwd2pVQTZmQ0J6Y1ZMeWh2NU15MmZaS0xOdjJPYVYweFMyVXA3TjRGX1Jiek9RNU1WRGF3V2dSa01ERU5iMmN6bk5ac2NjbEJ3a2o4Wm9sZU7SAcABQVVfeXFMTWZhUHBlSDJVN2NZYkt3SFZqSG9UVDIyVU5Oa3htZ05YY251QVpNakMzdkt3OE8xTzYyOUNUc1hTTTV5MGoxX1E0aWF1TXhSTzBrWWNWUkhsU1dBMWk1RHJSNW9xc1gxenVPWVd1cnY5MHdqVUE2ZkNCemNWTHlodjVNeTJmWktMTnYyT2FWMHhTMlVwN040Rl9SYnpPUTVNVkRhd1dnUmtNREVOYjJjem5OWnNjY2xCd2tqOFpvbGVO?oc=5\" target=\"_blank\">Copa Neuquén: Deportivo Rincón y San Patricio de El Chañar accedieron a semifinales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-          "source": "MejorInformado.com",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-28T11:31:38.729440+00:00",
-          "isNew": false,
-          "titleKey": "copa deportivo rincon accedieron semifinales mejorinformado com",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFQcGVIMlU3Y1liS3dIVmpIb1RUMjJVTk5reG1nTlhjbnVBWk1qQzN2S3c4TzFPNjI5Q1RzWFNNNXkwajFfUTRpYXVNeFJPMGtZY1ZSSGxTV0ExaTVEclI1b3FzWDF6dU9ZV3Vydjkwd2pVQTZmQ0J6Y1ZMeWh2NU15MmZaS0xOdjJPYVYweFMyVXA3TjRGX1Jiek9RNU1WRGF3V2dSa01ERU5iMmN6bk5ac2NjbEJ3a2o4Wm9sZU7SAcABQVVfeXFMTWZhUHBlSDJVN2NZYkt3SFZqSG9UVDIyVU5Oa3htZ05YY251QVpNakMzdkt3OE8xTzYyOUNUc1hTTTV5MGoxX1E0aWF1TXhSTzBrWWNWUkhsU1dBMWk1RHJSNW9xc1gxenVPWVd1cnY5MHdqVUE2ZkNCemNWTHlodjVNeTJmWktMTnYyT2FWMHhTMlVwN040Rl9SYnpPUTVNVkRhd1dnUmtNREVOYjJjem5OWnNjY2xCd2tqOFpvbGVO?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "EN DESCENSO",
-      "movementDelta": 0,
-      "previousCoverage": 1,
-      "newSources": [],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "SEÑAL",
-      "incidenceEligible": false,
-      "signalReason": "movimiento informativo / cobertura / diversidad de fuentes",
-      "incidenceReason": null,
       "territory": {
         "version": "2.0",
         "primary": "San Patricio del Chañar",
@@ -4631,7 +4654,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-05T17:25:48.466949+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "lucas werro presento candidatura intendente digital",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
       "sourcePriority": 3
@@ -4865,6 +4888,25 @@
       "sourcePriority": 3
     },
     {
+      "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
+      "publishedAt": "2026-11-26T14:29:29+00:00",
+      "published": "2026-11-26T14:29:29+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5\" target=\"_blank\">El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
+      "source": "Minuto Neuquén",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\" seguridad bomberos policía",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-05T23:25:15.043388+00:00",
+      "isNew": true,
+      "titleKey": "gobierno destino casi 000 millones bomberos voluntarios cuanto recibira cada cuartel minuto",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "Educación, viviendas y deportes: las obras en El Chañar - Diariamente Neuquén",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2RELURPM3hHZm53UVVYYmdEU1d1MThkVTBITWVWanFRX2U4TmFqWDJjWWp0QlZuNnNsTXRuZ2pGck1CSWxGQWc4RXp2MnBOUE9IQXJNbElXTlpGSGFqQTRVSFI5SzBqN0FSOThYSU5IVktqdkpKTjZ1d0c4NHUxU2x3RV81ZXF3N3ppVG9PY0ZRY3FmUEh5YTNteXBUUDM0WUhidk1NQTRzSVQxM1JqaHZDMV9DQkps0gG-AUFVX3lxTE9GYUFfY2pwb0l0N19kamE4dnpSbE56VlJWTlJkNjJxT0lwUDFvcjl1ZXZvWEdEMFZISi1RWk5PVURLRnM3eG9XU05mTFN5c2hYMWNUbFdpV0FRRThWNkVERjdFbWNiUHJ3dHZlR0R1SThDNjYwS3lJanhRR1J6VVFDS0dsdERCa3pGV0lObmxCdEhMcFFkZFFoQjhKMktJR2cxekxxSDRJUVdmc252R0t1bjlaa2IzTmN1a0lISXc?oc=5",
       "publishedAt": "2026-11-25T10:11:32+00:00",
@@ -4977,30 +5019,11 @@
       "titleKey": "silvana cerda presento propuesta digital",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUZvY21uV2tmbUIxc0JUZUsxUEFfZ1hEVU5oN2ZLSHU3YlZyQVN0Z0pJeGNieTFqeFpQd0p1WWs4OHdSazlBWWotS09PNlFKbkxJR3M3UC1ERU1iVFZsTkVsODdFTGdGaDBObURtb0RMa01oSkMxYzA4OWdzNzVqYU92ZHowaVFFZHdCXzh4SHcySVotNmo3dTNrRmRVMktnVXN1Tl92YWxfbnhUMzVqemlaSm51LWRadnc?oc=5",
       "sourcePriority": 3
-    },
-    {
-      "title": "Copa Neuquén: Deportivo Rincón y San Patricio de El Chañar accedieron a semifinales - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFQcGVIMlU3Y1liS3dIVmpIb1RUMjJVTk5reG1nTlhjbnVBWk1qQzN2S3c4TzFPNjI5Q1RzWFNNNXkwajFfUTRpYXVNeFJPMGtZY1ZSSGxTV0ExaTVEclI1b3FzWDF6dU9ZV3Vydjkwd2pVQTZmQ0J6Y1ZMeWh2NU15MmZaS0xOdjJPYVYweFMyVXA3TjRGX1Jiek9RNU1WRGF3V2dSa01ERU5iMmN6bk5ac2NjbEJ3a2o4Wm9sZU7SAcABQVVfeXFMTWZhUHBlSDJVN2NZYkt3SFZqSG9UVDIyVU5Oa3htZ05YY251QVpNakMzdkt3OE8xTzYyOUNUc1hTTTV5MGoxX1E0aWF1TXhSTzBrWWNWUkhsU1dBMWk1RHJSNW9xc1gxenVPWVd1cnY5MHdqVUE2ZkNCemNWTHlodjVNeTJmWktMTnYyT2FWMHhTMlVwN040Rl9SYnpPUTVNVkRhd1dnUmtNREVOYjJjem5OWnNjY2xCd2tqOFpvbGVO?oc=5",
-      "publishedAt": "2026-11-21T19:27:41+00:00",
-      "published": "2026-11-21T19:27:41+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFQcGVIMlU3Y1liS3dIVmpIb1RUMjJVTk5reG1nTlhjbnVBWk1qQzN2S3c4TzFPNjI5Q1RzWFNNNXkwajFfUTRpYXVNeFJPMGtZY1ZSSGxTV0ExaTVEclI1b3FzWDF6dU9ZV3Vydjkwd2pVQTZmQ0J6Y1ZMeWh2NU15MmZaS0xOdjJPYVYweFMyVXA3TjRGX1Jiek9RNU1WRGF3V2dSa01ERU5iMmN6bk5ac2NjbEJ3a2o4Wm9sZU7SAcABQVVfeXFMTWZhUHBlSDJVN2NZYkt3SFZqSG9UVDIyVU5Oa3htZ05YY251QVpNakMzdkt3OE8xTzYyOUNUc1hTTTV5MGoxX1E0aWF1TXhSTzBrWWNWUkhsU1dBMWk1RHJSNW9xc1gxenVPWVd1cnY5MHdqVUE2ZkNCemNWTHlodjVNeTJmWktMTnYyT2FWMHhTMlVwN040Rl9SYnpPUTVNVkRhd1dnUmtNREVOYjJjem5OWnNjY2xCd2tqOFpvbGVO?oc=5\" target=\"_blank\">Copa Neuquén: Deportivo Rincón y San Patricio de El Chañar accedieron a semifinales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-      "source": "MejorInformado.com",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-28T11:31:38.729440+00:00",
-      "isNew": false,
-      "titleKey": "copa deportivo rincon accedieron semifinales mejorinformado com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFQcGVIMlU3Y1liS3dIVmpIb1RUMjJVTk5reG1nTlhjbnVBWk1qQzN2S3c4TzFPNjI5Q1RzWFNNNXkwajFfUTRpYXVNeFJPMGtZY1ZSSGxTV0ExaTVEclI1b3FzWDF6dU9ZV3Vydjkwd2pVQTZmQ0J6Y1ZMeWh2NU15MmZaS0xOdjJPYVYweFMyVXA3TjRGX1Jiek9RNU1WRGF3V2dSa01ERU5iMmN6bk5ac2NjbEJ3a2o4Wm9sZU7SAcABQVVfeXFMTWZhUHBlSDJVN2NZYkt3SFZqSG9UVDIyVU5Oa3htZ05YY251QVpNakMzdkt3OE8xTzYyOUNUc1hTTTV5MGoxX1E0aWF1TXhSTzBrWWNWUkhsU1dBMWk1RHJSNW9xc1gxenVPWVd1cnY5MHdqVUE2ZkNCemNWTHlodjVNeTJmWktMTnYyT2FWMHhTMlVwN040Rl9SYnpPUTVNVkRhd1dnUmtNREVOYjJjem5OWnNjY2xCd2tqOFpvbGVO?oc=5",
-      "sourcePriority": 3
     }
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-05T17:25:57.286544+00:00",
+    "generatedAt": "2026-12-05T23:25:24.688524+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -5477,7 +5500,7 @@
           "bomberos voluntarios",
           "bomberos de san patricio"
         ],
-        "eventCount": 0
+        "eventCount": 1
       },
       {
         "id": "correo",
@@ -5535,6 +5558,13 @@
     ],
     "edges": [
       {
+        "from": "bomberos",
+        "to": "spc",
+        "relation": "COOCURRENCIA_TEXTUAL",
+        "eventCount": 1,
+        "evidence": "menciones de ambos nodos dentro del mismo hecho"
+      },
+      {
         "from": "epet-26",
         "to": "spc",
         "relation": "COOCURRENCIA_TEXTUAL",
@@ -5572,13 +5602,13 @@
       "CHA-f55dce4855f1": [
         "spc"
       ],
-      "CHA-2abb896b0e6b": [
-        "spc",
-        "parque-industrial"
-      ],
       "CHA-ec01375819d5": [
         "spc",
         "epet-26"
+      ],
+      "CHA-2abb896b0e6b": [
+        "spc",
+        "parque-industrial"
       ],
       "CHA-698060d72f59": [
         "spc"
@@ -5589,13 +5619,14 @@
       "CHA-ae3c531b7157": [
         "spc"
       ],
+      "CHA-e56ca90dbc8a": [
+        "spc",
+        "bomberos"
+      ],
       "CHA-6c9744293869": [
         "spc"
       ],
       "CHA-8e81980d3bb7": [
-        "spc"
-      ],
-      "CHA-2a584b3bb2cb": [
         "spc"
       ],
       "CHA-8cc5c45b6b98": [
@@ -5619,8 +5650,8 @@
     },
     "stats": {
       "nodes": 46,
-      "activeNodes": 4,
-      "edges": 3,
+      "activeNodes": 5,
+      "edges": 4,
       "eventsLinked": 15,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
@@ -5632,7 +5663,7 @@
         "microzona": 0,
         "sector": 2,
         "barrio": 0,
-        "institucion": 1,
+        "institucion": 2,
         "servicio": 0,
         "produccion": 0,
         "espacio": 0
@@ -5641,20 +5672,26 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-05T17:25:57.333076+00:00",
+    "updatedAt": "2026-12-05T23:25:24.735516+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
     "facts": 15,
     "coverage": 24,
     "coveragePerFact": 1.6,
     "directAnchorFacts": 15,
     "directAnchorPct": 100.0,
-    "territorySpecificFacts": 3,
-    "territorySpecificPct": 20.0,
+    "territorySpecificFacts": 4,
+    "territorySpecificPct": 26.7,
     "averageSourcesPerFact": 1.53,
-    "activeTerritorialNodes": 4,
+    "activeTerritorialNodes": 5,
     "failedSources": 10,
-    "acceptedWithoutLocalEvidence": 0,
-    "examplesAcceptedWithoutLocalEvidence": [],
+    "acceptedWithoutLocalEvidence": 1,
+    "examplesAcceptedWithoutLocalEvidence": [
+      {
+        "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
+        "source": "Minuto Neuquén",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5"
+      }
+    ],
     "interpretation": "auditoria técnica; no mide importancia, calidad periodística ni verdad del hecho"
   }
 }
