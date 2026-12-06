@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:51:11.820063+00:00",
+  "updatedAt": "2026-12-06T21:47:01.809797+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,12 +49,12 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-06T13:50:53.260830+00:00",
+      "lastFetch": "2026-12-06T21:42:15.573636+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:HTTPError",
-        "WEB:AttributeError"
+        "RSS:URLError",
+        "WEB:URLError"
       ],
       "directAvailability": "failed",
       "freshnessHours": null
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-06T13:50:54.461615+00:00",
+      "lastFetch": "2026-12-06T21:42:15.763842+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-06T13:50:56.082023+00:00",
+      "lastFetch": "2026-12-06T21:42:16.377505+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-06T13:50:56.344777+00:00",
+      "lastFetch": "2026-12-06T21:42:16.612916+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-06T13:50:57.588896+00:00",
+      "lastFetch": "2026-12-06T21:42:17.282338+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-06T13:50:58.537190+00:00",
+      "lastFetch": "2026-12-06T21:42:18.017640+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-06T13:50:59.513759+00:00",
+      "lastFetch": "2026-12-06T21:42:18.685276+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-06T13:50:59.705422+00:00",
+      "lastFetch": "2026-12-06T21:42:18.751992+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-06T13:51:02.127284+00:00",
+      "lastFetch": "2026-12-06T21:42:19.868372+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-06T13:51:02.602329+00:00",
+      "lastFetch": "2026-12-06T21:42:20.365539+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-06T13:51:03.200170+00:00",
+      "lastFetch": "2026-12-06T21:42:20.947958+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -386,11 +386,11 @@
       "group": "LOCAL",
       "role": "medio local",
       "url": "https://chanardigital.com.ar/",
-      "signals": 3,
-      "directSignals": 3,
+      "signals": 0,
+      "directSignals": 0,
       "anchoredSignals": 0,
-      "lastSeen": "2026-12-03T18:18:14+00:00",
-      "status": "CON SEÑALES",
+      "lastSeen": null,
+      "status": "SIN SEÑALES EN VENTANA",
       "note": "ausencia de señales no equivale a ausencia del hecho"
     },
     {
@@ -446,11 +446,11 @@
       "group": "REGIONAL",
       "role": "energía eléctrica",
       "url": "https://www.epen.gov.ar/",
-      "signals": 1,
-      "directSignals": 1,
+      "signals": 0,
+      "directSignals": 0,
       "anchoredSignals": 0,
-      "lastSeen": "2026-12-01T15:42:00+00:00",
-      "status": "CON SEÑALES",
+      "lastSeen": null,
+      "status": "SIN SEÑALES EN VENTANA",
       "note": "ausencia de señales no equivale a ausencia del hecho"
     },
     {
@@ -518,11 +518,11 @@
       "group": "REGIONAL",
       "role": "medio regional",
       "url": "https://www.diariamenteneuquen.com/",
-      "signals": 1,
-      "directSignals": 1,
+      "signals": 0,
+      "directSignals": 0,
       "anchoredSignals": 0,
-      "lastSeen": "2026-12-04T20:27:36+00:00",
-      "status": "CON SEÑALES",
+      "lastSeen": null,
+      "status": "SIN SEÑALES EN VENTANA",
       "note": "ausencia de señales no equivale a ausencia del hecho"
     },
     {
@@ -602,11 +602,11 @@
       "group": "REGIONAL",
       "role": "medio regional",
       "url": "https://www.rionegro.com.ar/",
-      "signals": 2,
-      "directSignals": 2,
+      "signals": 0,
+      "directSignals": 0,
       "anchoredSignals": 0,
-      "lastSeen": "2026-12-01T17:23:06+00:00",
-      "status": "CON SEÑALES",
+      "lastSeen": null,
+      "status": "SIN SEÑALES EN VENTANA",
       "note": "ausencia de señales no equivale a ausencia del hecho"
     },
     {
@@ -708,36 +708,6 @@
   ],
   "languageAudit": [
     {
-      "term": "el chañar",
-      "hits": 19,
-      "direct": 19
-    },
-    {
-      "term": "san patricio del chañar",
-      "hits": 15,
-      "direct": 15
-    },
-    {
-      "term": "epet 26",
-      "hits": 2,
-      "direct": 2
-    },
-    {
-      "term": "parque industrial",
-      "hits": 1,
-      "direct": 1
-    },
-    {
-      "term": "chacra",
-      "hits": 1,
-      "direct": 1
-    },
-    {
-      "term": "bomberos voluntarios",
-      "hits": 1,
-      "direct": 1
-    },
-    {
       "term": "viñedos",
       "hits": 0,
       "direct": 0
@@ -754,6 +724,11 @@
     },
     {
       "term": "suyai",
+      "hits": 0,
+      "direct": 0
+    },
+    {
+      "term": "san patricio del chañar",
       "hits": 0,
       "direct": 0
     },
@@ -828,6 +803,11 @@
       "direct": 0
     },
     {
+      "term": "parque industrial",
+      "hits": 0,
+      "direct": 0
+    },
+    {
       "term": "municipalidad de san patricio",
       "hits": 0,
       "direct": 0
@@ -863,6 +843,16 @@
       "direct": 0
     },
     {
+      "term": "epet 26",
+      "hits": 0,
+      "direct": 0
+    },
+    {
+      "term": "el chañar",
+      "hits": 0,
+      "direct": 0
+    },
+    {
       "term": "el chanar",
       "hits": 0,
       "direct": 0
@@ -893,7 +883,17 @@
       "direct": 0
     },
     {
+      "term": "chacra",
+      "hits": 0,
+      "direct": 0
+    },
+    {
       "term": "centro de salud",
+      "hits": 0,
+      "direct": 0
+    },
+    {
+      "term": "bomberos voluntarios",
       "hits": 0,
       "direct": 0
     },
@@ -957,45 +957,6 @@
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": []
-      },
-      {
-        "source": "AMCUMBRE 1400",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "EDUCACIÓN"
-        ]
-      },
-      {
-        "source": "Agroempresario",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "PRODUCCIÓN"
-        ]
-      },
-      {
-        "source": "Alerta Digital",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "EDUCACIÓN"
-        ]
       },
       {
         "source": "Argentina.gob.ar",
@@ -1096,13 +1057,12 @@
         "source": "Diario Río Negro",
         "group": "REGIONAL",
         "role": "medio regional",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 1,
+        "direct": 1,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": [
-          "MOVILIDAD",
           "SERVICIOS"
         ]
       },
@@ -1191,13 +1151,12 @@
         "source": "MejorInformado.com",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 3,
-        "direct": 3,
+        "accepted": 1,
+        "direct": 1,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": [
-          "PRODUCCIÓN",
           "SERVICIOS"
         ]
       },
@@ -1224,19 +1183,6 @@
         "topics": []
       },
       {
-        "source": "Minuto Neuquén",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "SEGURIDAD / EMERGENCIAS"
-        ]
-      },
-      {
         "source": "Municipalidad de San Patricio del Chañar",
         "group": "LOCAL",
         "role": "fuente institucional primaria",
@@ -1259,19 +1205,6 @@
         "topics": []
       },
       {
-        "source": "Neuquen Informa",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "CULTURA / TURISMO"
-        ]
-      },
-      {
         "source": "Neuquén Informa",
         "group": "REGIONAL",
         "role": "comunicación oficial provincial",
@@ -1284,19 +1217,6 @@
       },
       {
         "source": "Neuquén News",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "SERVICIOS"
-        ]
-      },
-      {
-        "source": "NoticiasNQN",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
         "accepted": 1,
@@ -1414,57 +1334,6 @@
         ]
       },
       {
-        "source": "MejorInformado.com",
-        "topic": "SERVICIOS",
-        "accepted": 2,
-        "direct": 2,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
-        ]
-      },
-      {
-        "source": "AMCUMBRE 1400",
-        "topic": "EDUCACIÓN",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar",
-          "epet 26"
-        ]
-      },
-      {
-        "source": "Agroempresario",
-        "topic": "PRODUCCIÓN",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar",
-          "parque industrial"
-        ]
-      },
-      {
-        "source": "Alerta Digital",
-        "topic": "EDUCACIÓN",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar",
-          "epet 26"
-        ]
-      },
-      {
         "source": "Chañar Digital",
         "topic": "SALUD",
         "accepted": 1,
@@ -1496,18 +1365,6 @@
         "territorialTerms": [
           "el chañar",
           "san patricio del chañar"
-        ]
-      },
-      {
-        "source": "Diario Río Negro",
-        "topic": "MOVILIDAD",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
         ]
       },
       {
@@ -1548,35 +1405,13 @@
       },
       {
         "source": "MejorInformado.com",
-        "topic": "PRODUCCIÓN",
+        "topic": "SERVICIOS",
         "accepted": 1,
         "direct": 1,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "el chañar",
-          "chacra"
-        ]
-      },
-      {
-        "source": "Minuto Neuquén",
-        "topic": "SEGURIDAD / EMERGENCIAS",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "bomberos voluntarios"
-        ]
-      },
-      {
-        "source": "Neuquen Informa",
-        "topic": "CULTURA / TURISMO",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
+          "san patricio del chañar",
           "el chañar"
         ]
       },
@@ -1590,18 +1425,6 @@
         "territorialTerms": [
           "el chañar",
           "san patricio del chañar"
-        ]
-      },
-      {
-        "source": "NoticiasNQN",
-        "topic": "SERVICIOS",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
         ]
       },
       {
@@ -1620,8 +1443,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 15,
-        "directHits": 15,
+        "acceptedHits": 9,
+        "directHits": 9,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1634,8 +1457,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 19,
-        "directHits": 19,
+        "acceptedHits": 11,
+        "directHits": 11,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1690,8 +1513,8 @@
       },
       {
         "term": "epet 26",
-        "acceptedHits": 2,
-        "directHits": 2,
+        "acceptedHits": 0,
+        "directHits": 0,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1725,8 +1548,8 @@
       },
       {
         "term": "parque industrial",
-        "acceptedHits": 1,
-        "directHits": 1,
+        "acceptedHits": 0,
+        "directHits": 0,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1760,8 +1583,8 @@
       },
       {
         "term": "chacra",
-        "acceptedHits": 1,
-        "directHits": 1,
+        "acceptedHits": 0,
+        "directHits": 0,
         "rejectedTitleHits": 0,
         "territorialStrength": "DÉBIL"
       },
@@ -1844,8 +1667,8 @@
       },
       {
         "term": "bomberos voluntarios",
-        "acceptedHits": 1,
-        "directHits": 1,
+        "acceptedHits": 0,
+        "directHits": 0,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1960,11 +1783,11 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 20,
-    "direct": 20,
+    "total": 0,
+    "direct": 0,
     "regional": 0,
     "new": 0,
-    "sources": 15,
+    "sources": 0,
     "directSignals": 0,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
@@ -1978,7 +1801,7 @@
       "forecastGustKmh": 44.0,
       "forecastWindDirection": "SO",
       "forecastTemperatureC": 31.0,
-      "retrievedAt": "2026-12-06T13:50:51.087547+00:00",
+      "retrievedAt": "2026-12-06T21:42:14.564202+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -2008,7 +1831,7 @@
       "currentProgrammedMinM3s": 400,
       "programDate": "2026-12-07",
       "tableDate": "2026-12-06",
-      "retrievedAt": "2026-12-06T13:50:51.087547+00:00",
+      "retrievedAt": "2026-12-06T21:42:14.564202+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -2028,17 +1851,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-06T13:50:51.087547+00:00"
+    "updatedAt": "2026-12-06T21:42:14.564202+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-06T13:50:51.087547+00:00",
+    "updatedAt": "2026-12-06T21:42:14.564202+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-06T13:50:51.087547+00:00",
+      "retrievedAt": "2026-12-06T21:42:14.564202+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2050,7 +1873,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-06T13:50:51.087547+00:00",
+      "retrievedAt": "2026-12-06T21:42:14.564202+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2064,7 +1887,7 @@
       "eventType": "scheduled_outage",
       "detail": "5-03:00 Corte programado en sectores de Rincón de los Sauces el 3/12/26 Prensa EPEN 2026-12-01T14:42:48-03:00 Prensa EPEN 2026-12-01T14:42:48-03:00 Corte programado en sectores de San Patricio del Chañar el 3/12/26 Prensa EPEN 2026-12-01T12:42:29-03:00 Prensa EPEN 2026-12-01T12:42:29-03:00 1 2 Siguiente Load More Posts Page load link var fusionNavIsCollapsed=function(e){var t,n;window.innerWidth {e.classList.remove(\"no-wrapper-transition\")},400),e.classList.remove(\"loading\")},fusionRunNavIsCollapsed=function(){var e,t=document.querySelectorAll(\".awb-menu\");for(e=0;e window.RS_MODULES = window.RS_MODULES || {}; windo",
       "publicationState": "specific_local_notice_found",
-      "retrievedAt": "2026-12-06T13:50:51.087547+00:00"
+      "retrievedAt": "2026-12-06T21:42:14.564202+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -2074,7 +1897,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-06T13:50:51.087547+00:00"
+      "retrievedAt": "2026-12-06T21:42:14.564202+00:00"
     },
     "sources": [
       {
@@ -2484,11 +2307,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 14,
+      "signal": 6,
       "status": "cobertura editorial",
-      "freshnessHours": 38.5,
+      "freshnessHours": 46.5,
       "mode": "evidencia editorial",
-      "evidenceCount": 14,
+      "evidenceCount": 6,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2566,7 +2389,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-06T13:50:51.087547+00:00",
+        "retrievedAt": "2026-12-06T21:42:14.564202+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2618,7 +2441,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-06T13:50:51.087547+00:00",
+        "retrievedAt": "2026-12-06T21:42:14.564202+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2718,7 +2541,7 @@
         "eventType": "scheduled_outage",
         "detail": "5-03:00 Corte programado en sectores de Rincón de los Sauces el 3/12/26 Prensa EPEN 2026-12-01T14:42:48-03:00 Prensa EPEN 2026-12-01T14:42:48-03:00 Corte programado en sectores de San Patricio del Chañar el 3/12/26 Prensa EPEN 2026-12-01T12:42:29-03:00 Prensa EPEN 2026-12-01T12:42:29-03:00 1 2 Siguiente Load More Posts Page load link var fusionNavIsCollapsed=function(e){var t,n;window.innerWidth {e.classList.remove(\"no-wrapper-transition\")},400),e.classList.remove(\"loading\")},fusionRunNavIsCollapsed=function(){var e,t=document.querySelectorAll(\".awb-menu\");for(e=0;e window.RS_MODULES = window.RS_MODULES || {}; windo",
         "publicationState": "specific_local_notice_found",
-        "retrievedAt": "2026-12-06T13:50:51.087547+00:00"
+        "retrievedAt": "2026-12-06T21:42:14.564202+00:00"
       }
     },
     {
@@ -2768,7 +2591,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-06T13:50:51.087547+00:00"
+        "retrievedAt": "2026-12-06T21:42:14.564202+00:00"
       }
     },
     {
@@ -2776,7 +2599,7 @@
       "label": "Servicios e infraestructura",
       "signal": 1,
       "status": "evidencia de servicio",
-      "freshnessHours": 267.7,
+      "freshnessHours": 275.6,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2816,7 +2639,7 @@
       "label": "Salud",
       "signal": 1,
       "status": "evidencia sanitaria",
-      "freshnessHours": 375.7,
+      "freshnessHours": 383.6,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2854,11 +2677,11 @@
     {
       "id": "EDUCACIÓN",
       "label": "Educación",
-      "signal": 1,
+      "signal": 0,
       "status": "evidencia educativa",
-      "freshnessHours": 290.4,
+      "freshnessHours": null,
       "mode": "evidencia editorial",
-      "evidenceCount": 1,
+      "evidenceCount": 0,
       "sourceContract": {
         "primary": "Consejo Provincial de Educación del Neuquén",
         "secondary": "Ministerio de Educación del Neuquén",
@@ -2894,11 +2717,11 @@
     {
       "id": "PRODUCCIÓN",
       "label": "Producción rural",
-      "signal": 2,
+      "signal": 0,
       "status": "evidencia productiva",
-      "freshnessHours": 72.7,
+      "freshnessHours": null,
       "mode": "evidencia editorial",
-      "evidenceCount": 2,
+      "evidenceCount": 0,
       "sourceContract": {
         "primary": "Ministerio de Producción e Industria del Neuquén",
         "secondary": "organismo provincial productivo competente",
@@ -2934,11 +2757,11 @@
     {
       "id": "EMERGENCIAS",
       "label": "Seguridad / emergencias",
-      "signal": 1,
+      "signal": 0,
       "status": "cobertura de emergencia",
-      "freshnessHours": 239.4,
+      "freshnessHours": null,
       "mode": "evidencia editorial",
-      "evidenceCount": 1,
+      "evidenceCount": 0,
       "sourceContract": {
         "primary": "Secretaría de Emergencias y Gestión de Riesgos de la Provincia del Neuquén",
         "secondary": "Bomberos Voluntarios de San Patricio del Chañar",
@@ -2974,11 +2797,11 @@
     {
       "id": "TERRITORIO",
       "label": "Territorio / microzonas",
-      "signal": 2,
+      "signal": 1,
       "status": "hecho territorial",
-      "freshnessHours": 125.9,
+      "freshnessHours": 615.8,
       "mode": "evidencia territorial",
-      "evidenceCount": 2,
+      "evidenceCount": 1,
       "sourceContract": {
         "primary": "Municipalidad de San Patricio del Chañar",
         "secondary": "organismo provincial competente según fenómeno",
@@ -3033,12 +2856,12 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-06T13:50:53.260830+00:00",
+        "lastFetch": "2026-12-06T21:42:15.573636+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:HTTPError",
-          "WEB:AttributeError"
+          "RSS:URLError",
+          "WEB:URLError"
         ],
         "directAvailability": "failed",
         "freshnessHours": null
@@ -3049,7 +2872,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-06T13:50:54.461615+00:00",
+        "lastFetch": "2026-12-06T21:42:15.763842+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3064,7 +2887,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-06T13:50:56.082023+00:00",
+        "lastFetch": "2026-12-06T21:42:16.377505+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3079,7 +2902,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-06T13:50:56.344777+00:00",
+        "lastFetch": "2026-12-06T21:42:16.612916+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3095,7 +2918,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-06T13:50:57.588896+00:00",
+        "lastFetch": "2026-12-06T21:42:17.282338+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3112,7 +2935,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-06T13:50:58.537190+00:00",
+        "lastFetch": "2026-12-06T21:42:18.017640+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3127,7 +2950,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-06T13:50:59.513759+00:00",
+        "lastFetch": "2026-12-06T21:42:18.685276+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3142,7 +2965,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-06T13:50:59.705422+00:00",
+        "lastFetch": "2026-12-06T21:42:18.751992+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3158,7 +2981,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-06T13:51:02.127284+00:00",
+        "lastFetch": "2026-12-06T21:42:19.868372+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3173,7 +2996,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-06T13:51:02.602329+00:00",
+        "lastFetch": "2026-12-06T21:42:20.365539+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3189,7 +3012,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-06T13:51:03.200170+00:00",
+        "lastFetch": "2026-12-06T21:42:20.947958+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3309,8 +3132,8 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "ACTIVO",
-      "movementDelta": -2,
+      "lifecycle": "SIN NUEVA COBERTURA",
+      "movementDelta": 0,
       "previousCoverage": 4,
       "newSources": [],
       "sourceDiversity": 4,
@@ -3342,7 +3165,8 @@
             "evidence": "DIRECTA"
           }
         ]
-      }
+      },
+      "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
     },
     {
       "eventId": "CHA-af1e7fd0cd93",
@@ -3427,7 +3251,7 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "SOSTENIDO",
+      "lifecycle": "SIN NUEVA COBERTURA",
       "movementDelta": 0,
       "previousCoverage": 3,
       "newSources": [],
@@ -3460,192 +3284,8 @@
             "evidence": "DIRECTA"
           }
         ]
-      }
-    },
-    {
-      "eventId": "CHA-f44ce01d9510",
-      "title": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c - MejorInformado.com",
-      "publishedAt": "2026-12-03T13:08:53+00:00",
-      "firstSeen": "2026-12-03T13:43:55.236841+00:00",
-      "lastSeen": "2026-12-03T13:08:53+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "PRODUCCIÓN",
-      "movement": 41,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "el chañar",
-        "chacra"
-      ],
-      "sources": [
-        "MejorInformado.com"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
-      "items": [
-        {
-          "title": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c - MejorInformado.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
-          "publishedAt": "2026-12-03T13:08:53+00:00",
-          "published": "2026-12-03T13:08:53+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5\" target=\"_blank\">Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-          "source": "MejorInformado.com",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-03T13:43:55.236841+00:00",
-          "isNew": false,
-          "titleKey": "robaron chacra añelo escaparon hacia atraparon heladera colchon mejorinformado com",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "SOSTENIDO",
-      "movementDelta": -3,
-      "previousCoverage": 1,
-      "newSources": [],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          }
-        ]
-      }
-    },
-    {
-      "eventId": "CHA-ec01375819d5",
-      "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
-      "publishedAt": "2026-11-24T11:25:53+00:00",
-      "firstSeen": "2026-11-24T12:15:22.008525+00:00",
-      "lastSeen": "2026-11-24T11:25:53+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "EDUCACIÓN",
-      "movement": 32,
-      "coverage": 2,
-      "sourceCount": 2,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar",
-        "epet 26"
-      ],
-      "sources": [
-        "AMCUMBRE 1400",
-        "Alerta Digital"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-      "items": [
-        {
-          "title": "Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo - AMCUMBRE 1400",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5",
-          "publishedAt": "2026-11-24T11:25:53+00:00",
-          "published": "2026-11-24T11:25:53+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5\" target=\"_blank\">Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AMCUMBRE 1400</font>",
-          "source": "AMCUMBRE 1400",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-24T22:41:59.700922+00:00",
-          "isNew": false,
-          "titleKey": "figueroa recorrio obras nueva epet viviendas centro deportivo amcumbre 1400",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5",
-          "sourcePriority": 3
-        },
-        {
-          "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-          "publishedAt": "2026-11-24T11:20:03+00:00",
-          "published": "2026-11-24T11:20:03+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5\" target=\"_blank\">Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alerta Digital</font>",
-          "source": "Alerta Digital",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-24T12:15:22.008525+00:00",
-          "isNew": false,
-          "titleKey": "figueroa destaco nueva epet inversion viviendas espacios deportivos alerta digital",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "EN DESCENSO",
-      "movementDelta": 0,
-      "previousCoverage": 2,
-      "newSources": [],
-      "sourceDiversity": 2,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar",
-          "EPET 26"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [
-          "EPET 26"
-        ],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar → EPET 26",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          },
-          {
-            "node": "EPET 26",
-            "level": "institucion",
-            "evidence": "TEXTUAL"
-          }
-        ]
-      }
+      },
+      "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
     },
     {
       "eventId": "CHA-605d8ca1701b",
@@ -3730,8 +3370,8 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "EN DESCENSO",
-      "movementDelta": -2,
+      "lifecycle": "SIN NUEVA COBERTURA",
+      "movementDelta": 0,
       "previousCoverage": 3,
       "newSources": [
         "EPEN",
@@ -3766,412 +3406,8 @@
             "evidence": "DIRECTA"
           }
         ]
-      }
-    },
-    {
-      "eventId": "CHA-f55dce4855f1",
-      "title": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” - Diario Río Negro",
-      "publishedAt": "2026-12-01T15:38:42+00:00",
-      "firstSeen": "2026-12-02T11:09:34.359206+00:00",
-      "lastSeen": "2026-12-01T15:38:42+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "MOVILIDAD",
-      "movement": 29,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar"
-      ],
-      "sources": [
-        "Diario Río Negro"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUxNNERxcW5sNzQ0c1JwbGpJSWc2SGcxeDdvU0ZRdFZncnlBdkZqRXRpLVVpUUZkYWM2aU9sODBEeFZNQzhtbmRfVTd1ckU2R0dNR01uT2szQkI4OGtGQ0VWZm1zVUUzWU01WE0tZ25TYjFYZ3RCSkJHQW5vb3FyeEYwN3NRbGprZnVHTzBocnRZTHZXdHEwcTY1bHJIS0VtbnNYS0xqbGxIMFpDTVFzMWxlOHF3YjJaRC1DZGRvSWc4R0M1S2pfWk5Rek5fV0VtMFA0QU5IcmZ6bkVLNGNGV2VVV1RPa0RkTDZn0gHzAUFVX3lxTE5lN1NEUXhUa3AwNklCcUV6SkVtVUFaem14akE5SjdkQU5KendhdFJqcGVzbk1jWmE0STEtLWdMQ216SmRrenh1Zllkb1h1b1hPWkIxMFlWZUFsZmNIbWJadENXNFMtWFJmZ25uYm94VGg0dlVjV3ZGV0J5VV85RlNMRWQzc0dMbWhxQUpSV1F0VkU4SnJWTDFaNnc0RDlfX2drLUJWRU1wYzlwMHJvYWxDM2VmcUFwVHdLcGJHM1JsWUV2aGFfb01FdnctaU54amMyN2U2TW0yVldjd1Y0LW9QSWtSQlpMWDltbEZlSkxOWlpxdw?oc=5",
-      "items": [
-        {
-          "title": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” - Diario Río Negro",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUxNNERxcW5sNzQ0c1JwbGpJSWc2SGcxeDdvU0ZRdFZncnlBdkZqRXRpLVVpUUZkYWM2aU9sODBEeFZNQzhtbmRfVTd1ckU2R0dNR01uT2szQkI4OGtGQ0VWZm1zVUUzWU01WE0tZ25TYjFYZ3RCSkJHQW5vb3FyeEYwN3NRbGprZnVHTzBocnRZTHZXdHEwcTY1bHJIS0VtbnNYS0xqbGxIMFpDTVFzMWxlOHF3YjJaRC1DZGRvSWc4R0M1S2pfWk5Rek5fV0VtMFA0QU5IcmZ6bkVLNGNGV2VVV1RPa0RkTDZn0gHzAUFVX3lxTE5lN1NEUXhUa3AwNklCcUV6SkVtVUFaem14akE5SjdkQU5KendhdFJqcGVzbk1jWmE0STEtLWdMQ216SmRrenh1Zllkb1h1b1hPWkIxMFlWZUFsZmNIbWJadENXNFMtWFJmZ25uYm94VGg0dlVjV3ZGV0J5VV85RlNMRWQzc0dMbWhxQUpSV1F0VkU4SnJWTDFaNnc0RDlfX2drLUJWRU1wYzlwMHJvYWxDM2VmcUFwVHdLcGJHM1JsWUV2aGFfb01FdnctaU54amMyN2U2TW0yVldjd1Y0LW9QSWtSQlpMWDltbEZlSkxOWlpxdw?oc=5",
-          "publishedAt": "2026-12-01T15:38:42+00:00",
-          "published": "2026-12-01T15:38:42+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUxNNERxcW5sNzQ0c1JwbGpJSWc2SGcxeDdvU0ZRdFZncnlBdkZqRXRpLVVpUUZkYWM2aU9sODBEeFZNQzhtbmRfVTd1ckU2R0dNR01uT2szQkI4OGtGQ0VWZm1zVUUzWU01WE0tZ25TYjFYZ3RCSkJHQW5vb3FyeEYwN3NRbGprZnVHTzBocnRZTHZXdHEwcTY1bHJIS0VtbnNYS0xqbGxIMFpDTVFzMWxlOHF3YjJaRC1DZGRvSWc4R0M1S2pfWk5Rek5fV0VtMFA0QU5IcmZ6bkVLNGNGV2VVV1RPa0RkTDZn0gHzAUFVX3lxTE5lN1NEUXhUa3AwNklCcUV6SkVtVUFaem14akE5SjdkQU5KendhdFJqcGVzbk1jWmE0STEtLWdMQ216SmRrenh1Zllkb1h1b1hPWkIxMFlWZUFsZmNIbWJadENXNFMtWFJmZ25uYm94VGg0dlVjV3ZGV0J5VV85RlNMRWQzc0dMbWhxQUpSV1F0VkU4SnJWTDFaNnc0RDlfX2drLUJWRU1wYzlwMHJvYWxDM2VmcUFwVHdLcGJHM1JsWUV2aGFfb01FdnctaU54amMyN2U2TW0yVldjd1Y0LW9QSWtSQlpMWDltbEZlSkxOWlpxdw?oc=5\" target=\"_blank\">Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
-          "source": "Diario Río Negro",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-02T11:09:34.359206+00:00",
-          "isNew": false,
-          "titleKey": "gonzalo nuñez queremos sea protagonista solamente corredor vaca muerta diario rio negro",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUxNNERxcW5sNzQ0c1JwbGpJSWc2SGcxeDdvU0ZRdFZncnlBdkZqRXRpLVVpUUZkYWM2aU9sODBEeFZNQzhtbmRfVTd1ckU2R0dNR01uT2szQkI4OGtGQ0VWZm1zVUUzWU01WE0tZ25TYjFYZ3RCSkJHQW5vb3FyeEYwN3NRbGprZnVHTzBocnRZTHZXdHEwcTY1bHJIS0VtbnNYS0xqbGxIMFpDTVFzMWxlOHF3YjJaRC1DZGRvSWc4R0M1S2pfWk5Rek5fV0VtMFA0QU5IcmZ6bkVLNGNGV2VVV1RPa0RkTDZn0gHzAUFVX3lxTE5lN1NEUXhUa3AwNklCcUV6SkVtVUFaem14akE5SjdkQU5KendhdFJqcGVzbk1jWmE0STEtLWdMQ216SmRrenh1Zllkb1h1b1hPWkIxMFlWZUFsZmNIbWJadENXNFMtWFJmZ25uYm94VGg0dlVjV3ZGV0J5VV85RlNMRWQzc0dMbWhxQUpSV1F0VkU4SnJWTDFaNnc0RDlfX2drLUJWRU1wYzlwMHJvYWxDM2VmcUFwVHdLcGJHM1JsWUV2aGFfb01FdnctaU54amMyN2U2TW0yVldjd1Y0LW9QSWtSQlpMWDltbEZlSkxOWlpxdw?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "EN DESCENSO",
-      "movementDelta": -3,
-      "previousCoverage": 1,
-      "newSources": [],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          }
-        ]
-      }
-    },
-    {
-      "eventId": "CHA-2abb896b0e6b",
-      "title": "Parque industrial de San Patricio del Chañar: 400 hectáreas - Agroempresario",
-      "publishedAt": "2026-12-01T08:00:00+00:00",
-      "firstSeen": "2026-12-04T08:29:14.920004+00:00",
-      "lastSeen": "2026-12-01T08:00:00+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "PRODUCCIÓN",
-      "movement": 27,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar",
-        "parque industrial"
-      ],
-      "sources": [
-        "Agroempresario"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdUNzF0cnlGYmpuVWFIMkhaVktya2hYMDZRQzRyMkdoMHZwZEZCdmVEUzJKc1BUOFV4eHEyRkx2RFRGeGNIeFdzYm11TjNTUUxLd3RhblJRSGxrWWZZVnRCSXUzT0VDUUhrY1BZLU5zRGl5MkYwVGxqQXJtYUN0SW5MMnZlOGlEN1UxLVgxYXFQeUVWWkpfTkMyMjREckRqcFRKcXdhVHk?oc=5",
-      "items": [
-        {
-          "title": "Parque industrial de San Patricio del Chañar: 400 hectáreas - Agroempresario",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdUNzF0cnlGYmpuVWFIMkhaVktya2hYMDZRQzRyMkdoMHZwZEZCdmVEUzJKc1BUOFV4eHEyRkx2RFRGeGNIeFdzYm11TjNTUUxLd3RhblJRSGxrWWZZVnRCSXUzT0VDUUhrY1BZLU5zRGl5MkYwVGxqQXJtYUN0SW5MMnZlOGlEN1UxLVgxYXFQeUVWWkpfTkMyMjREckRqcFRKcXdhVHk?oc=5",
-          "publishedAt": "2026-12-01T08:00:00+00:00",
-          "published": "2026-12-01T08:00:00+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdUNzF0cnlGYmpuVWFIMkhaVktya2hYMDZRQzRyMkdoMHZwZEZCdmVEUzJKc1BUOFV4eHEyRkx2RFRGeGNIeFdzYm11TjNTUUxLd3RhblJRSGxrWWZZVnRCSXUzT0VDUUhrY1BZLU5zRGl5MkYwVGxqQXJtYUN0SW5MMnZlOGlEN1UxLVgxYXFQeUVWWkpfTkMyMjREckRqcFRKcXdhVHk?oc=5\" target=\"_blank\">Parque industrial de San Patricio del Chañar: 400 hectáreas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Agroempresario</font>",
-          "source": "Agroempresario",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-04T08:29:14.920004+00:00",
-          "isNew": false,
-          "titleKey": "parque industrial 400 hectareas agroempresario",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdUNzF0cnlGYmpuVWFIMkhaVktya2hYMDZRQzRyMkdoMHZwZEZCdmVEUzJKc1BUOFV4eHEyRkx2RFRGeGNIeFdzYm11TjNTUUxLd3RhblJRSGxrWWZZVnRCSXUzT0VDUUhrY1BZLU5zRGl5MkYwVGxqQXJtYUN0SW5MMnZlOGlEN1UxLVgxYXFQeUVWWkpfTkMyMjREckRqcFRKcXdhVHk?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "RECIENTE",
-      "movementDelta": -3,
-      "previousCoverage": 1,
-      "newSources": [],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar",
-          "Parque Industrial"
-        ],
-        "sectors": [
-          "Parque Industrial"
-        ],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar → Parque Industrial",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          },
-          {
-            "node": "Parque Industrial",
-            "level": "sector",
-            "evidence": "TEXTUAL"
-          }
-        ]
-      }
-    },
-    {
-      "eventId": "CHA-a64a3a07e3b6",
-      "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
-      "publishedAt": "2026-11-28T22:26:12+00:00",
-      "firstSeen": "2026-11-29T01:07:21.362370+00:00",
-      "lastSeen": "2026-11-28T22:26:12+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "SERVICIOS",
-      "movement": 16,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar"
-      ],
-      "sources": [
-        "MejorInformado.com"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
-      "items": [
-        {
-          "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
-          "publishedAt": "2026-11-28T22:26:12+00:00",
-          "published": "2026-11-28T22:26:12+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5\" target=\"_blank\">San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-          "source": "MejorInformado.com",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-29T01:07:21.362370+00:00",
-          "isNew": false,
-          "titleKey": "prepara operativo llegada trabajadores golondrina mejorinformado com",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "EN DESCENSO",
-      "movementDelta": 0,
-      "previousCoverage": 1,
-      "newSources": [],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          }
-        ]
-      }
-    },
-    {
-      "eventId": "CHA-ae3c531b7157",
-      "title": "Alfredo Somagossi, casi cuatro décadas de trabajo y pasión por la fruticultura en El Chañar - Neuquen Informa",
-      "publishedAt": "2026-11-28T18:00:32+00:00",
-      "firstSeen": "2026-11-28T19:47:49.061202+00:00",
-      "lastSeen": "2026-11-28T18:00:32+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "CULTURA / TURISMO",
-      "movement": 16,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "el chañar"
-      ],
-      "sources": [
-        "Neuquen Informa"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2hoWnNEVjFoWG50SEZ2M0FPeGwyTDJOblNNUTM0S2hkQVpSbEtoS0VCM0E3eEFGNmhuVlpVWU14MFVIUFJYN2RZTUVrYXNCMGthbEptTnZHenBkRUUxXzZuZk1JMFpmOTNpS21LdWVHWmE5WlBUenUwaEJ4WDNmVDlWZzhZeEI2aWdaLVdrTVg4aWo0UmhCY0V3OG14anZPMnItMFJFTEp2WXF4N04wNTNpQVVqT3RJejE5RTVneDlnelJmNVhEMGlsa0Z1R0JLNXJKaDVBbXRXaHhrbDhKdzNnM3NwZ9IB6wFBVV95cUxPeGRILVAyXy1NRkV2MkZLa1JNUG11T2NReUhndG9UQnlDaFByVTF1QjJzUF9QN0w1bTczVkFoaVZSZW9ocGRaZ0VqS3Z1aWxISDJFanFwaVlVRE94VUgxZGxGeTA2RTBjTzNFSmtJX1JPOFVtOXZBSTlCOGoyNFlfcnZPTm9LeFVsZE4tM0NJZVdPblRRbzNqY2JMaW4yLTM1dWRkWEgxS25ESTIwbDR5djZUQmpicWlmaXljM25SeUl4RXhrdlkwQ2t5RVdpOW9rRUFRNThiRmVaSXp2QzNtUXU1Xzk5MHA5UmRv?oc=5",
-      "items": [
-        {
-          "title": "Alfredo Somagossi, casi cuatro décadas de trabajo y pasión por la fruticultura en El Chañar - Neuquen Informa",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2hoWnNEVjFoWG50SEZ2M0FPeGwyTDJOblNNUTM0S2hkQVpSbEtoS0VCM0E3eEFGNmhuVlpVWU14MFVIUFJYN2RZTUVrYXNCMGthbEptTnZHenBkRUUxXzZuZk1JMFpmOTNpS21LdWVHWmE5WlBUenUwaEJ4WDNmVDlWZzhZeEI2aWdaLVdrTVg4aWo0UmhCY0V3OG14anZPMnItMFJFTEp2WXF4N04wNTNpQVVqT3RJejE5RTVneDlnelJmNVhEMGlsa0Z1R0JLNXJKaDVBbXRXaHhrbDhKdzNnM3NwZ9IB6wFBVV95cUxPeGRILVAyXy1NRkV2MkZLa1JNUG11T2NReUhndG9UQnlDaFByVTF1QjJzUF9QN0w1bTczVkFoaVZSZW9ocGRaZ0VqS3Z1aWxISDJFanFwaVlVRE94VUgxZGxGeTA2RTBjTzNFSmtJX1JPOFVtOXZBSTlCOGoyNFlfcnZPTm9LeFVsZE4tM0NJZVdPblRRbzNqY2JMaW4yLTM1dWRkWEgxS25ESTIwbDR5djZUQmpicWlmaXljM25SeUl4RXhrdlkwQ2t5RVdpOW9rRUFRNThiRmVaSXp2QzNtUXU1Xzk5MHA5UmRv?oc=5",
-          "publishedAt": "2026-11-28T18:00:32+00:00",
-          "published": "2026-11-28T18:00:32+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2hoWnNEVjFoWG50SEZ2M0FPeGwyTDJOblNNUTM0S2hkQVpSbEtoS0VCM0E3eEFGNmhuVlpVWU14MFVIUFJYN2RZTUVrYXNCMGthbEptTnZHenBkRUUxXzZuZk1JMFpmOTNpS21LdWVHWmE5WlBUenUwaEJ4WDNmVDlWZzhZeEI2aWdaLVdrTVg4aWo0UmhCY0V3OG14anZPMnItMFJFTEp2WXF4N04wNTNpQVVqT3RJejE5RTVneDlnelJmNVhEMGlsa0Z1R0JLNXJKaDVBbXRXaHhrbDhKdzNnM3NwZ9IB6wFBVV95cUxPeGRILVAyXy1NRkV2MkZLa1JNUG11T2NReUhndG9UQnlDaFByVTF1QjJzUF9QN0w1bTczVkFoaVZSZW9ocGRaZ0VqS3Z1aWxISDJFanFwaVlVRE94VUgxZGxGeTA2RTBjTzNFSmtJX1JPOFVtOXZBSTlCOGoyNFlfcnZPTm9LeFVsZE4tM0NJZVdPblRRbzNqY2JMaW4yLTM1dWRkWEgxS25ESTIwbDR5djZUQmpicWlmaXljM25SeUl4RXhrdlkwQ2t5RVdpOW9rRUFRNThiRmVaSXp2QzNtUXU1Xzk5MHA5UmRv?oc=5\" target=\"_blank\">Alfredo Somagossi, casi cuatro décadas de trabajo y pasión por la fruticultura en El Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquen Informa</font>",
-          "source": "Neuquen Informa",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-28T19:47:49.061202+00:00",
-          "isNew": false,
-          "titleKey": "alfredo somagossi casi cuatro decadas trabajo pasion fruticultura informa",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2hoWnNEVjFoWG50SEZ2M0FPeGwyTDJOblNNUTM0S2hkQVpSbEtoS0VCM0E3eEFGNmhuVlpVWU14MFVIUFJYN2RZTUVrYXNCMGthbEptTnZHenBkRUUxXzZuZk1JMFpmOTNpS21LdWVHWmE5WlBUenUwaEJ4WDNmVDlWZzhZeEI2aWdaLVdrTVg4aWo0UmhCY0V3OG14anZPMnItMFJFTEp2WXF4N04wNTNpQVVqT3RJejE5RTVneDlnelJmNVhEMGlsa0Z1R0JLNXJKaDVBbXRXaHhrbDhKdzNnM3NwZ9IB6wFBVV95cUxPeGRILVAyXy1NRkV2MkZLa1JNUG11T2NReUhndG9UQnlDaFByVTF1QjJzUF9QN0w1bTczVkFoaVZSZW9ocGRaZ0VqS3Z1aWxISDJFanFwaVlVRE94VUgxZGxGeTA2RTBjTzNFSmtJX1JPOFVtOXZBSTlCOGoyNFlfcnZPTm9LeFVsZE4tM0NJZVdPblRRbzNqY2JMaW4yLTM1dWRkWEgxS25ESTIwbDR5djZUQmpicWlmaXljM25SeUl4RXhrdlkwQ2t5RVdpOW9rRUFRNThiRmVaSXp2QzNtUXU1Xzk5MHA5UmRv?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "EN DESCENSO",
-      "movementDelta": 0,
-      "previousCoverage": 1,
-      "newSources": [],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "SEÑAL",
-      "incidenceEligible": false,
-      "signalReason": "movimiento informativo / cobertura / diversidad de fuentes",
-      "incidenceReason": null,
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          }
-        ]
-      }
-    },
-    {
-      "eventId": "CHA-e56ca90dbc8a",
-      "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
-      "publishedAt": "2026-11-26T14:29:29+00:00",
-      "firstSeen": "2026-12-05T23:25:15.043388+00:00",
-      "lastSeen": "2026-11-26T14:29:29+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 16,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "bomberos voluntarios"
-      ],
-      "sources": [
-        "Minuto Neuquén"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
-      "items": [
-        {
-          "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
-          "publishedAt": "2026-11-26T14:29:29+00:00",
-          "published": "2026-11-26T14:29:29+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5\" target=\"_blank\">El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
-          "source": "Minuto Neuquén",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\" seguridad bomberos policía",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-05T23:25:15.043388+00:00",
-          "isNew": false,
-          "titleKey": "gobierno destino casi 000 millones bomberos voluntarios cuanto recibira cada cuartel minuto",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "RECIENTE",
-      "movementDelta": 0,
-      "previousCoverage": 1,
-      "newSources": [],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar",
-          "Bomberos Voluntarios"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [
-          "Bomberos Voluntarios"
-        ],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar → Bomberos Voluntarios",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          },
-          {
-            "node": "Bomberos Voluntarios",
-            "level": "institucion",
-            "evidence": "TEXTUAL"
-          }
-        ]
-      }
+      },
+      "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
     },
     {
       "eventId": "CHA-6c9744293869",
@@ -4215,7 +3451,7 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "EN DESCENSO",
+      "lifecycle": "SIN NUEVA COBERTURA",
       "movementDelta": 0,
       "previousCoverage": 1,
       "newSources": [],
@@ -4248,87 +3484,8 @@
             "evidence": "DIRECTA"
           }
         ]
-      }
-    },
-    {
-      "eventId": "CHA-8e81980d3bb7",
-      "title": "El Himno Municipal de San Patricio del Chañar abrió un debate sobre la participación de los artistas locales - NoticiasNQN",
-      "publishedAt": "2026-11-24T10:40:56+00:00",
-      "firstSeen": "2026-11-27T11:16:10.709710+00:00",
-      "lastSeen": "2026-11-24T10:40:56+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "SERVICIOS",
-      "movement": 16,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar"
-      ],
-      "sources": [
-        "NoticiasNQN"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1dNa2ZRVHRadS1mbDR2UE11THo5Ylc5ckZka2Z2TTRXblVRZ0JjZVpKY24zNW8wR2Z6cFhMNjd2aXpjYW5PamU4Q1VKQ1IwVnRsMEV5Uml6ZngtRlhvVU91SERTMVhULWtMZXNXQ01sWkVPVVYzdW5YdmFEY1BCeXQzcGdvaVB4eDlsSnhwS0p1c3VXbkxydHVManFzSEFOdjc5bnRMSXlsekl4TUhHclhlRXZSTU9LQlkxNkozUjRYMWpGMFdxNExJMWVyellNNk5uQVV6ZVgxUVJId1ZyNGhZQnhNWUhRWmNndWFVMURqbExoSjNwWHN30gH_AUFVX3lxTE9rS3RXY2FuMFJ3T01Ka2xqbWg1cldtYnNfWTVldUF0YnBBMjNmVEk0YjVkV2E2Y3lIU0pBNXVFSFI5dk1LYjFYLWZuRnJrV0pPZ2F5Y21wQ05fTlFXYllxYmp1Ml9OM0xZOTdCOTllTW9mTWNLWjdFYzRXMFlZbl9iQ29uUEpiRjlHanl3cDdFZWFsdk56UVVPdkYzZ19ERzg0RkZSWmRCam5RdjF4dHhYZHBkcU1RSWlKR0p0dEJkR3NqalF2WnBucmRvNVN6YkFGUWdqU3JDa3EyMmhUZmNrLThRZ01uU0huNW9oN1F6anh0eFlPaktlZU82Sjd1VQ?oc=5",
-      "items": [
-        {
-          "title": "El Himno Municipal de San Patricio del Chañar abrió un debate sobre la participación de los artistas locales - NoticiasNQN",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1dNa2ZRVHRadS1mbDR2UE11THo5Ylc5ckZka2Z2TTRXblVRZ0JjZVpKY24zNW8wR2Z6cFhMNjd2aXpjYW5PamU4Q1VKQ1IwVnRsMEV5Uml6ZngtRlhvVU91SERTMVhULWtMZXNXQ01sWkVPVVYzdW5YdmFEY1BCeXQzcGdvaVB4eDlsSnhwS0p1c3VXbkxydHVManFzSEFOdjc5bnRMSXlsekl4TUhHclhlRXZSTU9LQlkxNkozUjRYMWpGMFdxNExJMWVyellNNk5uQVV6ZVgxUVJId1ZyNGhZQnhNWUhRWmNndWFVMURqbExoSjNwWHN30gH_AUFVX3lxTE9rS3RXY2FuMFJ3T01Ka2xqbWg1cldtYnNfWTVldUF0YnBBMjNmVEk0YjVkV2E2Y3lIU0pBNXVFSFI5dk1LYjFYLWZuRnJrV0pPZ2F5Y21wQ05fTlFXYllxYmp1Ml9OM0xZOTdCOTllTW9mTWNLWjdFYzRXMFlZbl9iQ29uUEpiRjlHanl3cDdFZWFsdk56UVVPdkYzZ19ERzg0RkZSWmRCam5RdjF4dHhYZHBkcU1RSWlKR0p0dEJkR3NqalF2WnBucmRvNVN6YkFGUWdqU3JDa3EyMmhUZmNrLThRZ01uU0huNW9oN1F6anh0eFlPaktlZU82Sjd1VQ?oc=5",
-          "publishedAt": "2026-11-24T10:40:56+00:00",
-          "published": "2026-11-24T10:40:56+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1dNa2ZRVHRadS1mbDR2UE11THo5Ylc5ckZka2Z2TTRXblVRZ0JjZVpKY24zNW8wR2Z6cFhMNjd2aXpjYW5PamU4Q1VKQ1IwVnRsMEV5Uml6ZngtRlhvVU91SERTMVhULWtMZXNXQ01sWkVPVVYzdW5YdmFEY1BCeXQzcGdvaVB4eDlsSnhwS0p1c3VXbkxydHVManFzSEFOdjc5bnRMSXlsekl4TUhHclhlRXZSTU9LQlkxNkozUjRYMWpGMFdxNExJMWVyellNNk5uQVV6ZVgxUVJId1ZyNGhZQnhNWUhRWmNndWFVMURqbExoSjNwWHN30gH_AUFVX3lxTE9rS3RXY2FuMFJ3T01Ka2xqbWg1cldtYnNfWTVldUF0YnBBMjNmVEk0YjVkV2E2Y3lIU0pBNXVFSFI5dk1LYjFYLWZuRnJrV0pPZ2F5Y21wQ05fTlFXYllxYmp1Ml9OM0xZOTdCOTllTW9mTWNLWjdFYzRXMFlZbl9iQ29uUEpiRjlHanl3cDdFZWFsdk56UVVPdkYzZ19ERzg0RkZSWmRCam5RdjF4dHhYZHBkcU1RSWlKR0p0dEJkR3NqalF2WnBucmRvNVN6YkFGUWdqU3JDa3EyMmhUZmNrLThRZ01uU0huNW9oN1F6anh0eFlPaktlZU82Sjd1VQ?oc=5\" target=\"_blank\">El Himno Municipal de San Patricio del Chañar abrió un debate sobre la participación de los artistas locales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NoticiasNQN</font>",
-          "source": "NoticiasNQN",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-27T11:16:10.709710+00:00",
-          "isNew": false,
-          "titleKey": "himno municipal abrio debate participacion artistas locales noticiasnqn",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1dNa2ZRVHRadS1mbDR2UE11THo5Ylc5ckZka2Z2TTRXblVRZ0JjZVpKY24zNW8wR2Z6cFhMNjd2aXpjYW5PamU4Q1VKQ1IwVnRsMEV5Uml6ZngtRlhvVU91SERTMVhULWtMZXNXQ01sWkVPVVYzdW5YdmFEY1BCeXQzcGdvaVB4eDlsSnhwS0p1c3VXbkxydHVManFzSEFOdjc5bnRMSXlsekl4TUhHclhlRXZSTU9LQlkxNkozUjRYMWpGMFdxNExJMWVyellNNk5uQVV6ZVgxUVJId1ZyNGhZQnhNWUhRWmNndWFVMURqbExoSjNwWHN30gH_AUFVX3lxTE9rS3RXY2FuMFJ3T01Ka2xqbWg1cldtYnNfWTVldUF0YnBBMjNmVEk0YjVkV2E2Y3lIU0pBNXVFSFI5dk1LYjFYLWZuRnJrV0pPZ2F5Y21wQ05fTlFXYllxYmp1Ml9OM0xZOTdCOTllTW9mTWNLWjdFYzRXMFlZbl9iQ29uUEpiRjlHanl3cDdFZWFsdk56UVVPdkYzZ19ERzg0RkZSWmRCam5RdjF4dHhYZHBkcU1RSWlKR0p0dEJkR3NqalF2WnBucmRvNVN6YkFGUWdqU3JDa3EyMmhUZmNrLThRZ01uU0huNW9oN1F6anh0eFlPaktlZU82Sjd1VQ?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "EN DESCENSO",
-      "movementDelta": 0,
-      "previousCoverage": 1,
-      "newSources": [
-        "NoticiasNQN"
-      ],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          }
-        ]
-      }
+      },
+      "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
     },
     {
       "eventId": "CHA-8cc5c45b6b98",
@@ -4499,391 +3656,10 @@
       "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
     }
   ],
-  "items": [
-    {
-      "title": "Carlos Méndez será candidato a intendente de El Chañar - Neuquén News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXphM2FYRGowM1dfNkpsMmlleGdFQkw5RHJFWTBJaWRYS1dudlB4ZkVSdjJ2NDlXWUIzTkhGUV8yaW0zMlY2LTk4a2s3ZUNrYklvSURVRmFZY2FxcmxHblRDeXo5bUlZR0xqaGdWY2ptN3M5YUpCWkt3c0JGRGhQV19tbE8wQlZaV0JNVEYycXdFWFB4ak12NUNhMFNaQQ?oc=5",
-      "publishedAt": "2026-12-04T23:20:00+00:00",
-      "published": "2026-12-04T23:20:00+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNUXphM2FYRGowM1dfNkpsMmlleGdFQkw5RHJFWTBJaWRYS1dudlB4ZkVSdjJ2NDlXWUIzTkhGUV8yaW0zMlY2LTk4a2s3ZUNrYklvSURVRmFZY2FxcmxHblRDeXo5bUlZR0xqaGdWY2ptN3M5YUpCWkt3c0JGRGhQV19tbE8wQlZaV0JNVEYycXdFWFB4ak12NUNhMFNaQQ?oc=5\" target=\"_blank\">Carlos Méndez será candidato a intendente de El Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén News</font>",
-      "source": "Neuquén News",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-05T00:04:13.997647+00:00",
-      "isNew": false,
-      "titleKey": "carlos mendez sera candidato intendente news",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXphM2FYRGowM1dfNkpsMmlleGdFQkw5RHJFWTBJaWRYS1dudlB4ZkVSdjJ2NDlXWUIzTkhGUV8yaW0zMlY2LTk4a2s3ZUNrYklvSURVRmFZY2FxcmxHblRDeXo5bUlZR0xqaGdWY2ptN3M5YUpCWkt3c0JGRGhQV19tbE8wQlZaV0JNVEYycXdFWFB4ak12NUNhMFNaQQ?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Carlos Méndez será candidato a intendente de San Patricio del Chañar por Más por Neuquén - Diario Neuquino",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU5vaUxxbjRvX0ZzT2VNaTNJakEtRmZZWElFZjZJa2c4MUZmN0hPY0NFelBLTHFDLVNqUF9ZZVozQ1FZVy1JWlljWkhVZlNfdElmenVqNFh3QTYxUW02SUU0SGwxSjJEbE5pSXYwbmtMenNvVGJGRkp4OEZFYkZRZk9URk5jSm5TTGRMTG41ZDV6U2FmLWFmUDQwSm1FTGF4RVEtcTBRbWZGOUlvZEFvOEtId3BnRmJwYTJR?oc=5",
-      "publishedAt": "2026-12-04T20:27:36+00:00",
-      "published": "2026-12-04T20:27:36+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU5vaUxxbjRvX0ZzT2VNaTNJakEtRmZZWElFZjZJa2c4MUZmN0hPY0NFelBLTHFDLVNqUF9ZZVozQ1FZVy1JWlljWkhVZlNfdElmenVqNFh3QTYxUW02SUU0SGwxSjJEbE5pSXYwbmtMenNvVGJGRkp4OEZFYkZRZk9URk5jSm5TTGRMTG41ZDV6U2FmLWFmUDQwSm1FTGF4RVEtcTBRbWZGOUlvZEFvOEtId3BnRmJwYTJR?oc=5\" target=\"_blank\">Carlos Méndez será candidato a intendente de San Patricio del Chañar por Más por Neuquén</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Neuquino</font>",
-      "source": "Diario Neuquino",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-05T00:04:13.997647+00:00",
-      "isNew": false,
-      "titleKey": "carlos mendez sera candidato intendente mas diario neuquino",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU5vaUxxbjRvX0ZzT2VNaTNJakEtRmZZWElFZjZJa2c4MUZmN0hPY0NFelBLTHFDLVNqUF9ZZVozQ1FZVy1JWlljWkhVZlNfdElmenVqNFh3QTYxUW02SUU0SGwxSjJEbE5pSXYwbmtMenNvVGJGRkp4OEZFYkZRZk9URk5jSm5TTGRMTG41ZDV6U2FmLWFmUDQwSm1FTGF4RVEtcTBRbWZGOUlvZEFvOEtId3BnRmJwYTJR?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar - Chañar Digital",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
-      "publishedAt": "2026-12-03T18:18:14+00:00",
-      "published": "2026-12-03T18:18:14+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5\" target=\"_blank\">Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-      "source": "Chañar Digital",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-05T17:25:48.466949+00:00",
-      "isNew": false,
-      "titleKey": "lucas werro presento candidatura intendente digital",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
-      "publishedAt": "2026-12-03T13:08:53+00:00",
-      "published": "2026-12-03T13:08:53+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5\" target=\"_blank\">Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-      "source": "MejorInformado.com",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-03T13:43:55.236841+00:00",
-      "isNew": false,
-      "titleKey": "robaron chacra añelo escaparon hacia atraparon heladera colchon mejorinformado com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGlxWFBqckFSdW5hUGZ3am5mZGc3TEhXOTRvbUxXcVE5bXZfc0RHdTJVTkxoWU9ZSGVTVXhBYTdXZzBVUi1mZnk0MGI3U3NEWGF2ZzVPWjhLelA0Rkd0OWZNcjJURkl4bUJIc3ItU0NRbWVpNHd4NUVZWkp4aDVDVFFVaUlDSmQyVFRBN1JpbzBMN0xvcUJ4dWYxeUwyMml5T1NId09zdko1R1lfWnlnSlI2aERlX0kwQ09HaNIBwgFBVV95cUxQb0F4U0VZV0U2ZG9lUGJzNkREazBZUElLN3UtZlVGTk9OQVFQcmpRME5aLVRUV3VZQnFFMnZnS215VnZkbEVsWHE5MTFHZXVrUGRFZlVhSFNrOE1LclRmdlBsbl9zc2FpRkNlV3k3SUE1WkF2RThCZ3Fzclptc1FDNk4tSVVCVVJoTkxnTnMtVFl0VGJ5X1FOZzZHM2RUYlI1ZmswOTJEMEQyU1JWSDdSR2dNUnZoUVdDTTZHTUxMQzNuZw?oc=5",
-      "publishedAt": "2026-12-02T21:25:00+00:00",
-      "published": "2026-12-02T21:25:00+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGlxWFBqckFSdW5hUGZ3am5mZGc3TEhXOTRvbUxXcVE5bXZfc0RHdTJVTkxoWU9ZSGVTVXhBYTdXZzBVUi1mZnk0MGI3U3NEWGF2ZzVPWjhLelA0Rkd0OWZNcjJURkl4bUJIc3ItU0NRbWVpNHd4NUVZWkp4aDVDVFFVaUlDSmQyVFRBN1JpbzBMN0xvcUJ4dWYxeUwyMml5T1NId09zdko1R1lfWnlnSlI2aERlX0kwQ09HaNIBwgFBVV95cUxQb0F4U0VZV0U2ZG9lUGJzNkREazBZUElLN3UtZlVGTk9OQVFQcmpRME5aLVRUV3VZQnFFMnZnS215VnZkbEVsWHE5MTFHZXVrUGRFZlVhSFNrOE1LclRmdlBsbl9zc2FpRkNlV3k3SUE1WkF2RThCZ3Fzclptc1FDNk4tSVVCVVJoTkxnTnMtVFl0VGJ5X1FOZzZHM2RUYlI1ZmswOTJEMEQyU1JWSDdSR2dNUnZoUVdDTTZHTUxMQzNuZw?oc=5\" target=\"_blank\">Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lmneuquen.com</font>",
-      "source": "Lmneuquen.com",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-03T13:43:55.236841+00:00",
-      "isNew": false,
-      "titleKey": "elecciones 2027 marcelo rucci reunio intendente lmneuquen com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGlxWFBqckFSdW5hUGZ3am5mZGc3TEhXOTRvbUxXcVE5bXZfc0RHdTJVTkxoWU9ZSGVTVXhBYTdXZzBVUi1mZnk0MGI3U3NEWGF2ZzVPWjhLelA0Rkd0OWZNcjJURkl4bUJIc3ItU0NRbWVpNHd4NUVZWkp4aDVDVFFVaUlDSmQyVFRBN1JpbzBMN0xvcUJ4dWYxeUwyMml5T1NId09zdko1R1lfWnlnSlI2aERlX0kwQ09HaNIBwgFBVV95cUxQb0F4U0VZV0U2ZG9lUGJzNkREazBZUElLN3UtZlVGTk9OQVFQcmpRME5aLVRUV3VZQnFFMnZnS215VnZkbEVsWHE5MTFHZXVrUGRFZlVhSFNrOE1LclRmdlBsbl9zc2FpRkNlV3k3SUE1WkF2RThCZ3Fzclptc1FDNk4tSVVCVVJoTkxnTnMtVFl0VGJ5X1FOZzZHM2RUYlI1ZmswOTJEMEQyU1JWSDdSR2dNUnZoUVdDTTZHTUxMQzNuZw?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "San Patricio del Chañar: lo condenaron a tres años de prisión condicional por balear una casa y colaborar con el narcomenudeo - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaGt4WlZ5Yi05NFdpT2hWOFhPNkFyTG15cjVxRDFGUXdPWDFjMU96UEEtZWNHWVhCQ2Rod3c3eVpBRndaLVM1TUtIYmhKVHdYZjVKMjZlYjZXdW5hdURMVVdXcmZkZE1YN2hlOHJGU0pVMV95R0xVMmpIWE9MUndFclZHbXgzQWNEa194cWtzNV9fNUpQRGNqSlFWTl9UdFZmcUxxQVV4aVZFVlU0cmZ4SEE3alZiMDlkTnlZZGU4Wm1LMC1HV1FLQWNfejdEa0tkSTdCTEp0QVZyWERaR2RoLVFBVVZkXzUyM2xUb25jUjV1Tmlac1MzV2MzMTJkY1XSAYcCQVVfeXFMTTk0dE1yUktXaVFKcE1BaC1vbFkxYnpwLVZpZnROR2gyeFFSZFRZcmU2eFFiLVlvZ3V2TDlKazluMVJrem0wN1ZMT1QtVmVSZGVxNEtuSlk1Z1NWSm9rYjJmUGVGVWR5TFdIc0U4eEpySzdNalhhUnpJT0FETFZ2STJjcjFqZFZKUWczTUhBNS1fdjMtM3dZN1NzQ0piSjB0UERyMlF5T1RKTXY2djhTRVZ6UlR3T3psb0pfX09hYVRGUGtHVnFwLVVvazM5VmszdlBPQ3Rjb0hHbklNdGVTTS1yUlR1ZjVfVklET2ZIRFVORmRsU0Ribk9BcmJaYS1oTDNWdWZ1SGM?oc=5",
-      "publishedAt": "2026-12-01T17:23:06+00:00",
-      "published": "2026-12-01T17:23:06+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaGt4WlZ5Yi05NFdpT2hWOFhPNkFyTG15cjVxRDFGUXdPWDFjMU96UEEtZWNHWVhCQ2Rod3c3eVpBRndaLVM1TUtIYmhKVHdYZjVKMjZlYjZXdW5hdURMVVdXcmZkZE1YN2hlOHJGU0pVMV95R0xVMmpIWE9MUndFclZHbXgzQWNEa194cWtzNV9fNUpQRGNqSlFWTl9UdFZmcUxxQVV4aVZFVlU0cmZ4SEE3alZiMDlkTnlZZGU4Wm1LMC1HV1FLQWNfejdEa0tkSTdCTEp0QVZyWERaR2RoLVFBVVZkXzUyM2xUb25jUjV1Tmlac1MzV2MzMTJkY1XSAYcCQVVfeXFMTTk0dE1yUktXaVFKcE1BaC1vbFkxYnpwLVZpZnROR2gyeFFSZFRZcmU2eFFiLVlvZ3V2TDlKazluMVJrem0wN1ZMT1QtVmVSZGVxNEtuSlk1Z1NWSm9rYjJmUGVGVWR5TFdIc0U4eEpySzdNalhhUnpJT0FETFZ2STJjcjFqZFZKUWczTUhBNS1fdjMtM3dZN1NzQ0piSjB0UERyMlF5T1RKTXY2djhTRVZ6UlR3T3psb0pfX09hYVRGUGtHVnFwLVVvazM5VmszdlBPQ3Rjb0hHbklNdGVTTS1yUlR1ZjVfVklET2ZIRFVORmRsU0Ribk9BcmJaYS1oTDNWdWZ1SGM?oc=5\" target=\"_blank\">San Patricio del Chañar: lo condenaron a tres años de prisión condicional por balear una casa y colaborar con el narcomenudeo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
-      "source": "Diario Río Negro",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-02T11:09:34.359206+00:00",
-      "isNew": false,
-      "titleKey": "condenaron tres años prision condicional balear casa colaborar narcomenudeo diario rio negro",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaGt4WlZ5Yi05NFdpT2hWOFhPNkFyTG15cjVxRDFGUXdPWDFjMU96UEEtZWNHWVhCQ2Rod3c3eVpBRndaLVM1TUtIYmhKVHdYZjVKMjZlYjZXdW5hdURMVVdXcmZkZE1YN2hlOHJGU0pVMV95R0xVMmpIWE9MUndFclZHbXgzQWNEa194cWtzNV9fNUpQRGNqSlFWTl9UdFZmcUxxQVV4aVZFVlU0cmZ4SEE3alZiMDlkTnlZZGU4Wm1LMC1HV1FLQWNfejdEa0tkSTdCTEp0QVZyWERaR2RoLVFBVVZkXzUyM2xUb25jUjV1Tmlac1MzV2MzMTJkY1XSAYcCQVVfeXFMTTk0dE1yUktXaVFKcE1BaC1vbFkxYnpwLVZpZnROR2gyeFFSZFRZcmU2eFFiLVlvZ3V2TDlKazluMVJrem0wN1ZMT1QtVmVSZGVxNEtuSlk1Z1NWSm9rYjJmUGVGVWR5TFdIc0U4eEpySzdNalhhUnpJT0FETFZ2STJjcjFqZFZKUWczTUhBNS1fdjMtM3dZN1NzQ0piSjB0UERyMlF5T1RKTXY2djhTRVZ6UlR3T3psb0pfX09hYVRGUGtHVnFwLVVvazM5VmszdlBPQ3Rjb0hHbklNdGVTTS1yUlR1ZjVfVklET2ZIRFVORmRsU0Ribk9BcmJaYS1oTDNWdWZ1SGM?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Corte programado en sectores de San Patricio del Chañar el 3/12/26 - EPEN",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWhsVThRcmUzOUJ5c1EwZFppTUc3dTdQY2JwRzRLRHdLMkZ6UHREYjJRTzBVZ25MYm1qSTRPMldmUEQxMEVmNkhYaklTRVY1ZmVOelVQVzdnNVV2cTQ2NXdzSEpYUE5YcHJ1ODg1ZTdzWGdQalpCSXRiTktHZzh5eDQ0Z0s5RzVFeXpvT25qMnRXSHdYMVEtZTBnbVNXZkdRTEJENDMzNV9KUEVKUUhiRmRn?oc=5",
-      "publishedAt": "2026-12-01T15:42:00+00:00",
-      "published": "2026-12-01T15:42:00+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWhsVThRcmUzOUJ5c1EwZFppTUc3dTdQY2JwRzRLRHdLMkZ6UHREYjJRTzBVZ25MYm1qSTRPMldmUEQxMEVmNkhYaklTRVY1ZmVOelVQVzdnNVV2cTQ2NXdzSEpYUE5YcHJ1ODg1ZTdzWGdQalpCSXRiTktHZzh5eDQ0Z0s5RzVFeXpvT25qMnRXSHdYMVEtZTBnbVNXZkdRTEJENDMzNV9KUEVKUUhiRmRn?oc=5\" target=\"_blank\">Corte programado en sectores de San Patricio del Chañar el 3/12/26</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EPEN</font>",
-      "source": "EPEN",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:epen.gov.ar \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-02T11:09:34.359206+00:00",
-      "isNew": false,
-      "titleKey": "corte programado sectores epen",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWhsVThRcmUzOUJ5c1EwZFppTUc3dTdQY2JwRzRLRHdLMkZ6UHREYjJRTzBVZ25MYm1qSTRPMldmUEQxMEVmNkhYaklTRVY1ZmVOelVQVzdnNVV2cTQ2NXdzSEpYUE5YcHJ1ODg1ZTdzWGdQalpCSXRiTktHZzh5eDQ0Z0s5RzVFeXpvT25qMnRXSHdYMVEtZTBnbVNXZkdRTEJENDMzNV9KUEVKUUhiRmRn?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” - Diario Río Negro",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUxNNERxcW5sNzQ0c1JwbGpJSWc2SGcxeDdvU0ZRdFZncnlBdkZqRXRpLVVpUUZkYWM2aU9sODBEeFZNQzhtbmRfVTd1ckU2R0dNR01uT2szQkI4OGtGQ0VWZm1zVUUzWU01WE0tZ25TYjFYZ3RCSkJHQW5vb3FyeEYwN3NRbGprZnVHTzBocnRZTHZXdHEwcTY1bHJIS0VtbnNYS0xqbGxIMFpDTVFzMWxlOHF3YjJaRC1DZGRvSWc4R0M1S2pfWk5Rek5fV0VtMFA0QU5IcmZ6bkVLNGNGV2VVV1RPa0RkTDZn0gHzAUFVX3lxTE5lN1NEUXhUa3AwNklCcUV6SkVtVUFaem14akE5SjdkQU5KendhdFJqcGVzbk1jWmE0STEtLWdMQ216SmRrenh1Zllkb1h1b1hPWkIxMFlWZUFsZmNIbWJadENXNFMtWFJmZ25uYm94VGg0dlVjV3ZGV0J5VV85RlNMRWQzc0dMbWhxQUpSV1F0VkU4SnJWTDFaNnc0RDlfX2drLUJWRU1wYzlwMHJvYWxDM2VmcUFwVHdLcGJHM1JsWUV2aGFfb01FdnctaU54amMyN2U2TW0yVldjd1Y0LW9QSWtSQlpMWDltbEZlSkxOWlpxdw?oc=5",
-      "publishedAt": "2026-12-01T15:38:42+00:00",
-      "published": "2026-12-01T15:38:42+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUxNNERxcW5sNzQ0c1JwbGpJSWc2SGcxeDdvU0ZRdFZncnlBdkZqRXRpLVVpUUZkYWM2aU9sODBEeFZNQzhtbmRfVTd1ckU2R0dNR01uT2szQkI4OGtGQ0VWZm1zVUUzWU01WE0tZ25TYjFYZ3RCSkJHQW5vb3FyeEYwN3NRbGprZnVHTzBocnRZTHZXdHEwcTY1bHJIS0VtbnNYS0xqbGxIMFpDTVFzMWxlOHF3YjJaRC1DZGRvSWc4R0M1S2pfWk5Rek5fV0VtMFA0QU5IcmZ6bkVLNGNGV2VVV1RPa0RkTDZn0gHzAUFVX3lxTE5lN1NEUXhUa3AwNklCcUV6SkVtVUFaem14akE5SjdkQU5KendhdFJqcGVzbk1jWmE0STEtLWdMQ216SmRrenh1Zllkb1h1b1hPWkIxMFlWZUFsZmNIbWJadENXNFMtWFJmZ25uYm94VGg0dlVjV3ZGV0J5VV85RlNMRWQzc0dMbWhxQUpSV1F0VkU4SnJWTDFaNnc0RDlfX2drLUJWRU1wYzlwMHJvYWxDM2VmcUFwVHdLcGJHM1JsWUV2aGFfb01FdnctaU54amMyN2U2TW0yVldjd1Y0LW9QSWtSQlpMWDltbEZlSkxOWlpxdw?oc=5\" target=\"_blank\">Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
-      "source": "Diario Río Negro",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-02T11:09:34.359206+00:00",
-      "isNew": false,
-      "titleKey": "gonzalo nuñez queremos sea protagonista solamente corredor vaca muerta diario rio negro",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUxNNERxcW5sNzQ0c1JwbGpJSWc2SGcxeDdvU0ZRdFZncnlBdkZqRXRpLVVpUUZkYWM2aU9sODBEeFZNQzhtbmRfVTd1ckU2R0dNR01uT2szQkI4OGtGQ0VWZm1zVUUzWU01WE0tZ25TYjFYZ3RCSkJHQW5vb3FyeEYwN3NRbGprZnVHTzBocnRZTHZXdHEwcTY1bHJIS0VtbnNYS0xqbGxIMFpDTVFzMWxlOHF3YjJaRC1DZGRvSWc4R0M1S2pfWk5Rek5fV0VtMFA0QU5IcmZ6bkVLNGNGV2VVV1RPa0RkTDZn0gHzAUFVX3lxTE5lN1NEUXhUa3AwNklCcUV6SkVtVUFaem14akE5SjdkQU5KendhdFJqcGVzbk1jWmE0STEtLWdMQ216SmRrenh1Zllkb1h1b1hPWkIxMFlWZUFsZmNIbWJadENXNFMtWFJmZ25uYm94VGg0dlVjV3ZGV0J5VV85RlNMRWQzc0dMbWhxQUpSV1F0VkU4SnJWTDFaNnc0RDlfX2drLUJWRU1wYzlwMHJvYWxDM2VmcUFwVHdLcGJHM1JsWUV2aGFfb01FdnctaU54amMyN2U2TW0yVldjd1Y0LW9QSWtSQlpMWDltbEZlSkxOWlpxdw?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Parque industrial de San Patricio del Chañar: 400 hectáreas - Agroempresario",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdUNzF0cnlGYmpuVWFIMkhaVktya2hYMDZRQzRyMkdoMHZwZEZCdmVEUzJKc1BUOFV4eHEyRkx2RFRGeGNIeFdzYm11TjNTUUxLd3RhblJRSGxrWWZZVnRCSXUzT0VDUUhrY1BZLU5zRGl5MkYwVGxqQXJtYUN0SW5MMnZlOGlEN1UxLVgxYXFQeUVWWkpfTkMyMjREckRqcFRKcXdhVHk?oc=5",
-      "publishedAt": "2026-12-01T08:00:00+00:00",
-      "published": "2026-12-01T08:00:00+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdUNzF0cnlGYmpuVWFIMkhaVktya2hYMDZRQzRyMkdoMHZwZEZCdmVEUzJKc1BUOFV4eHEyRkx2RFRGeGNIeFdzYm11TjNTUUxLd3RhblJRSGxrWWZZVnRCSXUzT0VDUUhrY1BZLU5zRGl5MkYwVGxqQXJtYUN0SW5MMnZlOGlEN1UxLVgxYXFQeUVWWkpfTkMyMjREckRqcFRKcXdhVHk?oc=5\" target=\"_blank\">Parque industrial de San Patricio del Chañar: 400 hectáreas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Agroempresario</font>",
-      "source": "Agroempresario",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-04T08:29:14.920004+00:00",
-      "isNew": false,
-      "titleKey": "parque industrial 400 hectareas agroempresario",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXdUNzF0cnlGYmpuVWFIMkhaVktya2hYMDZRQzRyMkdoMHZwZEZCdmVEUzJKc1BUOFV4eHEyRkx2RFRGeGNIeFdzYm11TjNTUUxLd3RhblJRSGxrWWZZVnRCSXUzT0VDUUhrY1BZLU5zRGl5MkYwVGxqQXJtYUN0SW5MMnZlOGlEN1UxLVgxYXFQeUVWWkpfTkMyMjREckRqcFRKcXdhVHk?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Gonzalo Núñez confirmó que buscará la reelección en San Patricio del Chañar - Chañar Digital",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcG5DNHB0VGNjT1A1WVZBNmNUeGkwV3BKWE5BdW5pNzViRUJTVTlrTHlVeThDeWNheThCaU1uN3N4cWtwRDJPWDEtV2RLNkRmWWtiVjRteHY4cWtsS3N2end5dGRsc2hIWWNVYnJIbnd1Y09kTDFxbWhhUk9YNXUzUXU2ZWFzVWxraWFsS1J4S3ZCb2w3WklDS2FWTjhMdHpwOFVhM19qWFVwcTZkeE5vMFBxaGJSVno5WlFzdGNBYmhmX1FmVTEyMkVjXzJBMFpjY0dDeld3?oc=5",
-      "publishedAt": "2026-12-01T00:58:03+00:00",
-      "published": "2026-12-01T00:58:03+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcG5DNHB0VGNjT1A1WVZBNmNUeGkwV3BKWE5BdW5pNzViRUJTVTlrTHlVeThDeWNheThCaU1uN3N4cWtwRDJPWDEtV2RLNkRmWWtiVjRteHY4cWtsS3N2end5dGRsc2hIWWNVYnJIbnd1Y09kTDFxbWhhUk9YNXUzUXU2ZWFzVWxraWFsS1J4S3ZCb2w3WklDS2FWTjhMdHpwOFVhM19qWFVwcTZkeE5vMFBxaGJSVno5WlFzdGNBYmhmX1FmVTEyMkVjXzJBMFpjY0dDeld3?oc=5\" target=\"_blank\">Gonzalo Núñez confirmó que buscará la reelección en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-      "source": "Chañar Digital",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-01T12:02:58.263964+00:00",
-      "isNew": false,
-      "titleKey": "gonzalo nuñez confirmo buscara reeleccion digital",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcG5DNHB0VGNjT1A1WVZBNmNUeGkwV3BKWE5BdW5pNzViRUJTVTlrTHlVeThDeWNheThCaU1uN3N4cWtwRDJPWDEtV2RLNkRmWWtiVjRteHY4cWtsS3N2end5dGRsc2hIWWNVYnJIbnd1Y09kTDFxbWhhUk9YNXUzUXU2ZWFzVWxraWFsS1J4S3ZCb2w3WklDS2FWTjhMdHpwOFVhM19qWFVwcTZkeE5vMFBxaGJSVno5WlFzdGNBYmhmX1FmVTEyMkVjXzJBMFpjY0dDeld3?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
-      "publishedAt": "2026-11-28T22:26:12+00:00",
-      "published": "2026-11-28T22:26:12+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5\" target=\"_blank\">San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-      "source": "MejorInformado.com",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-29T01:07:21.362370+00:00",
-      "isNew": false,
-      "titleKey": "prepara operativo llegada trabajadores golondrina mejorinformado com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNVlJSXB4Z08wSHo0OHVkUTgtd1FHQ0ZPUmc5anJNZzFlSE5DMjdlR3MxcjNsSXRMb0V3ekxUOHkwMmF6OHMwMGQtc092M2IyQW9ZVzhWSTA0SEptY2N0VVBHNUUtQ3BrQ296a1J3SzBXbmZqVk43RnR0bHFDbURaQlhtVS1qNGJpTGloSGhpYjNadnh0X3RoYUN4Ti05TUFVRVNNaFlvSHN0Z0NhZUR2WjV1d2N0WlNGdFNF0gG7AUFVX3lxTE81WUlJcHhnTzBIejQ4dWRROC13UUdDRk9SZzlqck1nMWVITkMyN2VHczFyM2xJdExvRXd6TFQ4eTAyYXo4czAwZC1zT3YzYjJBb1lXOFZJMDRISm1jY3RVUEc1RS1DcGtDb3prUndLMFduZmpWTjdGdHRscUNtRFpCWG1VLWo0YmlMaWhIaGliM1p2eHRfdGhhQ3hOLTlNQVVFU01oWW9Ic3RnQ2FlRHZaNXV3Y3RaU0Z0U0U?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Alfredo Somagossi, casi cuatro décadas de trabajo y pasión por la fruticultura en El Chañar - Neuquen Informa",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2hoWnNEVjFoWG50SEZ2M0FPeGwyTDJOblNNUTM0S2hkQVpSbEtoS0VCM0E3eEFGNmhuVlpVWU14MFVIUFJYN2RZTUVrYXNCMGthbEptTnZHenBkRUUxXzZuZk1JMFpmOTNpS21LdWVHWmE5WlBUenUwaEJ4WDNmVDlWZzhZeEI2aWdaLVdrTVg4aWo0UmhCY0V3OG14anZPMnItMFJFTEp2WXF4N04wNTNpQVVqT3RJejE5RTVneDlnelJmNVhEMGlsa0Z1R0JLNXJKaDVBbXRXaHhrbDhKdzNnM3NwZ9IB6wFBVV95cUxPeGRILVAyXy1NRkV2MkZLa1JNUG11T2NReUhndG9UQnlDaFByVTF1QjJzUF9QN0w1bTczVkFoaVZSZW9ocGRaZ0VqS3Z1aWxISDJFanFwaVlVRE94VUgxZGxGeTA2RTBjTzNFSmtJX1JPOFVtOXZBSTlCOGoyNFlfcnZPTm9LeFVsZE4tM0NJZVdPblRRbzNqY2JMaW4yLTM1dWRkWEgxS25ESTIwbDR5djZUQmpicWlmaXljM25SeUl4RXhrdlkwQ2t5RVdpOW9rRUFRNThiRmVaSXp2QzNtUXU1Xzk5MHA5UmRv?oc=5",
-      "publishedAt": "2026-11-28T18:00:32+00:00",
-      "published": "2026-11-28T18:00:32+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2hoWnNEVjFoWG50SEZ2M0FPeGwyTDJOblNNUTM0S2hkQVpSbEtoS0VCM0E3eEFGNmhuVlpVWU14MFVIUFJYN2RZTUVrYXNCMGthbEptTnZHenBkRUUxXzZuZk1JMFpmOTNpS21LdWVHWmE5WlBUenUwaEJ4WDNmVDlWZzhZeEI2aWdaLVdrTVg4aWo0UmhCY0V3OG14anZPMnItMFJFTEp2WXF4N04wNTNpQVVqT3RJejE5RTVneDlnelJmNVhEMGlsa0Z1R0JLNXJKaDVBbXRXaHhrbDhKdzNnM3NwZ9IB6wFBVV95cUxPeGRILVAyXy1NRkV2MkZLa1JNUG11T2NReUhndG9UQnlDaFByVTF1QjJzUF9QN0w1bTczVkFoaVZSZW9ocGRaZ0VqS3Z1aWxISDJFanFwaVlVRE94VUgxZGxGeTA2RTBjTzNFSmtJX1JPOFVtOXZBSTlCOGoyNFlfcnZPTm9LeFVsZE4tM0NJZVdPblRRbzNqY2JMaW4yLTM1dWRkWEgxS25ESTIwbDR5djZUQmpicWlmaXljM25SeUl4RXhrdlkwQ2t5RVdpOW9rRUFRNThiRmVaSXp2QzNtUXU1Xzk5MHA5UmRv?oc=5\" target=\"_blank\">Alfredo Somagossi, casi cuatro décadas de trabajo y pasión por la fruticultura en El Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquen Informa</font>",
-      "source": "Neuquen Informa",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-28T19:47:49.061202+00:00",
-      "isNew": false,
-      "titleKey": "alfredo somagossi casi cuatro decadas trabajo pasion fruticultura informa",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2hoWnNEVjFoWG50SEZ2M0FPeGwyTDJOblNNUTM0S2hkQVpSbEtoS0VCM0E3eEFGNmhuVlpVWU14MFVIUFJYN2RZTUVrYXNCMGthbEptTnZHenBkRUUxXzZuZk1JMFpmOTNpS21LdWVHWmE5WlBUenUwaEJ4WDNmVDlWZzhZeEI2aWdaLVdrTVg4aWo0UmhCY0V3OG14anZPMnItMFJFTEp2WXF4N04wNTNpQVVqT3RJejE5RTVneDlnelJmNVhEMGlsa0Z1R0JLNXJKaDVBbXRXaHhrbDhKdzNnM3NwZ9IB6wFBVV95cUxPeGRILVAyXy1NRkV2MkZLa1JNUG11T2NReUhndG9UQnlDaFByVTF1QjJzUF9QN0w1bTczVkFoaVZSZW9ocGRaZ0VqS3Z1aWxISDJFanFwaVlVRE94VUgxZGxGeTA2RTBjTzNFSmtJX1JPOFVtOXZBSTlCOGoyNFlfcnZPTm9LeFVsZE4tM0NJZVdPblRRbzNqY2JMaW4yLTM1dWRkWEgxS25ESTIwbDR5djZUQmpicWlmaXljM25SeUl4RXhrdlkwQ2t5RVdpOW9rRUFRNThiRmVaSXp2QzNtUXU1Xzk5MHA5UmRv?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - mpfneuquen",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
-      "publishedAt": "2026-11-26T19:07:22+00:00",
-      "published": "2026-11-26T19:07:22+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5\" target=\"_blank\">Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mpfneuquen</font>",
-      "source": "mpfneuquen",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-03T13:43:55.236841+00:00",
-      "isNew": false,
-      "titleKey": "acuerdan penas condicionales dos hombres vender droga mpfneuquen",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
-      "publishedAt": "2026-11-26T18:06:08+00:00",
-      "published": "2026-11-26T18:06:08+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5\" target=\"_blank\">San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-      "source": "MejorInformado.com",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:mejorinformado.com \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-26T18:54:31.974819+00:00",
-      "isNew": false,
-      "titleKey": "condenaron dos integrantes red narco movio millones mejorinformado com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Preparan controles ante la llegada de trabajadores golondrinas a San Patricio del Chañar - Chañar Digital",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEtfdmUxb2JESWVGTmZ5ZnpCeGt1MXdmTjVQVlFMOC0tXzhQWGU2NF9FLVpkUGIxNzZWR2w5TjVYQnVlRUFIVzNvT0tTRmJhdU5xR1JxWG9ZX2Y5bzlONmJtSlc0VVVNeGVsMHdtMG03YWlHQXJhTjFNTzBIR0Z5WmpPTUFKY2VnZk16UlBDT2IwVzU3c3piMkZ0UGRZZzUzUXF1TG5NbG5PbWZIOGxTSDJFSVZibUlEcWhKUnBySHVjYlVWdUg2MUhZWGhSV2hsd2g3ZlpPVFIxdm8?oc=5",
-      "publishedAt": "2026-11-26T16:24:25+00:00",
-      "published": "2026-11-26T16:24:25+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEtfdmUxb2JESWVGTmZ5ZnpCeGt1MXdmTjVQVlFMOC0tXzhQWGU2NF9FLVpkUGIxNzZWR2w5TjVYQnVlRUFIVzNvT0tTRmJhdU5xR1JxWG9ZX2Y5bzlONmJtSlc0VVVNeGVsMHdtMG03YWlHQXJhTjFNTzBIR0Z5WmpPTUFKY2VnZk16UlBDT2IwVzU3c3piMkZ0UGRZZzUzUXF1TG5NbG5PbWZIOGxTSDJFSVZibUlEcWhKUnBySHVjYlVWdUg2MUhZWGhSV2hsd2g3ZlpPVFIxdm8?oc=5\" target=\"_blank\">Preparan controles ante la llegada de trabajadores golondrinas a San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-      "source": "Chañar Digital",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-27T02:04:50.417993+00:00",
-      "isNew": false,
-      "titleKey": "preparan controles ante llegada trabajadores golondrinas digital",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEtfdmUxb2JESWVGTmZ5ZnpCeGt1MXdmTjVQVlFMOC0tXzhQWGU2NF9FLVpkUGIxNzZWR2w5TjVYQnVlRUFIVzNvT0tTRmJhdU5xR1JxWG9ZX2Y5bzlONmJtSlc0VVVNeGVsMHdtMG03YWlHQXJhTjFNTzBIR0Z5WmpPTUFKY2VnZk16UlBDT2IwVzU3c3piMkZ0UGRZZzUzUXF1TG5NbG5PbWZIOGxTSDJFSVZibUlEcWhKUnBySHVjYlVWdUg2MUhZWGhSV2hsd2g3ZlpPVFIxdm8?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
-      "publishedAt": "2026-11-26T14:29:29+00:00",
-      "published": "2026-11-26T14:29:29+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5\" target=\"_blank\">El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
-      "source": "Minuto Neuquén",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\" seguridad bomberos policía",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-05T23:25:15.043388+00:00",
-      "isNew": false,
-      "titleKey": "gobierno destino casi 000 millones bomberos voluntarios cuanto recibira cada cuartel minuto",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Educación, viviendas y deportes: las obras en El Chañar - Diariamente Neuquén",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2RELURPM3hHZm53UVVYYmdEU1d1MThkVTBITWVWanFRX2U4TmFqWDJjWWp0QlZuNnNsTXRuZ2pGck1CSWxGQWc4RXp2MnBOUE9IQXJNbElXTlpGSGFqQTRVSFI5SzBqN0FSOThYSU5IVktqdkpKTjZ1d0c4NHUxU2x3RV81ZXF3N3ppVG9PY0ZRY3FmUEh5YTNteXBUUDM0WUhidk1NQTRzSVQxM1JqaHZDMV9DQkps0gG-AUFVX3lxTE9GYUFfY2pwb0l0N19kamE4dnpSbE56VlJWTlJkNjJxT0lwUDFvcjl1ZXZvWEdEMFZISi1RWk5PVURLRnM3eG9XU05mTFN5c2hYMWNUbFdpV0FRRThWNkVERjdFbWNiUHJ3dHZlR0R1SThDNjYwS3lJanhRR1J6VVFDS0dsdERCa3pGV0lObmxCdEhMcFFkZFFoQjhKMktJR2cxekxxSDRJUVdmc252R0t1bjlaa2IzTmN1a0lISXc?oc=5",
-      "publishedAt": "2026-11-25T10:11:32+00:00",
-      "published": "2026-11-25T10:11:32+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2RELURPM3hHZm53UVVYYmdEU1d1MThkVTBITWVWanFRX2U4TmFqWDJjWWp0QlZuNnNsTXRuZ2pGck1CSWxGQWc4RXp2MnBOUE9IQXJNbElXTlpGSGFqQTRVSFI5SzBqN0FSOThYSU5IVktqdkpKTjZ1d0c4NHUxU2x3RV81ZXF3N3ppVG9PY0ZRY3FmUEh5YTNteXBUUDM0WUhidk1NQTRzSVQxM1JqaHZDMV9DQkps0gG-AUFVX3lxTE9GYUFfY2pwb0l0N19kamE4dnpSbE56VlJWTlJkNjJxT0lwUDFvcjl1ZXZvWEdEMFZISi1RWk5PVURLRnM3eG9XU05mTFN5c2hYMWNUbFdpV0FRRThWNkVERjdFbWNiUHJ3dHZlR0R1SThDNjYwS3lJanhRR1J6VVFDS0dsdERCa3pGV0lObmxCdEhMcFFkZFFoQjhKMktJR2cxekxxSDRJUVdmc252R0t1bjlaa2IzTmN1a0lISXc?oc=5\" target=\"_blank\">Educación, viviendas y deportes: las obras en El Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diariamente Neuquén</font>",
-      "source": "Diariamente Neuquén",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-26T00:09:13.760699+00:00",
-      "isNew": false,
-      "titleKey": "educacion viviendas deportes obras diariamente",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2RELURPM3hHZm53UVVYYmdEU1d1MThkVTBITWVWanFRX2U4TmFqWDJjWWp0QlZuNnNsTXRuZ2pGck1CSWxGQWc4RXp2MnBOUE9IQXJNbElXTlpGSGFqQTRVSFI5SzBqN0FSOThYSU5IVktqdkpKTjZ1d0c4NHUxU2x3RV81ZXF3N3ppVG9PY0ZRY3FmUEh5YTNteXBUUDM0WUhidk1NQTRzSVQxM1JqaHZDMV9DQkps0gG-AUFVX3lxTE9GYUFfY2pwb0l0N19kamE4dnpSbE56VlJWTlJkNjJxT0lwUDFvcjl1ZXZvWEdEMFZISi1RWk5PVURLRnM3eG9XU05mTFN5c2hYMWNUbFdpV0FRRThWNkVERjdFbWNiUHJ3dHZlR0R1SThDNjYwS3lJanhRR1J6VVFDS0dsdERCa3pGV0lObmxCdEhMcFFkZFFoQjhKMktJR2cxekxxSDRJUVdmc252R0t1bjlaa2IzTmN1a0lISXc?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo - AMCUMBRE 1400",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5",
-      "publishedAt": "2026-11-24T11:25:53+00:00",
-      "published": "2026-11-24T11:25:53+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5\" target=\"_blank\">Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AMCUMBRE 1400</font>",
-      "source": "AMCUMBRE 1400",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-24T22:41:59.700922+00:00",
-      "isNew": false,
-      "titleKey": "figueroa recorrio obras nueva epet viviendas centro deportivo amcumbre 1400",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNRbkZDT21QUnJTY2ZuMWhYVmFOMFY3bm5BT1FDdzMxSC1ELUdDVU5hR1hSVG1VRE1LT1dwTmJVZTFQVGpnU0RBSS1UMFI5N1FnXzUxNU1YQkdRd2M1T2ZFTElFYXhWemFYOFFEQW1NNThraUE2YTJEbEg3SU0wNWFUSkI1YjdIWjdMRjB1aXhOX21MOUlxVWpQZE9ZZi1wbGZtR1U1QU5MdTVMb2NHd0N5RmJVeXFkUFJScThnZ0ZQMDBVZ3hQUHRKWnZtcU9MX09HeVVCMHlpdkHSAeABQVVfeXFMUF9zWldzVFRiS1RtN0RmeVlfNTY5Z3Q2cUdNeVQ1ZzRBNjBRWUVfbzJQQ2RLeGgwYXA4eHdtWGRsLThIdEdNRVJqNWhKNGZPMFVlRW44SjVRVkdqb0ZiTm9VWHBPVWd2M2dHeXdPSnJ5WTJaMWRXQ0RTSnMtQ3h0T3BaSVlxNGViUzBYX2czU0lnUXJrMDF5aGljbldYRmpTOHRsTkY3TFpPQmhTcWNLVEtHZFlQZVJqLTBNVUE0QVF3MWJfT1pSWE1sejdjbE1raFdLeHl5U1lEWjc4dk5jYzE?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-      "publishedAt": "2026-11-24T11:20:03+00:00",
-      "published": "2026-11-24T11:20:03+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5\" target=\"_blank\">Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alerta Digital</font>",
-      "source": "Alerta Digital",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-24T12:15:22.008525+00:00",
-      "isNew": false,
-      "titleKey": "figueroa destaco nueva epet inversion viviendas espacios deportivos alerta digital",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLXhQWF9fVEs0VGFlZmNzcmJpMmdjT0h5Z2owZzNqMWtEbUtRemR1elRsZmpKYTZqb0FjQlc3VnY0OGRaQVVsQU93dXd5RmMzVVFpd0NrbGJ0Y3JkOGg3VzNxWWkzQXdGNGxkb1pxSE9aLWM4SXA4X2cwUmxqYlp1WmtVX0pEN1dIS3BKQ2xqZ2tfS3ZOLXJ6dzlxYlhweFd1VGg5TU0xa0hYS2hMTHVCckJVZmRkSkhFUEx0eHJUak9FWVVicHJ3cV9nVklDUTdEODVYTFh1WDJVRjBtcElqYUVFMWhMc2tteE5sNkxhZ1E4Z2IyUVE00gH8AUFVX3lxTE1uUGVJbjZIRkpIbWZHX291VDVPX29VbmgzbnhOZU5scFBsaGRSR25zb1lNejhoNmZCWWxYSU5NTVROQ2V2QlQ1SkxaeVkxS1lVQktBVVBNemNRWkhJa2dKcmNqRzREc3c3dkQ2Tk9mOWtiaHFuQXptUnc4Q0xNQ0oxazhHelo4Wjk4RVd3SEVnVTlOSy0xcTVjdzJsM0lVMllrSHdlZEtBR3k3TlFlU1JhWkxRSUZTeXJKc2pCYlM0aHl4TFZpM0g3d1B1SWFzaWszWjFkR3Y5OGZFOThSd1pqekxRc0dhazM5X2o5V2NvNHBrQUZ6Y3NjVWlXcg?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "El Himno Municipal de San Patricio del Chañar abrió un debate sobre la participación de los artistas locales - NoticiasNQN",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1dNa2ZRVHRadS1mbDR2UE11THo5Ylc5ckZka2Z2TTRXblVRZ0JjZVpKY24zNW8wR2Z6cFhMNjd2aXpjYW5PamU4Q1VKQ1IwVnRsMEV5Uml6ZngtRlhvVU91SERTMVhULWtMZXNXQ01sWkVPVVYzdW5YdmFEY1BCeXQzcGdvaVB4eDlsSnhwS0p1c3VXbkxydHVManFzSEFOdjc5bnRMSXlsekl4TUhHclhlRXZSTU9LQlkxNkozUjRYMWpGMFdxNExJMWVyellNNk5uQVV6ZVgxUVJId1ZyNGhZQnhNWUhRWmNndWFVMURqbExoSjNwWHN30gH_AUFVX3lxTE9rS3RXY2FuMFJ3T01Ka2xqbWg1cldtYnNfWTVldUF0YnBBMjNmVEk0YjVkV2E2Y3lIU0pBNXVFSFI5dk1LYjFYLWZuRnJrV0pPZ2F5Y21wQ05fTlFXYllxYmp1Ml9OM0xZOTdCOTllTW9mTWNLWjdFYzRXMFlZbl9iQ29uUEpiRjlHanl3cDdFZWFsdk56UVVPdkYzZ19ERzg0RkZSWmRCam5RdjF4dHhYZHBkcU1RSWlKR0p0dEJkR3NqalF2WnBucmRvNVN6YkFGUWdqU3JDa3EyMmhUZmNrLThRZ01uU0huNW9oN1F6anh0eFlPaktlZU82Sjd1VQ?oc=5",
-      "publishedAt": "2026-11-24T10:40:56+00:00",
-      "published": "2026-11-24T10:40:56+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1dNa2ZRVHRadS1mbDR2UE11THo5Ylc5ckZka2Z2TTRXblVRZ0JjZVpKY24zNW8wR2Z6cFhMNjd2aXpjYW5PamU4Q1VKQ1IwVnRsMEV5Uml6ZngtRlhvVU91SERTMVhULWtMZXNXQ01sWkVPVVYzdW5YdmFEY1BCeXQzcGdvaVB4eDlsSnhwS0p1c3VXbkxydHVManFzSEFOdjc5bnRMSXlsekl4TUhHclhlRXZSTU9LQlkxNkozUjRYMWpGMFdxNExJMWVyellNNk5uQVV6ZVgxUVJId1ZyNGhZQnhNWUhRWmNndWFVMURqbExoSjNwWHN30gH_AUFVX3lxTE9rS3RXY2FuMFJ3T01Ka2xqbWg1cldtYnNfWTVldUF0YnBBMjNmVEk0YjVkV2E2Y3lIU0pBNXVFSFI5dk1LYjFYLWZuRnJrV0pPZ2F5Y21wQ05fTlFXYllxYmp1Ml9OM0xZOTdCOTllTW9mTWNLWjdFYzRXMFlZbl9iQ29uUEpiRjlHanl3cDdFZWFsdk56UVVPdkYzZ19ERzg0RkZSWmRCam5RdjF4dHhYZHBkcU1RSWlKR0p0dEJkR3NqalF2WnBucmRvNVN6YkFGUWdqU3JDa3EyMmhUZmNrLThRZ01uU0huNW9oN1F6anh0eFlPaktlZU82Sjd1VQ?oc=5\" target=\"_blank\">El Himno Municipal de San Patricio del Chañar abrió un debate sobre la participación de los artistas locales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NoticiasNQN</font>",
-      "source": "NoticiasNQN",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-11-27T11:16:10.709710+00:00",
-      "isNew": false,
-      "titleKey": "himno municipal abrio debate participacion artistas locales noticiasnqn",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1dNa2ZRVHRadS1mbDR2UE11THo5Ylc5ckZka2Z2TTRXblVRZ0JjZVpKY24zNW8wR2Z6cFhMNjd2aXpjYW5PamU4Q1VKQ1IwVnRsMEV5Uml6ZngtRlhvVU91SERTMVhULWtMZXNXQ01sWkVPVVYzdW5YdmFEY1BCeXQzcGdvaVB4eDlsSnhwS0p1c3VXbkxydHVManFzSEFOdjc5bnRMSXlsekl4TUhHclhlRXZSTU9LQlkxNkozUjRYMWpGMFdxNExJMWVyellNNk5uQVV6ZVgxUVJId1ZyNGhZQnhNWUhRWmNndWFVMURqbExoSjNwWHN30gH_AUFVX3lxTE9rS3RXY2FuMFJ3T01Ka2xqbWg1cldtYnNfWTVldUF0YnBBMjNmVEk0YjVkV2E2Y3lIU0pBNXVFSFI5dk1LYjFYLWZuRnJrV0pPZ2F5Y21wQ05fTlFXYllxYmp1Ml9OM0xZOTdCOTllTW9mTWNLWjdFYzRXMFlZbl9iQ29uUEpiRjlHanl3cDdFZWFsdk56UVVPdkYzZ19ERzg0RkZSWmRCam5RdjF4dHhYZHBkcU1RSWlKR0p0dEJkR3NqalF2WnBucmRvNVN6YkFGUWdqU3JDa3EyMmhUZmNrLThRZ01uU0huNW9oN1F6anh0eFlPaktlZU82Sjd1VQ?oc=5",
-      "sourcePriority": 3
-    }
-  ],
+  "items": [],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-06T13:51:20.479936+00:00",
+    "generatedAt": "2026-12-06T21:47:08.413760+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4910,7 +3686,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 14
+        "eventCount": 6
       },
       {
         "id": "rio-neuquen",
@@ -5119,7 +3895,7 @@
         "aliases": [
           "parque industrial"
         ],
-        "eventCount": 1
+        "eventCount": 0
       },
       {
         "id": "loteo-social",
@@ -5327,7 +4103,7 @@
           "epet n° 26",
           "epet n.º 26"
         ],
-        "eventCount": 1
+        "eventCount": 0
       },
       {
         "id": "escuela-273",
@@ -5360,7 +4136,7 @@
           "bomberos voluntarios",
           "bomberos de san patricio"
         ],
-        "eventCount": 1
+        "eventCount": 0
       },
       {
         "id": "correo",
@@ -5418,28 +4194,7 @@
     ],
     "edges": [
       {
-        "from": "bomberos",
-        "to": "spc",
-        "relation": "COOCURRENCIA_TEXTUAL",
-        "eventCount": 1,
-        "evidence": "menciones de ambos nodos dentro del mismo hecho"
-      },
-      {
-        "from": "epet-26",
-        "to": "spc",
-        "relation": "COOCURRENCIA_TEXTUAL",
-        "eventCount": 1,
-        "evidence": "menciones de ambos nodos dentro del mismo hecho"
-      },
-      {
         "from": "loteo-social",
-        "to": "spc",
-        "relation": "COOCURRENCIA_TEXTUAL",
-        "eventCount": 1,
-        "evidence": "menciones de ambos nodos dentro del mismo hecho"
-      },
-      {
-        "from": "parque-industrial",
         "to": "spc",
         "relation": "COOCURRENCIA_TEXTUAL",
         "eventCount": 1,
@@ -5453,37 +4208,10 @@
       "CHA-af1e7fd0cd93": [
         "spc"
       ],
-      "CHA-f44ce01d9510": [
-        "spc"
-      ],
-      "CHA-ec01375819d5": [
-        "spc",
-        "epet-26"
-      ],
       "CHA-605d8ca1701b": [
         "spc"
       ],
-      "CHA-f55dce4855f1": [
-        "spc"
-      ],
-      "CHA-2abb896b0e6b": [
-        "spc",
-        "parque-industrial"
-      ],
-      "CHA-a64a3a07e3b6": [
-        "spc"
-      ],
-      "CHA-ae3c531b7157": [
-        "spc"
-      ],
-      "CHA-e56ca90dbc8a": [
-        "spc",
-        "bomberos"
-      ],
       "CHA-6c9744293869": [
-        "spc"
-      ],
-      "CHA-8e81980d3bb7": [
         "spc"
       ],
       "CHA-8cc5c45b6b98": [
@@ -5507,20 +4235,20 @@
     },
     "stats": {
       "nodes": 46,
-      "activeNodes": 5,
-      "edges": 4,
-      "eventsLinked": 14,
+      "activeNodes": 2,
+      "edges": 1,
+      "eventsLinked": 6,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
-      "eventsWithSectors": 2,
+      "eventsWithSectors": 1,
       "levelActivity": {
         "localidad": 1,
         "microregion": 0,
         "corredor": 0,
         "microzona": 0,
-        "sector": 2,
+        "sector": 1,
         "barrio": 0,
-        "institucion": 2,
+        "institucion": 0,
         "servicio": 0,
         "produccion": 0,
         "espacio": 0
@@ -5529,26 +4257,20 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-06T13:51:20.523140+00:00",
+    "updatedAt": "2026-12-06T21:47:08.443203+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 14,
-    "coverage": 22,
-    "coveragePerFact": 1.57,
-    "directAnchorFacts": 14,
+    "facts": 6,
+    "coverage": 13,
+    "coveragePerFact": 2.17,
+    "directAnchorFacts": 6,
     "directAnchorPct": 100.0,
-    "territorySpecificFacts": 4,
-    "territorySpecificPct": 28.6,
-    "averageSourcesPerFact": 1.57,
-    "activeTerritorialNodes": 5,
+    "territorySpecificFacts": 1,
+    "territorySpecificPct": 16.7,
+    "averageSourcesPerFact": 2.17,
+    "activeTerritorialNodes": 2,
     "failedSources": 10,
-    "acceptedWithoutLocalEvidence": 1,
-    "examplesAcceptedWithoutLocalEvidence": [
-      {
-        "title": "El Gobierno destinó casi $60.000 millones a los bomberos voluntarios: cuánto recibirá cada cuartel - Minuto Neuquén",
-        "source": "Minuto Neuquén",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0xqYkhRenFQU211RkUzMjVydjlIZHVVWFFNd1BrUlhYOTdJYV9wX3FtZkxNbEhISVVnempsZ0pQRl83b2Y5MWRoNF9Wd00xSTVsQ1RHNUM1cnlTZlJjTTR1SmZSeVlUT2J5VG1wVEtQYVNVcWNNUnY1YUhvRTBVb1ZlZjFsdjdDeEIyNnlYUnVmSm1yQkE2MkZZbXVkeUdsRTYxUFN3M3lTUUp0S19VVlgtQUI5Y2c4cEZZRVN4SDFMck55X0E?oc=5"
-      }
-    ],
+    "acceptedWithoutLocalEvidence": 0,
+    "examplesAcceptedWithoutLocalEvidence": [],
     "interpretation": "auditoria técnica; no mide importancia, calidad periodística ni verdad del hecho"
   }
 }
