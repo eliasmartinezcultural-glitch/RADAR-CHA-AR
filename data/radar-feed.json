@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:28:58.804867+00:00",
+  "updatedAt": "2026-12-10T20:04:57.996687+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-10T04:28:38.823343+00:00",
+      "lastFetch": "2026-12-10T20:04:39.457354+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:HTTPError",
+        "RSS:ParseError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-10T04:28:40.578581+00:00",
+      "lastFetch": "2026-12-10T20:04:39.851897+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-10T04:28:42.326489+00:00",
+      "lastFetch": "2026-12-10T20:04:40.837200+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-10T04:28:42.710676+00:00",
+      "lastFetch": "2026-12-10T20:04:41.791634+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-10T04:28:44.381074+00:00",
+      "lastFetch": "2026-12-10T20:04:43.544707+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-10T04:28:45.383529+00:00",
+      "lastFetch": "2026-12-10T20:04:44.650199+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-10T04:28:46.435413+00:00",
+      "lastFetch": "2026-12-10T20:04:45.795418+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-10T04:28:46.695919+00:00",
+      "lastFetch": "2026-12-10T20:04:45.924791+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-10T04:28:47.702156+00:00",
+      "lastFetch": "2026-12-10T20:04:48.363033+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-10T04:28:48.289194+00:00",
+      "lastFetch": "2026-12-10T20:04:49.099018+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-10T04:28:49.051330+00:00",
+      "lastFetch": "2026-12-10T20:04:50.115132+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -389,7 +389,7 @@
       "signals": 3,
       "directSignals": 3,
       "anchoredSignals": 0,
-      "lastSeen": "2026-12-03T18:18:14+00:00",
+      "lastSeen": "2026-12-05T16:57:33+00:00",
       "status": "CON SEÑALES",
       "note": "ausencia de señales no equivale a ausencia del hecho"
     },
@@ -446,8 +446,8 @@
       "group": "REGIONAL",
       "role": "energía eléctrica",
       "url": "https://www.epen.gov.ar/",
-      "signals": 2,
-      "directSignals": 2,
+      "signals": 1,
+      "directSignals": 1,
       "anchoredSignals": 0,
       "lastSeen": "2026-12-09T14:20:00+00:00",
       "status": "CON SEÑALES",
@@ -709,13 +709,13 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 15,
-      "direct": 15
+      "hits": 13,
+      "direct": 13
     },
     {
       "term": "san patricio del chañar",
-      "hits": 12,
-      "direct": 12
+      "hits": 10,
+      "direct": 10
     },
     {
       "term": "parque industrial",
@@ -1008,13 +1008,14 @@
         "source": "Chañar Digital",
         "group": "LOCAL",
         "role": "medio local",
-        "accepted": 6,
-        "direct": 6,
+        "accepted": 7,
+        "direct": 7,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": [
           "SALUD",
+          "SEGURIDAD / EMERGENCIAS",
           "SERVICIOS"
         ]
       },
@@ -1070,8 +1071,8 @@
         "source": "Diario Río Negro",
         "group": "REGIONAL",
         "role": "medio regional",
-        "accepted": 5,
-        "direct": 5,
+        "accepted": 6,
+        "direct": 6,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1108,6 +1109,19 @@
         "role": "energía eléctrica",
         "accepted": 3,
         "direct": 3,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
+      },
+      {
+        "source": "El Planeta Urbano",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1377,8 +1391,8 @@
       {
         "source": "Diario Río Negro",
         "topic": "SERVICIOS",
-        "accepted": 4,
-        "direct": 4,
+        "accepted": 5,
+        "direct": 5,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
@@ -1423,6 +1437,18 @@
         ]
       },
       {
+        "source": "Chañar Digital",
+        "topic": "SEGURIDAD / EMERGENCIAS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar"
+        ]
+      },
+      {
         "source": "Diariamente Neuquén",
         "topic": "DEPORTE",
         "accepted": 1,
@@ -1448,6 +1474,18 @@
       {
         "source": "Diario Río Negro",
         "topic": "MOVILIDAD",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar"
+        ]
+      },
+      {
+        "source": "El Planeta Urbano",
+        "topic": "SERVICIOS",
         "accepted": 1,
         "direct": 1,
         "anchored": 0,
@@ -1545,8 +1583,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 17,
-        "directHits": 17,
+        "acceptedHits": 19,
+        "directHits": 19,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1559,8 +1597,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 22,
-        "directHits": 22,
+        "acceptedHits": 25,
+        "directHits": 25,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1885,10 +1923,10 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 15,
-    "direct": 15,
+    "total": 13,
+    "direct": 13,
     "regional": 0,
-    "new": 1,
+    "new": 2,
     "sources": 10,
     "directSignals": 0,
     "localDirectSignals": 0,
@@ -1899,11 +1937,11 @@
   "environment": {
     "weather": {
       "dataType": "forecast",
-      "forecastWindKmh": 31.0,
-      "forecastGustKmh": 39.0,
+      "forecastWindKmh": 38.0,
+      "forecastGustKmh": 58.0,
       "forecastWindDirection": "SO",
-      "forecastTemperatureC": 29.0,
-      "retrievedAt": "2026-12-10T04:28:36.457277+00:00",
+      "forecastTemperatureC": 26.0,
+      "retrievedAt": "2026-12-10T20:04:37.782663+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1912,28 +1950,28 @@
     "hydrology": {
       "site": "El Chañar",
       "flowType": "programmed_outflow",
-      "erogatedM3s": 422,
+      "erogatedM3s": 418,
       "programmedMaxM3s": [
-        430,
         390,
+        430,
         430,
         430,
         430,
         430
       ],
       "programmedMinM3s": [
-        400,
         370,
+        400,
         400,
         400,
         400,
         400
       ],
-      "currentProgrammedMaxM3s": 430,
-      "currentProgrammedMinM3s": 400,
+      "currentProgrammedMaxM3s": 390,
+      "currentProgrammedMinM3s": 370,
       "programDate": "2026-12-11",
       "tableDate": "2026-12-10",
-      "retrievedAt": "2026-12-10T04:28:36.457277+00:00",
+      "retrievedAt": "2026-12-10T20:04:37.782663+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1953,17 +1991,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-10T04:28:36.457277+00:00"
+    "updatedAt": "2026-12-10T20:04:37.782663+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-10T04:28:36.457277+00:00",
+    "updatedAt": "2026-12-10T20:04:37.782663+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-10T04:28:36.457277+00:00",
+      "retrievedAt": "2026-12-10T20:04:37.782663+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -1975,7 +2013,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-10T04:28:36.457277+00:00",
+      "retrievedAt": "2026-12-10T20:04:37.782663+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -1987,9 +2025,9 @@
       "sourceUrl": "https://www.epen.gov.ar/index.php/cortes-programados/",
       "semanticState": "corte_programado",
       "eventType": "scheduled_outage",
-      "detail": "2:28:37-03:00 Corte Programado en sectores de Picún Leufú el 10/12/2026 Prensa EPEN 2026-12-09T21:42:28-03:00 Prensa EPEN 2026-12-09T21:42:28-03:00 Corte programado en sectores de San Patricio del Chañar el 12/12/26 Prensa EPEN 2026-12-09T11:20:38-03:00 Prensa EPEN 2026-12-09T11:20:38-03:00 Cortes programados en Aluminé y Villa Pehuenia el 10/12/26 Prensa EPEN 2026-12-09T10:59:58-03:00 Prensa EPEN 2026-12-09T10:59:58-03:00 Cortes programados en sectores de Villa La Angostura el 9 y 11/12/26 Prensa EPEN 2026-12-04T15:31:35-03:00 Prensa EPEN 2026-12-04T15:31:35-03:00 Corte programado en sectores de Centenario el 6/12/",
+      "detail": "3:26:07-03:00 Corte Programado en sectores de Picún Leufú el 10/12/2026 Prensa EPEN 2026-12-09T21:42:28-03:00 Prensa EPEN 2026-12-09T21:42:28-03:00 Corte programado en sectores de San Patricio del Chañar el 12/12/26 Prensa EPEN 2026-12-09T11:20:38-03:00 Prensa EPEN 2026-12-09T11:20:38-03:00 Cortes programados en Aluminé y Villa Pehuenia el 10/12/26 Prensa EPEN 2026-12-09T10:59:58-03:00 Prensa EPEN 2026-12-09T10:59:58-03:00 Cortes programados en sectores de Villa La Angostura el 9 y 11/12/26 Prensa EPEN 2026-12-04T15:31:35-03:00 Prensa EPEN 2026-12-04T15:31:35-03:00 Corte programado en sectores de Centenario el 6/12/",
       "publicationState": "specific_local_notice_found",
-      "retrievedAt": "2026-12-10T04:28:36.457277+00:00"
+      "retrievedAt": "2026-12-10T20:04:37.782663+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -1999,7 +2037,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-10T04:28:36.457277+00:00"
+      "retrievedAt": "2026-12-10T20:04:37.782663+00:00"
     },
     "sources": [
       {
@@ -2409,11 +2447,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 10,
+      "signal": 11,
       "status": "cobertura editorial",
-      "freshnessHours": 14.2,
+      "freshnessHours": 3.2,
       "mode": "evidencia editorial",
-      "evidenceCount": 10,
+      "evidenceCount": 11,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2451,7 +2489,7 @@
       "label": "Corredor Ruta 7",
       "signal": 1,
       "status": "estado vial",
-      "freshnessHours": 14.2,
+      "freshnessHours": 3.2,
       "mode": "evidencia territorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2491,7 +2529,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-10T04:28:36.457277+00:00",
+        "retrievedAt": "2026-12-10T20:04:37.782663+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2503,7 +2541,7 @@
       "label": "Corredor Ruta 8",
       "signal": 1,
       "status": "estado vial",
-      "freshnessHours": 14.2,
+      "freshnessHours": 3.2,
       "mode": "evidencia territorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2543,7 +2581,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-10T04:28:36.457277+00:00",
+        "retrievedAt": "2026-12-10T20:04:37.782663+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2553,7 +2591,7 @@
     {
       "id": "VIENTO",
       "label": "Condición de viento",
-      "signal": 31.0,
+      "signal": 38.0,
       "status": "pronóstico local",
       "freshnessHours": null,
       "mode": "DATO DIRECTO",
@@ -2601,7 +2639,7 @@
       "label": "Electricidad / cortes de luz",
       "signal": 1,
       "status": "evento eléctrico",
-      "freshnessHours": 14.2,
+      "freshnessHours": 3.2,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2641,9 +2679,9 @@
         "sourceUrl": "https://www.epen.gov.ar/index.php/cortes-programados/",
         "semanticState": "corte_programado",
         "eventType": "scheduled_outage",
-        "detail": "2:28:37-03:00 Corte Programado en sectores de Picún Leufú el 10/12/2026 Prensa EPEN 2026-12-09T21:42:28-03:00 Prensa EPEN 2026-12-09T21:42:28-03:00 Corte programado en sectores de San Patricio del Chañar el 12/12/26 Prensa EPEN 2026-12-09T11:20:38-03:00 Prensa EPEN 2026-12-09T11:20:38-03:00 Cortes programados en Aluminé y Villa Pehuenia el 10/12/26 Prensa EPEN 2026-12-09T10:59:58-03:00 Prensa EPEN 2026-12-09T10:59:58-03:00 Cortes programados en sectores de Villa La Angostura el 9 y 11/12/26 Prensa EPEN 2026-12-04T15:31:35-03:00 Prensa EPEN 2026-12-04T15:31:35-03:00 Corte programado en sectores de Centenario el 6/12/",
+        "detail": "3:26:07-03:00 Corte Programado en sectores de Picún Leufú el 10/12/2026 Prensa EPEN 2026-12-09T21:42:28-03:00 Prensa EPEN 2026-12-09T21:42:28-03:00 Corte programado en sectores de San Patricio del Chañar el 12/12/26 Prensa EPEN 2026-12-09T11:20:38-03:00 Prensa EPEN 2026-12-09T11:20:38-03:00 Cortes programados en Aluminé y Villa Pehuenia el 10/12/26 Prensa EPEN 2026-12-09T10:59:58-03:00 Prensa EPEN 2026-12-09T10:59:58-03:00 Cortes programados en sectores de Villa La Angostura el 9 y 11/12/26 Prensa EPEN 2026-12-04T15:31:35-03:00 Prensa EPEN 2026-12-04T15:31:35-03:00 Corte programado en sectores de Centenario el 6/12/",
         "publicationState": "specific_local_notice_found",
-        "retrievedAt": "2026-12-10T04:28:36.457277+00:00"
+        "retrievedAt": "2026-12-10T20:04:37.782663+00:00"
       }
     },
     {
@@ -2693,7 +2731,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-10T04:28:36.457277+00:00"
+        "retrievedAt": "2026-12-10T20:04:37.782663+00:00"
       }
     },
     {
@@ -2701,7 +2739,7 @@
       "label": "Servicios e infraestructura",
       "signal": 1,
       "status": "evidencia de servicio",
-      "freshnessHours": 354.3,
+      "freshnessHours": 369.9,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2741,7 +2779,7 @@
       "label": "Salud",
       "signal": 1,
       "status": "evidencia sanitaria",
-      "freshnessHours": 462.3,
+      "freshnessHours": 477.9,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2821,7 +2859,7 @@
       "label": "Producción rural",
       "signal": 2,
       "status": "evidencia productiva",
-      "freshnessHours": 159.3,
+      "freshnessHours": 174.9,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2859,11 +2897,11 @@
     {
       "id": "EMERGENCIAS",
       "label": "Seguridad / emergencias",
-      "signal": 0,
+      "signal": 1,
       "status": "cobertura de emergencia",
-      "freshnessHours": null,
+      "freshnessHours": 123.1,
       "mode": "evidencia editorial",
-      "evidenceCount": 0,
+      "evidenceCount": 1,
       "sourceContract": {
         "primary": "Secretaría de Emergencias y Gestión de Riesgos de la Provincia del Neuquén",
         "secondary": "Bomberos Voluntarios de San Patricio del Chañar",
@@ -2901,7 +2939,7 @@
       "label": "Territorio / microzonas",
       "signal": 3,
       "status": "hecho territorial",
-      "freshnessHours": 14.2,
+      "freshnessHours": 3.2,
       "mode": "evidencia territorial",
       "evidenceCount": 3,
       "sourceContract": {
@@ -2958,11 +2996,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-10T04:28:38.823343+00:00",
+        "lastFetch": "2026-12-10T20:04:39.457354+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:HTTPError",
+          "RSS:ParseError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -2974,7 +3012,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-10T04:28:40.578581+00:00",
+        "lastFetch": "2026-12-10T20:04:39.851897+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2989,7 +3027,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-10T04:28:42.326489+00:00",
+        "lastFetch": "2026-12-10T20:04:40.837200+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3004,7 +3042,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-10T04:28:42.710676+00:00",
+        "lastFetch": "2026-12-10T20:04:41.791634+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3020,7 +3058,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-10T04:28:44.381074+00:00",
+        "lastFetch": "2026-12-10T20:04:43.544707+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3037,7 +3075,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-10T04:28:45.383529+00:00",
+        "lastFetch": "2026-12-10T20:04:44.650199+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3052,7 +3090,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-10T04:28:46.435413+00:00",
+        "lastFetch": "2026-12-10T20:04:45.795418+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3067,7 +3105,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-10T04:28:46.695919+00:00",
+        "lastFetch": "2026-12-10T20:04:45.924791+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3083,7 +3121,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-10T04:28:47.702156+00:00",
+        "lastFetch": "2026-12-10T20:04:48.363033+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3098,7 +3136,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-10T04:28:48.289194+00:00",
+        "lastFetch": "2026-12-10T20:04:49.099018+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3114,7 +3152,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-10T04:28:49.051330+00:00",
+        "lastFetch": "2026-12-10T20:04:50.115132+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3134,16 +3172,16 @@
     {
       "eventId": "CHA-368e1a0696e3",
       "title": "Corte programado en sectores de San Patricio del Chañar el 12/12/26 - EPEN",
-      "publishedAt": "2026-12-09T14:20:00+00:00",
+      "publishedAt": "2026-12-10T16:54:44+00:00",
       "firstSeen": "2026-12-08T15:19:08.532542+00:00",
-      "lastSeen": "2026-12-09T14:20:00+00:00",
+      "lastSeen": "2026-12-10T16:54:44+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 73,
-      "coverage": 2,
-      "sourceCount": 2,
+      "movement": 69,
+      "coverage": 3,
+      "sourceCount": 3,
       "directSourceCount": 0,
       "territorialAnchors": [
         "san patricio del chañar",
@@ -3151,7 +3189,8 @@
       ],
       "sources": [
         "EPEN",
-        "SpaceRef"
+        "SpaceRef",
+        "El Planeta Urbano"
       ],
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGdwMEw3cEFYbm50ckN1YU9WeVBoRGxHQU5EOXlyNnNsdmN1ZjJVMFhtbExNblo1OWZWdUFXRWI3SWhoMUh5WkFqeTNmWXp5ZVJjZExmUG9QSmtnaXpzTnFuRHNfVTRWUGdFRlhZMk4xNnAtcnhiZmo3OGNRcUhzUkJwWU5qRDNCMW1JRUdxbnVKdkFqODhqTlIyenlpU0hzNnBDQ2dqQ3dPV0trM05YdUNxVQ?oc=5",
       "items": [
@@ -3169,7 +3208,7 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-10T04:28:58.804867+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "corte programado sectores epen",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGdwMEw3cEFYbm50ckN1YU9WeVBoRGxHQU5EOXlyNnNsdmN1ZjJVMFhtbExNblo1OWZWdUFXRWI3SWhoMUh5WkFqeTNmWXp5ZVJjZExmUG9QSmtnaXpzTnFuRHNfVTRWUGdFRlhZMk4xNnAtcnhiZmo3OGNRcUhzUkJwWU5qRDNCMW1JRUdxbnVKdkFqODhqTlIyenlpU0hzNnBDQ2dqQ3dPV0trM05YdUNxVQ?oc=5",
           "sourcePriority": 3
@@ -3192,15 +3231,34 @@
           "titleKey": "clima horas spaceref",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CWlZSMFlRbVI4Uzl4SXhSdlE0TUd1ektWNnMtcW9wWlJhbzl6dVNCbWtvQ0FFQVVEVmRwdUV0X0VwSmpFVmpLemQ4Z0ZKaUpzN3RhcTc4bks0VjZoNHpZNXN1LWplRGpTeGsxclNhVlo1RmwyVGRscnhXcw?oc=5",
           "sourcePriority": 3
+        },
+        {
+          "title": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar - El Planeta Urbano",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+          "publishedAt": "2026-12-10T16:54:44+00:00",
+          "published": "2026-12-10T16:54:44+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5\" target=\"_blank\">Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Planeta Urbano</font>",
+          "source": "El Planeta Urbano",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-10T20:04:57.996687+00:00",
+          "isNew": true,
+          "titleKey": "malbec patagonico nueva expresion rosada desde planeta urbano",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+          "sourcePriority": 3
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 13,
-      "previousCoverage": 1,
+      "movementDelta": -4,
+      "previousCoverage": 2,
       "newSources": [
-        "EPEN"
+        "El Planeta Urbano"
       ],
-      "sourceDiversity": 2,
+      "sourceDiversity": 3,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3249,7 +3307,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 66,
+      "movement": 62,
       "coverage": 4,
       "sourceCount": 4,
       "directSourceCount": 0,
@@ -3342,8 +3400,8 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "ACTIVO",
-      "movementDelta": -8,
+      "lifecycle": "SOSTENIDO",
+      "movementDelta": -4,
       "previousCoverage": 4,
       "newSources": [],
       "sourceDiversity": 4,
@@ -3388,7 +3446,7 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 48,
-      "coverage": 4,
+      "coverage": 5,
       "sourceCount": 4,
       "directSourceCount": 0,
       "territorialAnchors": [
@@ -3478,10 +3536,29 @@
           "titleKey": "condenaron dos hombres vender droga deberan pagar millones uno tiene prohibido ingresar localidad diario rio negro",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
           "sourcePriority": 3
+        },
+        {
+          "title": "Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
+          "publishedAt": "2026-11-26T20:31:04+00:00",
+          "published": "2026-11-26T20:31:04+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5\" target=\"_blank\">Condenaron a dos hombres por vender droga en El Chañar: deberán pagar $4 millones y uno tiene prohibido ingresar a la localidad</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
+          "source": "Diario Río Negro",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-08T15:19:08.532542+00:00",
+          "isNew": false,
+          "titleKey": "condenaron dos hombres vender droga deberan pagar millones uno tiene prohibido ingresar localidad diario rio negro",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
+          "sourcePriority": 3
         }
       ],
-      "lifecycle": "ACTIVO",
-      "movementDelta": 32,
+      "lifecycle": "SIN NUEVA COBERTURA",
+      "movementDelta": 0,
       "previousCoverage": 1,
       "newSources": [
         "mpfneuquen",
@@ -3517,6 +3594,95 @@
             "evidence": "DIRECTA"
           }
         ]
+      },
+      "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
+    },
+    {
+      "eventId": "CHA-cd1d82c2ba51",
+      "title": "San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal - Chañar Digital",
+      "publishedAt": "2026-12-05T16:57:33+00:00",
+      "firstSeen": "2026-12-10T20:04:57.996687+00:00",
+      "lastSeen": "2026-12-05T16:57:33+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "SEGURIDAD / EMERGENCIAS",
+      "movement": 28,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar"
+      ],
+      "sources": [
+        "Chañar Digital"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
+      "items": [
+        {
+          "title": "San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal - Chañar Digital",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
+          "publishedAt": "2026-12-05T16:57:33+00:00",
+          "published": "2026-12-05T16:57:33+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5\" target=\"_blank\">San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+          "source": "Chañar Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-10T20:04:57.996687+00:00",
+          "isNew": true,
+          "titleKey": "inauguro nueva posta policial acceso balneario municipal digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "RECIENTE",
+      "movementDelta": 12,
+      "previousCoverage": 1,
+      "newSources": [
+        "Chañar Digital"
+      ],
+      "sourceDiversity": 1,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar",
+          "Balneario Municipal"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [
+          "Balneario Municipal"
+        ],
+        "production": [],
+        "path": "San Patricio del Chañar → Balneario Municipal",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          },
+          {
+            "node": "Balneario Municipal",
+            "level": "espacio",
+            "evidence": "TEXTUAL"
+          }
+        ]
       }
     },
     {
@@ -3530,7 +3696,7 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 26,
-      "coverage": 18,
+      "coverage": 19,
       "sourceCount": 4,
       "directSourceCount": 0,
       "territorialAnchors": [
@@ -3749,7 +3915,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 18,
+      "movement": 16,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3783,7 +3949,7 @@
         }
       ],
       "lifecycle": "RECIENTE",
-      "movementDelta": -7,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3861,8 +4027,8 @@
         }
       ],
       "lifecycle": "RECIENTE",
-      "movementDelta": 0,
-      "previousCoverage": 1,
+      "movementDelta": -32,
+      "previousCoverage": 4,
       "newSources": [],
       "sourceDiversity": 1,
       "memoryMatched": true,
@@ -4231,6 +4397,25 @@
   ],
   "items": [
     {
+      "title": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar - El Planeta Urbano",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+      "publishedAt": "2026-12-10T16:54:44+00:00",
+      "published": "2026-12-10T16:54:44+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5\" target=\"_blank\">Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Planeta Urbano</font>",
+      "source": "El Planeta Urbano",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-10T20:04:57.996687+00:00",
+      "isNew": true,
+      "titleKey": "malbec patagonico nueva expresion rosada desde planeta urbano",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "Corte programado en sectores de San Patricio del Chañar el 12/12/26 - EPEN",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGdwMEw3cEFYbm50ckN1YU9WeVBoRGxHQU5EOXlyNnNsdmN1ZjJVMFhtbExNblo1OWZWdUFXRWI3SWhoMUh5WkFqeTNmWXp5ZVJjZExmUG9QSmtnaXpzTnFuRHNfVTRWUGdFRlhZMk4xNnAtcnhiZmo3OGNRcUhzUkJwWU5qRDNCMW1JRUdxbnVKdkFqODhqTlIyenlpU0hzNnBDQ2dqQ3dPV0trM05YdUNxVQ?oc=5",
       "publishedAt": "2026-12-09T14:20:00+00:00",
@@ -4244,7 +4429,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-10T04:28:58.804867+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "corte programado sectores epen",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGdwMEw3cEFYbm50ckN1YU9WeVBoRGxHQU5EOXlyNnNsdmN1ZjJVMFhtbExNblo1OWZWdUFXRWI3SWhoMUh5WkFqeTNmWXp5ZVJjZExmUG9QSmtnaXpzTnFuRHNfVTRWUGdFRlhZMk4xNnAtcnhiZmo3OGNRcUhzUkJwWU5qRDNCMW1JRUdxbnVKdkFqODhqTlIyenlpU0hzNnBDQ2dqQ3dPV0trM05YdUNxVQ?oc=5",
       "sourcePriority": 3
@@ -4266,6 +4451,25 @@
       "isNew": false,
       "titleKey": "clima horas spaceref",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CWlZSMFlRbVI4Uzl4SXhSdlE0TUd1ektWNnMtcW9wWlJhbzl6dVNCbWtvQ0FFQVVEVmRwdUV0X0VwSmpFVmpLemQ4Z0ZKaUpzN3RhcTc4bks0VjZoNHpZNXN1LWplRGpTeGsxclNhVlo1RmwyVGRscnhXcw?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal - Chañar Digital",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
+      "publishedAt": "2026-12-05T16:57:33+00:00",
+      "published": "2026-12-05T16:57:33+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5\" target=\"_blank\">San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+      "source": "Chañar Digital",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-10T20:04:57.996687+00:00",
+      "isNew": true,
+      "titleKey": "inauguro nueva posta policial acceso balneario municipal digital",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
       "sourcePriority": 3
     },
     {
@@ -4364,25 +4568,6 @@
       "sourcePriority": 3
     },
     {
-      "title": "Corte programado en sectores de San Patricio del Chañar el 3/12/26 - EPEN",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWhsVThRcmUzOUJ5c1EwZFppTUc3dTdQY2JwRzRLRHdLMkZ6UHREYjJRTzBVZ25MYm1qSTRPMldmUEQxMEVmNkhYaklTRVY1ZmVOelVQVzdnNVV2cTQ2NXdzSEpYUE5YcHJ1ODg1ZTdzWGdQalpCSXRiTktHZzh5eDQ0Z0s5RzVFeXpvT25qMnRXSHdYMVEtZTBnbVNXZkdRTEJENDMzNV9KUEVKUUhiRmRn?oc=5",
-      "publishedAt": "2026-12-01T15:42:00+00:00",
-      "published": "2026-12-01T15:42:00+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWhsVThRcmUzOUJ5c1EwZFppTUc3dTdQY2JwRzRLRHdLMkZ6UHREYjJRTzBVZ25MYm1qSTRPMldmUEQxMEVmNkhYaklTRVY1ZmVOelVQVzdnNVV2cTQ2NXdzSEpYUE5YcHJ1ODg1ZTdzWGdQalpCSXRiTktHZzh5eDQ0Z0s5RzVFeXpvT25qMnRXSHdYMVEtZTBnbVNXZkdRTEJENDMzNV9KUEVKUUhiRmRn?oc=5\" target=\"_blank\">Corte programado en sectores de San Patricio del Chañar el 3/12/26</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EPEN</font>",
-      "source": "EPEN",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:epen.gov.ar \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-07T03:11:48.316777+00:00",
-      "isNew": false,
-      "titleKey": "corte programado sectores epen",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWhsVThRcmUzOUJ5c1EwZFppTUc3dTdQY2JwRzRLRHdLMkZ6UHREYjJRTzBVZ25MYm1qSTRPMldmUEQxMEVmNkhYaklTRVY1ZmVOelVQVzdnNVV2cTQ2NXdzSEpYUE5YcHJ1ODg1ZTdzWGdQalpCSXRiTktHZzh5eDQ0Z0s5RzVFeXpvT25qMnRXSHdYMVEtZTBnbVNXZkdRTEJENDMzNV9KUEVKUUhiRmRn?oc=5",
-      "sourcePriority": 3
-    },
-    {
       "title": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” - Diario Río Negro",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUxNNERxcW5sNzQ0c1JwbGpJSWc2SGcxeDdvU0ZRdFZncnlBdkZqRXRpLVVpUUZkYWM2aU9sODBEeFZNQzhtbmRfVTd1ckU2R0dNR01uT2szQkI4OGtGQ0VWZm1zVUUzWU01WE0tZ25TYjFYZ3RCSkJHQW5vb3FyeEYwN3NRbGprZnVHTzBocnRZTHZXdHEwcTY1bHJIS0VtbnNYS0xqbGxIMFpDTVFzMWxlOHF3YjJaRC1DZGRvSWc4R0M1S2pfWk5Rek5fV0VtMFA0QU5IcmZ6bkVLNGNGV2VVV1RPa0RkTDZn0gHzAUFVX3lxTE5lN1NEUXhUa3AwNklCcUV6SkVtVUFaem14akE5SjdkQU5KendhdFJqcGVzbk1jWmE0STEtLWdMQ216SmRrenh1Zllkb1h1b1hPWkIxMFlWZUFsZmNIbWJadENXNFMtWFJmZ25uYm94VGg0dlVjV3ZGV0J5VV85RlNMRWQzc0dMbWhxQUpSV1F0VkU4SnJWTDFaNnc0RDlfX2drLUJWRU1wYzlwMHJvYWxDM2VmcUFwVHdLcGJHM1JsWUV2aGFfb01FdnctaU54amMyN2U2TW0yVldjd1Y0LW9QSWtSQlpMWDltbEZlSkxOWlpxdw?oc=5",
       "publishedAt": "2026-12-01T15:38:42+00:00",
@@ -4457,68 +4642,11 @@
       "titleKey": "condenaron dos hombres vender droga deberan pagar millones uno tiene prohibido ingresar localidad diario rio negro",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOampfNHRZLTZid1BXSXdURkZLY0UzSHFnNDJTLTUwZjNJUGwyR0lnQXhwd3otM0h6dXVxTm1jelQ2dndNV0FNUEZFam5aSlNaY1RUMW8xUTNseEZPY2VmaE8xWkR4OVp5YXRnV1ZMMXBTczVqUEYxbVFabTEwWjd1VkxEbHdUMjhQVlZEN0RWSEtySnBZLUZtSHNZWlZaU0NPN095Y2w4N0ZuWWhtOHM2NTBjNDlKRktFc1lxSW5xSHdHd3hhSjJ1al9Ua1RMNTVhRkx6YjJUMzRFbkN3R1NLd2ZWUXdVQTEzcDlrTm15Q3VqWUhoeFpqaHZOOWctNXJ0U0tFUGxfbEo2cEtVMWR0X25iSdIBmwJBVV95cUxOSjdpQ1NJZC1sNnc3SVVJSHpuQXFQblhlMFY1akcxTTNJVm85U0kzVk4zVVpyTWFRSWF1WUk0VE9MUXNhMF9BY3lQajdPSHdiMUlqeHJ4cEhWM2Y4ZkVPbkVJQVA4aTFuWHA1azN6cE85OHNYQUVRVExTVG9OLUxwUjFOMVRRazVoVUN3dU5Fb0ZHVnVZWnhJMlkwelV0bXh2Z0gyYWRqd19XdklpX1JEcjNDVHpmb25RNklnVXk2aktaQ0xXY080a2JMQUZ3NEVnYmFTZWVtN2JKQ0gyNGRqN1Nnb0ZOZUFGeVB5QTQ3NzlFTmdFdkdvVUREMVVKYnF0czNmUXJJREtHMndDSjF6TS1HWFJZRXRXM3FB?oc=5",
       "sourcePriority": 3
-    },
-    {
-      "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - mpfneuquen",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
-      "publishedAt": "2026-11-26T19:07:22+00:00",
-      "published": "2026-11-26T19:07:22+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5\" target=\"_blank\">Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mpfneuquen</font>",
-      "source": "mpfneuquen",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-07T03:11:48.316777+00:00",
-      "isNew": false,
-      "titleKey": "acuerdan penas condicionales dos hombres vender droga mpfneuquen",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM3h6QUhNV0tyaUtXV2sxbGNSV3ZHNjEyWUM1NGNXWXhNclA3alA4azllbk5XZTFkbXZFcUtUdFBXVWRtVERmQVk2azVEdjlialBGWmtiT1BBNzFHZHEzZTJ0SnNObHMwMVdnX0JlVTBPWW0yQ3JGa2NtUTI0d2k2X3ViQ1RTR0NyMTFsSC1XWU9renppMWs4dy1ldTVoQlNIdWZpLVZuZnlZSGxkaWlSRG1PSmprbmdxRGhpSGxSTl9kYVhCTkpIN0JyR2VhNGZrYzhWaHlGV3pfZXJHUjNtdmY0akZobEdPalRPNjBidU9UTDNnajFWeDdleWtULVQ3cVhpaw?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "Preparan controles ante la llegada de trabajadores golondrinas a San Patricio del Chañar - Chañar Digital",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEtfdmUxb2JESWVGTmZ5ZnpCeGt1MXdmTjVQVlFMOC0tXzhQWGU2NF9FLVpkUGIxNzZWR2w5TjVYQnVlRUFIVzNvT0tTRmJhdU5xR1JxWG9ZX2Y5bzlONmJtSlc0VVVNeGVsMHdtMG03YWlHQXJhTjFNTzBIR0Z5WmpPTUFKY2VnZk16UlBDT2IwVzU3c3piMkZ0UGRZZzUzUXF1TG5NbG5PbWZIOGxTSDJFSVZibUlEcWhKUnBySHVjYlVWdUg2MUhZWGhSV2hsd2g3ZlpPVFIxdm8?oc=5",
-      "publishedAt": "2026-11-26T16:24:25+00:00",
-      "published": "2026-11-26T16:24:25+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEtfdmUxb2JESWVGTmZ5ZnpCeGt1MXdmTjVQVlFMOC0tXzhQWGU2NF9FLVpkUGIxNzZWR2w5TjVYQnVlRUFIVzNvT0tTRmJhdU5xR1JxWG9ZX2Y5bzlONmJtSlc0VVVNeGVsMHdtMG03YWlHQXJhTjFNTzBIR0Z5WmpPTUFKY2VnZk16UlBDT2IwVzU3c3piMkZ0UGRZZzUzUXF1TG5NbG5PbWZIOGxTSDJFSVZibUlEcWhKUnBySHVjYlVWdUg2MUhZWGhSV2hsd2g3ZlpPVFIxdm8?oc=5\" target=\"_blank\">Preparan controles ante la llegada de trabajadores golondrinas a San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-      "source": "Chañar Digital",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-07T03:11:48.316777+00:00",
-      "isNew": false,
-      "titleKey": "preparan controles ante llegada trabajadores golondrinas digital",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEtfdmUxb2JESWVGTmZ5ZnpCeGt1MXdmTjVQVlFMOC0tXzhQWGU2NF9FLVpkUGIxNzZWR2w5TjVYQnVlRUFIVzNvT0tTRmJhdU5xR1JxWG9ZX2Y5bzlONmJtSlc0VVVNeGVsMHdtMG03YWlHQXJhTjFNTzBIR0Z5WmpPTUFKY2VnZk16UlBDT2IwVzU3c3piMkZ0UGRZZzUzUXF1TG5NbG5PbWZIOGxTSDJFSVZibUlEcWhKUnBySHVjYlVWdUg2MUhZWGhSV2hsd2g3ZlpPVFIxdm8?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "published": "2026-11-26T08:00:00+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5\" target=\"_blank\">San Patricio del Chañar: condenaron a dos integrantes de una red narco que movió $87 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-      "source": "MejorInformado.com",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\" tránsito transporte ruta",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-07T03:11:48.316777+00:00",
-      "isNew": false,
-      "titleKey": "condenaron dos integrantes red narco movio millones mejorinformado com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHIxSDNzTXFlOUIxWTFNaFg4Wk03a1ZBanU0N1JyWGwwZVlxU09DNWdTQUp0V1QzazRtMlFMNzhOdWpFaDE2V1B0bFEtR3hRTG5HWXE4S1kzZVRxNDNGWXdQQzZGOVVMTEpoVzgxVkNYNElwbEx3ejExYl8wWWNpS3RTUmRXR0V1RFl2QUNEZHJyT2xOZENOSnpVbUgwSF9vakM2NG5Vc3RNdmhHUW1WYXl4YVBEM2xIMElUcVRtOHhOOGMwb3fSAcYBQVVfeXFMUERyMUgzc01xZTlCMVkxTWhYOFpNN2tWQWp1NDdSclhsMGVZcVNPQzVnU0FKdFdUM2s0bTJRTDc4TnVqRWgxNldQdGxRLUd4UUxuR1lxOEtZM2VUcTQzRll3UEM2RjlVTExKaFc4MVZDWDRJcGxMd3oxMWJfMFljaUt0U1JkV0dFdURZdkFDRGRyck9sTmRDTkp6VW1IMEhfb2pDNjRuVXN0TXZoR1FtVmF5eGFQRDNsSDBJVHFUbTh4TjhjMG93?oc=5",
-      "sourcePriority": 3
     }
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-10T04:29:07.452670+00:00",
+    "generatedAt": "2026-12-10T20:05:05.820000+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4545,7 +4673,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 10
+        "eventCount": 11
       },
       {
         "id": "rio-neuquen",
@@ -5027,7 +5155,7 @@
         "aliases": [
           "balneario municipal"
         ],
-        "eventCount": 0
+        "eventCount": 1
       },
       {
         "id": "mirador-virgen",
@@ -5052,6 +5180,13 @@
       }
     ],
     "edges": [
+      {
+        "from": "balneario",
+        "to": "spc",
+        "relation": "COOCURRENCIA_TEXTUAL",
+        "eventCount": 1,
+        "evidence": "menciones de ambos nodos dentro del mismo hecho"
+      },
       {
         "from": "epen",
         "to": "spc",
@@ -5084,6 +5219,10 @@
       ],
       "CHA-605d8ca1701b": [
         "spc"
+      ],
+      "CHA-cd1d82c2ba51": [
+        "spc",
+        "balneario"
       ],
       "CHA-0bc83cce21e6": [
         "spc"
@@ -5122,9 +5261,9 @@
     },
     "stats": {
       "nodes": 46,
-      "activeNodes": 4,
-      "edges": 3,
-      "eventsLinked": 10,
+      "activeNodes": 5,
+      "edges": 4,
+      "eventsLinked": 11,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
       "eventsWithSectors": 2,
@@ -5138,23 +5277,23 @@
         "institucion": 0,
         "servicio": 1,
         "produccion": 0,
-        "espacio": 0
+        "espacio": 1
       }
     }
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-10T04:29:07.483219+00:00",
+    "updatedAt": "2026-12-10T20:05:05.866629+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 10,
-    "coverage": 34,
-    "coveragePerFact": 3.4,
-    "directAnchorFacts": 10,
+    "facts": 11,
+    "coverage": 38,
+    "coveragePerFact": 3.45,
+    "directAnchorFacts": 11,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 2,
-    "territorySpecificPct": 20.0,
+    "territorySpecificPct": 18.2,
     "averageSourcesPerFact": 2.0,
-    "activeTerritorialNodes": 4,
+    "activeTerritorialNodes": 5,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 0,
     "examplesAcceptedWithoutLocalEvidence": [],
