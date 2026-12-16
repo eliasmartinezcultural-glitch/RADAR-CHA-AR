@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:01:22.460968+00:00",
+  "updatedAt": "2026-12-16T23:23:17.761368+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-16T16:56:26.798573+00:00",
+      "lastFetch": "2026-12-16T23:22:58.198397+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:ParseError",
+        "RSS:HTTPError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-16T16:56:27.295753+00:00",
+      "lastFetch": "2026-12-16T23:22:59.585972+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-16T16:56:28.233735+00:00",
+      "lastFetch": "2026-12-16T23:23:01.311925+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-16T16:56:29.418381+00:00",
+      "lastFetch": "2026-12-16T23:23:01.962682+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-16T16:56:30.974401+00:00",
+      "lastFetch": "2026-12-16T23:23:03.474599+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-16T16:56:31.978638+00:00",
+      "lastFetch": "2026-12-16T23:23:04.442479+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-16T16:56:52.248532+00:00",
+      "lastFetch": "2026-12-16T23:23:05.648249+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-16T16:56:52.353230+00:00",
+      "lastFetch": "2026-12-16T23:23:05.855319+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -171,17 +171,17 @@
     {
       "name": "Diario Río Negro",
       "type": "MEDIO REGIONAL",
-      "mode": "RSS DIRECTO",
-      "signals": 2,
+      "mode": "SIN RESPUESTA",
+      "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-16T16:56:54.389756+00:00",
+      "lastFetch": "2026-12-16T23:23:08.388077+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
         "WEB:AttributeError"
       ],
       "directAvailability": "available",
-      "freshnessHours": 0.3
+      "freshnessHours": null
     },
     {
       "name": "Mejor Informado",
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-16T16:56:55.210173+00:00",
+      "lastFetch": "2026-12-16T23:23:09.649080+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-16T16:56:55.913895+00:00",
+      "lastFetch": "2026-12-16T23:23:10.320960+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -386,11 +386,11 @@
       "group": "LOCAL",
       "role": "medio local",
       "url": "https://chanardigital.com.ar/",
-      "signals": 0,
-      "directSignals": 0,
+      "signals": 5,
+      "directSignals": 5,
       "anchoredSignals": 0,
-      "lastSeen": null,
-      "status": "SIN SEÑALES EN VENTANA",
+      "lastSeen": "2026-12-15T14:08:46+00:00",
+      "status": "CON SEÑALES",
       "note": "ausencia de señales no equivale a ausencia del hecho"
     },
     {
@@ -602,8 +602,8 @@
       "group": "REGIONAL",
       "role": "medio regional",
       "url": "https://www.rionegro.com.ar/",
-      "signals": 2,
-      "directSignals": 2,
+      "signals": 3,
+      "directSignals": 3,
       "anchoredSignals": 0,
       "lastSeen": "2026-12-16T16:36:10+00:00",
       "status": "CON SEÑALES",
@@ -708,7 +708,22 @@
   ],
   "languageAudit": [
     {
+      "term": "el chañar",
+      "hits": 14,
+      "direct": 14
+    },
+    {
       "term": "san patricio del chañar",
+      "hits": 10,
+      "direct": 10
+    },
+    {
+      "term": "viñedos",
+      "hits": 1,
+      "direct": 1
+    },
+    {
+      "term": "viñedo",
       "hits": 1,
       "direct": 1
     },
@@ -718,19 +733,14 @@
       "direct": 1
     },
     {
-      "term": "el chañar",
+      "term": "parque industrial",
       "hits": 1,
       "direct": 1
     },
     {
-      "term": "viñedos",
-      "hits": 0,
-      "direct": 0
-    },
-    {
-      "term": "viñedo",
-      "hits": 0,
-      "direct": 0
+      "term": "chacra",
+      "hits": 1,
+      "direct": 1
     },
     {
       "term": "union y fuerza",
@@ -808,11 +818,6 @@
       "direct": 0
     },
     {
-      "term": "parque industrial",
-      "hits": 0,
-      "direct": 0
-    },
-    {
       "term": "municipalidad de san patricio",
       "hits": 0,
       "direct": 0
@@ -879,11 +884,6 @@
     },
     {
       "term": "club san patricio",
-      "hits": 0,
-      "direct": 0
-    },
-    {
-      "term": "chacra",
       "hits": 0,
       "direct": 0
     },
@@ -959,6 +959,19 @@
         "topics": []
       },
       {
+        "source": "ANBariloche",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SEGURIDAD / EMERGENCIAS"
+        ]
+      },
+      {
         "source": "Argentina.gob.ar",
         "group": "EXTERNA",
         "role": "fuente nacional",
@@ -995,12 +1008,13 @@
         "source": "Chañar Digital",
         "group": "LOCAL",
         "role": "medio local",
-        "accepted": 7,
-        "direct": 7,
+        "accepted": 11,
+        "direct": 11,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": [
+          "PRODUCCIÓN",
           "SALUD",
           "SEGURIDAD / EMERGENCIAS",
           "SERVICIOS"
@@ -1056,8 +1070,8 @@
         "source": "Diario Río Negro",
         "group": "REGIONAL",
         "role": "medio regional",
-        "accepted": 3,
-        "direct": 3,
+        "accepted": 5,
+        "direct": 5,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1103,8 +1117,8 @@
         "source": "El Planeta Urbano",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 3,
+        "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1135,6 +1149,19 @@
         "topics": []
       },
       {
+        "source": "Lmneuquen.com",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
+      },
+      {
         "source": "Mejor Informado",
         "group": "REGIONAL",
         "role": "medio regional",
@@ -1144,6 +1171,19 @@
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": []
+      },
+      {
+        "source": "MejorInformado.com",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "PRODUCCIÓN"
+        ]
       },
       {
         "source": "Ministerio de Producción e Industria de Neuquén",
@@ -1168,6 +1208,19 @@
         "topics": []
       },
       {
+        "source": "Minuto Neuquén",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
+      },
+      {
         "source": "Municipalidad de San Patricio del Chañar",
         "group": "LOCAL",
         "role": "fuente institucional primaria",
@@ -1188,6 +1241,19 @@
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": []
+      },
+      {
+        "source": "Neuquén Al Instante",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "PRODUCCIÓN"
+        ]
       },
       {
         "source": "Neuquén Informa",
@@ -1276,14 +1342,27 @@
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": []
+      },
+      {
+        "source": "econojournal.com.ar",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
       }
     ],
     "matrix": [
       {
         "source": "Chañar Digital",
         "topic": "SERVICIOS",
-        "accepted": 5,
-        "direct": 5,
+        "accepted": 8,
+        "direct": 8,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
@@ -1295,8 +1374,8 @@
       {
         "source": "Diario Río Negro",
         "topic": "SERVICIOS",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 4,
+        "direct": 4,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
@@ -1307,13 +1386,40 @@
       {
         "source": "El Planeta Urbano",
         "topic": "SERVICIOS",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 3,
+        "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
           "san patricio del chañar",
           "el chañar"
+        ]
+      },
+      {
+        "source": "ANBariloche",
+        "topic": "SEGURIDAD / EMERGENCIAS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar",
+          "parque industrial"
+        ]
+      },
+      {
+        "source": "Chañar Digital",
+        "topic": "PRODUCCIÓN",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar",
+          "viñedo",
+          "viñedos"
         ]
       },
       {
@@ -1360,13 +1466,75 @@
         "territorialTerms": [
           "polideportivo municipal"
         ]
+      },
+      {
+        "source": "Lmneuquen.com",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar"
+        ]
+      },
+      {
+        "source": "MejorInformado.com",
+        "topic": "PRODUCCIÓN",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "el chañar",
+          "chacra"
+        ]
+      },
+      {
+        "source": "Minuto Neuquén",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar"
+        ]
+      },
+      {
+        "source": "Neuquén Al Instante",
+        "topic": "PRODUCCIÓN",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar",
+          "viñedo",
+          "viñedos"
+        ]
+      },
+      {
+        "source": "econojournal.com.ar",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar"
+        ]
       }
     ],
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 9,
-        "directHits": 9,
+        "acceptedHits": 18,
+        "directHits": 18,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1379,8 +1547,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 10,
-        "directHits": 10,
+        "acceptedHits": 23,
+        "directHits": 23,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1470,8 +1638,8 @@
       },
       {
         "term": "parque industrial",
-        "acceptedHits": 0,
-        "directHits": 0,
+        "acceptedHits": 1,
+        "directHits": 1,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1491,22 +1659,22 @@
       },
       {
         "term": "viñedo",
-        "acceptedHits": 0,
-        "directHits": 0,
+        "acceptedHits": 1,
+        "directHits": 1,
         "rejectedTitleHits": 0,
         "territorialStrength": "DÉBIL"
       },
       {
         "term": "viñedos",
-        "acceptedHits": 0,
-        "directHits": 0,
+        "acceptedHits": 1,
+        "directHits": 1,
         "rejectedTitleHits": 0,
         "territorialStrength": "DÉBIL"
       },
       {
         "term": "chacra",
-        "acceptedHits": 0,
-        "directHits": 0,
+        "acceptedHits": 1,
+        "directHits": 1,
         "rejectedTitleHits": 0,
         "territorialStrength": "DÉBIL"
       },
@@ -1705,12 +1873,12 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 2,
-    "direct": 2,
+    "total": 15,
+    "direct": 15,
     "regional": 0,
-    "new": 2,
-    "sources": 1,
-    "directSignals": 2,
+    "new": 15,
+    "sources": 9,
+    "directSignals": 0,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
     "precisionRule": "evidence-first",
@@ -1723,7 +1891,7 @@
       "forecastGustKmh": 45.0,
       "forecastWindDirection": "SO",
       "forecastTemperatureC": 33.0,
-      "retrievedAt": "2026-12-16T16:56:25.161071+00:00",
+      "retrievedAt": "2026-12-16T23:22:55.624445+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1753,7 +1921,7 @@
       "currentProgrammedMinM3s": 400,
       "programDate": "2026-12-17",
       "tableDate": "2026-12-16",
-      "retrievedAt": "2026-12-16T16:56:25.161071+00:00",
+      "retrievedAt": "2026-12-16T23:22:55.624445+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1773,27 +1941,33 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-16T16:56:25.161071+00:00"
+    "updatedAt": "2026-12-16T23:22:55.624445+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-16T16:56:25.161071+00:00",
+    "updatedAt": "2026-12-16T23:22:55.624445+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
-      "publicationState": "source_unreachable",
-      "retrievedAt": "2026-12-16T16:56:25.161071+00:00",
-      "evidence": {}
+      "publicationState": "source_reachable_no_current_machine_readable_state",
+      "retrievedAt": "2026-12-16T23:22:55.624445+00:00",
+      "evidence": {
+        "route7Mention": true,
+        "route8Mention": false
+      }
     },
     "route8": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
-      "publicationState": "source_unreachable",
-      "retrievedAt": "2026-12-16T16:56:25.161071+00:00",
-      "evidence": {}
+      "publicationState": "source_reachable_no_current_machine_readable_state",
+      "retrievedAt": "2026-12-16T23:22:55.624445+00:00",
+      "evidence": {
+        "route7Mention": true,
+        "route8Mention": false
+      }
     },
     "energy": {
       "source": "EPEN",
@@ -1803,7 +1977,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-16T16:56:25.161071+00:00"
+      "retrievedAt": "2026-12-16T23:22:55.624445+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -1813,16 +1987,15 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-16T16:56:25.161071+00:00"
+      "retrievedAt": "2026-12-16T23:22:55.624445+00:00"
     },
     "sources": [
       {
         "name": "Dirección Provincial de Vialidad",
         "tier": "primary",
-        "mode": "connection_error",
+        "mode": "reachable",
         "kind": "road_official",
-        "url": "https://www.dpvneuquen.gov.ar/",
-        "error": "URLError"
+        "url": "https://www.dpvneuquen.gov.ar/"
       },
       {
         "name": "EPEN",
@@ -2224,11 +2397,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 8,
+      "signal": 12,
       "status": "cobertura editorial",
-      "freshnessHours": 0.4,
+      "freshnessHours": 6.1,
       "mode": "evidencia editorial",
-      "evidenceCount": 8,
+      "evidenceCount": 12,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2305,9 +2478,12 @@
         "sourceTier": "primary",
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
-        "publicationState": "source_unreachable",
-        "retrievedAt": "2026-12-16T16:56:25.161071+00:00",
-        "evidence": {}
+        "publicationState": "source_reachable_no_current_machine_readable_state",
+        "retrievedAt": "2026-12-16T23:22:55.624445+00:00",
+        "evidence": {
+          "route7Mention": true,
+          "route8Mention": false
+        }
       }
     },
     {
@@ -2354,9 +2530,12 @@
         "sourceTier": "primary",
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
-        "publicationState": "source_unreachable",
-        "retrievedAt": "2026-12-16T16:56:25.161071+00:00",
-        "evidence": {}
+        "publicationState": "source_reachable_no_current_machine_readable_state",
+        "retrievedAt": "2026-12-16T23:22:55.624445+00:00",
+        "evidence": {
+          "route7Mention": true,
+          "route8Mention": false
+        }
       }
     },
     {
@@ -2452,7 +2631,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-16T16:56:25.161071+00:00"
+        "retrievedAt": "2026-12-16T23:22:55.624445+00:00"
       }
     },
     {
@@ -2502,7 +2681,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-16T16:56:25.161071+00:00"
+        "retrievedAt": "2026-12-16T23:22:55.624445+00:00"
       }
     },
     {
@@ -2510,7 +2689,7 @@
       "label": "Servicios e infraestructura",
       "signal": 1,
       "status": "evidencia de servicio",
-      "freshnessHours": 510.8,
+      "freshnessHours": 517.2,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2550,7 +2729,7 @@
       "label": "Salud",
       "signal": 2,
       "status": "evidencia sanitaria",
-      "freshnessHours": 1.4,
+      "freshnessHours": 7.7,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2628,11 +2807,11 @@
     {
       "id": "PRODUCCIÓN",
       "label": "Producción rural",
-      "signal": 0,
+      "signal": 2,
       "status": "evidencia productiva",
-      "freshnessHours": null,
+      "freshnessHours": 33.2,
       "mode": "evidencia editorial",
-      "evidenceCount": 0,
+      "evidenceCount": 2,
       "sourceContract": {
         "primary": "Ministerio de Producción e Industria del Neuquén",
         "secondary": "organismo provincial productivo competente",
@@ -2668,11 +2847,11 @@
     {
       "id": "EMERGENCIAS",
       "label": "Seguridad / emergencias",
-      "signal": 1,
+      "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 264.1,
+      "freshnessHours": 10.1,
       "mode": "evidencia editorial",
-      "evidenceCount": 1,
+      "evidenceCount": 2,
       "sourceContract": {
         "primary": "Secretaría de Emergencias y Gestión de Riesgos de la Provincia del Neuquén",
         "secondary": "Bomberos Voluntarios de San Patricio del Chañar",
@@ -2708,11 +2887,11 @@
     {
       "id": "TERRITORIO",
       "label": "Territorio / microzonas",
-      "signal": 1,
+      "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 851.0,
+      "freshnessHours": 10.1,
       "mode": "evidencia territorial",
-      "evidenceCount": 1,
+      "evidenceCount": 2,
       "sourceContract": {
         "primary": "Municipalidad de San Patricio del Chañar",
         "secondary": "organismo provincial competente según fenómeno",
@@ -2767,11 +2946,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-16T16:56:26.798573+00:00",
+        "lastFetch": "2026-12-16T23:22:58.198397+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:ParseError",
+          "RSS:HTTPError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -2783,7 +2962,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-16T16:56:27.295753+00:00",
+        "lastFetch": "2026-12-16T23:22:59.585972+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2798,7 +2977,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-16T16:56:28.233735+00:00",
+        "lastFetch": "2026-12-16T23:23:01.311925+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2813,7 +2992,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-16T16:56:29.418381+00:00",
+        "lastFetch": "2026-12-16T23:23:01.962682+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2829,7 +3008,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-16T16:56:30.974401+00:00",
+        "lastFetch": "2026-12-16T23:23:03.474599+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -2846,7 +3025,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-16T16:56:31.978638+00:00",
+        "lastFetch": "2026-12-16T23:23:04.442479+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2861,7 +3040,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-16T16:56:52.248532+00:00",
+        "lastFetch": "2026-12-16T23:23:05.648249+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2876,7 +3055,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-16T16:56:52.353230+00:00",
+        "lastFetch": "2026-12-16T23:23:05.855319+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2889,17 +3068,17 @@
       {
         "name": "Diario Río Negro",
         "type": "MEDIO REGIONAL",
-        "mode": "RSS DIRECTO",
-        "signals": 2,
+        "mode": "SIN RESPUESTA",
+        "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-16T16:56:54.389756+00:00",
+        "lastFetch": "2026-12-16T23:23:08.388077+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
           "WEB:AttributeError"
         ],
         "directAvailability": "available",
-        "freshnessHours": 0.3
+        "freshnessHours": null
       },
       {
         "name": "Mejor Informado",
@@ -2907,7 +3086,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-16T16:56:55.210173+00:00",
+        "lastFetch": "2026-12-16T23:23:09.649080+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2923,7 +3102,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-16T16:56:55.913895+00:00",
+        "lastFetch": "2026-12-16T23:23:10.320960+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2941,18 +3120,18 @@
   },
   "events": [
     {
-      "eventId": "CHA-9a9a0287a86f",
-      "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso",
-      "publishedAt": "2026-12-16T16:36:10+00:00",
-      "firstSeen": "2026-12-16T17:01:22.460968+00:00",
-      "lastSeen": "2026-12-16T16:36:10+00:00",
+      "eventId": "CHA-8885a2b99ae7",
+      "title": "Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal - Lmneuquen.com",
+      "publishedAt": "2026-12-16T17:16:11+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "lastSeen": "2026-12-16T17:16:11+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 61,
-      "coverage": 2,
-      "sourceCount": 2,
+      "movement": 82,
+      "coverage": 8,
+      "sourceCount": 5,
       "directSourceCount": 1,
       "territorialAnchors": [
         "san patricio del chañar",
@@ -2960,10 +3139,70 @@
       ],
       "sources": [
         "Diario Río Negro",
-        "Chañar Digital"
+        "Lmneuquen.com",
+        "Chañar Digital",
+        "econojournal.com.ar",
+        "Minuto Neuquén"
       ],
-      "evidenceUrl": "https://www.rionegro.com.ar/municipales/san-patricio-del-chanar-pone-en-marcha-un-anillo-digital-con-camaras-de-ia-en-las-rutas-de-ingreso-4839011/",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
       "items": [
+        {
+          "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5",
+          "publishedAt": "2026-12-16T16:36:10+00:00",
+          "published": "2026-12-16T16:36:10+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5\" target=\"_blank\">San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
+          "source": "Diario Río Negro",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "pone marcha anillo digital camaras rutas ingreso diario rio negro",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "San Patricio del Chañar - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGYk45SkFTbTVWMEZMUmxqYlVpZm5NVDhiYVBKZExOV1Rxd29veUtnSVpWLTlEdU0xOWZjRnpncHlfNGNQM1ZmYk12THNvaW1ldDJCdEdpSm9JMkFRNTNoOEVkb3Z6RHdOdXhBWTFwTWFEdw?oc=5",
+          "publishedAt": "2026-12-16T12:43:33+00:00",
+          "published": "2026-12-16T12:43:33+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBGYk45SkFTbTVWMEZMUmxqYlVpZm5NVDhiYVBKZExOV1Rxd29veUtnSVpWLTlEdU0xOWZjRnpncHlfNGNQM1ZmYk12THNvaW1ldDJCdEdpSm9JMkFRNTNoOEVkb3Z6RHdOdXhBWTFwTWFEdw?oc=5\" target=\"_blank\">San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
+          "source": "Diario Río Negro",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:rionegro.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "diario rio negro",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGYk45SkFTbTVWMEZMUmxqYlVpZm5NVDhiYVBKZExOV1Rxd29veUtnSVpWLTlEdU0xOWZjRnpncHlfNGNQM1ZmYk12THNvaW1ldDJCdEdpSm9JMkFRNTNoOEVkb3Z6RHdOdXhBWTFwTWFEdw?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal - Lmneuquen.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
+          "publishedAt": "2026-12-16T09:41:00+00:00",
+          "published": "2026-12-16T09:41:00+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5\" target=\"_blank\">Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lmneuquen.com</font>",
+          "source": "Lmneuquen.com",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "narco coleccionar condenas sumo castigo justicia federal lmneuquen com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
+          "sourcePriority": 3
+        },
         {
           "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso",
           "url": "https://www.rionegro.com.ar/municipales/san-patricio-del-chanar-pone-en-marcha-un-anillo-digital-con-camaras-de-ia-en-las-rutas-de-ingreso-4839011/",
@@ -3001,15 +3240,75 @@
           "titleKey": "rematan restos parque automotor crisis digital",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
           "sourcePriority": 3
+        },
+        {
+          "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+          "publishedAt": "2026-12-16T17:16:11+00:00",
+          "published": "2026-12-16T17:16:11+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5\" target=\"_blank\">El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">econojournal.com.ar</font>",
+          "source": "econojournal.com.ar",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "hay candidatos intendente gonzalo nuñez pelea reeleccion final abierto otro clave vaca muerta econojournal com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Condenaron a una mujer por venta de drogas en El Chañar y decomisaron más de $10 millones - Minuto Neuquén",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5",
+          "publishedAt": "2026-12-16T15:00:00+00:00",
+          "published": "2026-12-16T15:00:00+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5\" target=\"_blank\">Condenaron a una mujer por venta de drogas en El Chañar y decomisaron más de $10 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
+          "source": "Minuto Neuquén",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "condenaron mujer venta drogas decomisaron mas millones minuto",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "San Patricio del Chañar: rematan los restos de un parque automotor en crisis - Chañar Digital",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
+          "publishedAt": "2026-12-14T20:30:14+00:00",
+          "published": "2026-12-14T20:30:14+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5\" target=\"_blank\">San Patricio del Chañar: rematan los restos de un parque automotor en crisis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+          "source": "Chañar Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "rematan restos parque automotor crisis digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
+          "sourcePriority": 3
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": 29,
+      "movementDelta": 21,
       "previousCoverage": 2,
       "newSources": [
-        "Diario Río Negro"
+        "Lmneuquen.com",
+        "Diario Río Negro",
+        "econojournal.com.ar",
+        "Minuto Neuquén"
       ],
-      "sourceDiversity": 2,
+      "sourceDiversity": 5,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3042,52 +3341,50 @@
     },
     {
       "eventId": "CHA-791591316f0c",
-      "title": "Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal",
+      "title": "Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal - Diario Río Negro",
       "publishedAt": "2026-12-16T15:39:35+00:00",
-      "firstSeen": "2026-12-16T17:01:22.460968+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
       "lastSeen": "2026-12-16T15:39:35+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "DEPORTE",
-      "movement": 60,
+      "movement": 59,
       "coverage": 1,
       "sourceCount": 1,
-      "directSourceCount": 1,
+      "directSourceCount": 0,
       "territorialAnchors": [
         "polideportivo municipal"
       ],
       "sources": [
         "Diario Río Negro"
       ],
-      "evidenceUrl": "https://www.rionegro.com.ar/politica/guardia-mitre-festeja-164-anos-con-la-inauguracion-del-nuevo-polideportivo-municipal-4838882/",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFwcFZtR0t2OFFBNVptekVhLVoxQnZKTm11WXZKam5WUVAyTHkyYkhGU2hQcnV1M1VTRl9Va3hjWnpjbVlGTS1TSFNaNEFCRVh4WjJjZmFVTXVDcFBycTBYbTFVMDcwRWxhd3Z1M1pvcHBidHpZSnRmd0J5V2w3dlFBRm1RU2wtZDA0RlVLTno0ZW1HMnVkLUZmSzE0OEhaa2VSbGdFcFB1am1tbmwzQlhpRFRxeWZfTXlqeXZkaHN6NUxMUTVzMjhR0gHSAUFVX3lxTE1RVERFejlwNWZLVndVXzZuS201eE83c0VpOE4zS1R1Rk1Ja2NUUXVsS3Zncy0yeHZKMVVvXy1KNFlBcFNaSWZzUnhCZHBCRWQ4U1NkekpidmZfSEFqdDVmdVJRQmZmcktCREhWOTdTZ2l6LXBJRXdvOERvRzlrdUpoblgyVXNMSVJhYWJaLUxDTHFYUUh6cnZLamJwaHl4eE5FUGdsdHlYeW4wdzhnU21nLWxrVlNOWTlRUGJsVTFDd1FCd2thQTZ2Z1BfU3A3TFJZZw?oc=5",
       "items": [
         {
-          "title": "Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal",
-          "url": "https://www.rionegro.com.ar/politica/guardia-mitre-festeja-164-anos-con-la-inauguracion-del-nuevo-polideportivo-municipal-4838882/",
+          "title": "Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFwcFZtR0t2OFFBNVptekVhLVoxQnZKTm11WXZKam5WUVAyTHkyYkhGU2hQcnV1M1VTRl9Va3hjWnpjbVlGTS1TSFNaNEFCRVh4WjJjZmFVTXVDcFBycTBYbTFVMDcwRWxhd3Z1M1pvcHBidHpZSnRmd0J5V2w3dlFBRm1RU2wtZDA0RlVLTno0ZW1HMnVkLUZmSzE0OEhaa2VSbGdFcFB1am1tbmwzQlhpRFRxeWZfTXlqeXZkaHN6NUxMUTVzMjhR0gHSAUFVX3lxTE1RVERFejlwNWZLVndVXzZuS201eE83c0VpOE4zS1R1Rk1Ja2NUUXVsS3Zncy0yeHZKMVVvXy1KNFlBcFNaSWZzUnhCZHBCRWQ4U1NkekpidmZfSEFqdDVmdVJRQmZmcktCREhWOTdTZ2l6LXBJRXdvOERvRzlrdUpoblgyVXNMSVJhYWJaLUxDTHFYUUh6cnZLamJwaHl4eE5FUGdsdHlYeW4wdzhnU21nLWxrVlNOWTlRUGJsVTFDd1FCd2thQTZ2Z1BfU3A3TFJZZw?oc=5",
           "publishedAt": "2026-12-16T15:39:35+00:00",
           "published": "2026-12-16T15:39:35+00:00",
-          "description": "",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFwcFZtR0t2OFFBNVptekVhLVoxQnZKTm11WXZKam5WUVAyTHkyYkhGU2hQcnV1M1VTRl9Va3hjWnpjbVlGTS1TSFNaNEFCRVh4WjJjZmFVTXVDcFBycTBYbTFVMDcwRWxhd3Z1M1pvcHBidHpZSnRmd0J5V2w3dlFBRm1RU2wtZDA0RlVLTno0ZW1HMnVkLUZmSzE0OEhaa2VSbGdFcFB1am1tbmwzQlhpRFRxeWZfTXlqeXZkaHN6NUxMUTVzMjhR0gHSAUFVX3lxTE1RVERFejlwNWZLVndVXzZuS201eE83c0VpOE4zS1R1Rk1Ja2NUUXVsS3Zncy0yeHZKMVVvXy1KNFlBcFNaSWZzUnhCZHBCRWQ4U1NkekpidmZfSEFqdDVmdVJRQmZmcktCREhWOTdTZ2l6LXBJRXdvOERvRzlrdUpoblgyVXNMSVJhYWJaLUxDTHFYUUh6cnZLamJwaHl4eE5FUGdsdHlYeW4wdzhnU21nLWxrVlNOWTlRUGJsVTFDd1FCd2thQTZ2Z1BfU3A3TFJZZw?oc=5\" target=\"_blank\">Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
           "source": "Diario Río Negro",
-          "sourceType": "MEDIO REGIONAL",
-          "sourceUrl": "https://www.rionegro.com.ar/",
-          "collection": "DIRECTA",
-          "query": "https://www.rionegro.com.ar/feed/",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:rionegro.com.ar \"San Patricio del Chañar\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-16T17:01:22.460968+00:00",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
           "isNew": true,
-          "titleKey": "guardia mitre festeja 164 años inauguracion nuevo polideportivo municipal",
-          "evidenceUrl": "https://www.rionegro.com.ar/politica/guardia-mitre-festeja-164-anos-con-la-inauguracion-del-nuevo-polideportivo-municipal-4838882/",
-          "sourcePriority": 2
+          "titleKey": "guardia mitre festeja 164 años inauguracion nuevo polideportivo municipal diario rio negro",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFwcFZtR0t2OFFBNVptekVhLVoxQnZKTm11WXZKam5WUVAyTHkyYkhGU2hQcnV1M1VTRl9Va3hjWnpjbVlGTS1TSFNaNEFCRVh4WjJjZmFVTXVDcFBycTBYbTFVMDcwRWxhd3Z1M1pvcHBidHpZSnRmd0J5V2w3dlFBRm1RU2wtZDA0RlVLTno0ZW1HMnVkLUZmSzE0OEhaa2VSbGdFcFB1am1tbmwzQlhpRFRxeWZfTXlqeXZkaHN6NUxMUTVzMjhR0gHSAUFVX3lxTE1RVERFejlwNWZLVndVXzZuS201eE83c0VpOE4zS1R1Rk1Ja2NUUXVsS3Zncy0yeHZKMVVvXy1KNFlBcFNaSWZzUnhCZHBCRWQ4U1NkekpidmZfSEFqdDVmdVJRQmZmcktCREhWOTdTZ2l6LXBJRXdvOERvRzlrdUpoblgyVXNMSVJhYWJaLUxDTHFYUUh6cnZLamJwaHl4eE5FUGdsdHlYeW4wdzhnU21nLWxrVlNOWTlRUGJsVTFDd1FCd2thQTZ2Z1BfU3A3TFJZZw?oc=5",
+          "sourcePriority": 3
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": 44,
+      "movementDelta": -1,
       "previousCoverage": 1,
-      "newSources": [
-        "Diario Río Negro"
-      ],
+      "newSources": [],
       "sourceDiversity": 1,
       "memoryMatched": true,
       "isNew": false,
@@ -3095,6 +3392,197 @@
       "incidenceEligible": false,
       "signalReason": "movimiento informativo / cobertura / diversidad de fuentes",
       "incidenceReason": null,
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-fe2c502fd28e",
+      "title": "Recuperaron una moto robada en un operativo policial en el Parque Industrial de San Patricio del Chañar - ANBariloche",
+      "publishedAt": "2026-12-16T13:18:50+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "lastSeen": "2026-12-16T13:18:50+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "SEGURIDAD / EMERGENCIAS",
+      "movement": 58,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar",
+        "parque industrial"
+      ],
+      "sources": [
+        "ANBariloche"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOXdZV1BZamc0b2FGazdhdDJFNmw0Z2QtZVJocEJIZkF6RnVrZERnTERKeFlpMENnVzQxQ0N5M3BrVEt5NjhQV2hRbU11RzRYWHM2bW9OODRzeHRDWTNQeXBOalkya3dYQ09ESkZULXRiSktkSE5zd3djUFAySHFFRHQxRHd0Z01ETVlfWmU5THV4WGhiVW1GRjQ3d0N1SnNuangtSXl1UmVmZF82cnVLN2t2Y0pBYXNjNUM2bWFqT1l1OGY5Y1VBXzR2amtfbFpKalhXaDNhVWtyY0xWNGNpTklHM3pnTy1QUURLNmFVSTNrT2PSAfgBQVVfeXFMTU5mNDFST1Q3Q1F3RlQ4djhIVnFNblBBMVZWamR2c01WdnVReDZReTVvR0UwRGJsWm9mLVdNRG45RVV4bWtXdTJkV3BaY2xjTm83dDExTndPaGVTelJsR1VHcmxxWWhGRmk4SHpwY01vVUw2elh6bUU0MFpyeDhRbkt6ZnAzb21rR2h5UXgzMTFMWFc2SDRtd0h1bkhlX1VYU0MyNTZJWDNwejRoemt3OGNkdW80LWNfa3k0NDRXcy1sTDRxR1BrazMwZFBqM0lBa1J4dVJLRXZuYUszWkhweFBKN1F5WTJ6VUJ1em0wbzhnMk8yb0xMbXg?oc=5",
+      "items": [
+        {
+          "title": "Recuperaron una moto robada en un operativo policial en el Parque Industrial de San Patricio del Chañar - ANBariloche",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOXdZV1BZamc0b2FGazdhdDJFNmw0Z2QtZVJocEJIZkF6RnVrZERnTERKeFlpMENnVzQxQ0N5M3BrVEt5NjhQV2hRbU11RzRYWHM2bW9OODRzeHRDWTNQeXBOalkya3dYQ09ESkZULXRiSktkSE5zd3djUFAySHFFRHQxRHd0Z01ETVlfWmU5THV4WGhiVW1GRjQ3d0N1SnNuangtSXl1UmVmZF82cnVLN2t2Y0pBYXNjNUM2bWFqT1l1OGY5Y1VBXzR2amtfbFpKalhXaDNhVWtyY0xWNGNpTklHM3pnTy1QUURLNmFVSTNrT2PSAfgBQVVfeXFMTU5mNDFST1Q3Q1F3RlQ4djhIVnFNblBBMVZWamR2c01WdnVReDZReTVvR0UwRGJsWm9mLVdNRG45RVV4bWtXdTJkV3BaY2xjTm83dDExTndPaGVTelJsR1VHcmxxWWhGRmk4SHpwY01vVUw2elh6bUU0MFpyeDhRbkt6ZnAzb21rR2h5UXgzMTFMWFc2SDRtd0h1bkhlX1VYU0MyNTZJWDNwejRoemt3OGNkdW80LWNfa3k0NDRXcy1sTDRxR1BrazMwZFBqM0lBa1J4dVJLRXZuYUszWkhweFBKN1F5WTJ6VUJ1em0wbzhnMk8yb0xMbXg?oc=5",
+          "publishedAt": "2026-12-16T13:18:50+00:00",
+          "published": "2026-12-16T13:18:50+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOXdZV1BZamc0b2FGazdhdDJFNmw0Z2QtZVJocEJIZkF6RnVrZERnTERKeFlpMENnVzQxQ0N5M3BrVEt5NjhQV2hRbU11RzRYWHM2bW9OODRzeHRDWTNQeXBOalkya3dYQ09ESkZULXRiSktkSE5zd3djUFAySHFFRHQxRHd0Z01ETVlfWmU5THV4WGhiVW1GRjQ3d0N1SnNuangtSXl1UmVmZF82cnVLN2t2Y0pBYXNjNUM2bWFqT1l1OGY5Y1VBXzR2amtfbFpKalhXaDNhVWtyY0xWNGNpTklHM3pnTy1QUURLNmFVSTNrT2PSAfgBQVVfeXFMTU5mNDFST1Q3Q1F3RlQ4djhIVnFNblBBMVZWamR2c01WdnVReDZReTVvR0UwRGJsWm9mLVdNRG45RVV4bWtXdTJkV3BaY2xjTm83dDExTndPaGVTelJsR1VHcmxxWWhGRmk4SHpwY01vVUw2elh6bUU0MFpyeDhRbkt6ZnAzb21rR2h5UXgzMTFMWFc2SDRtd0h1bkhlX1VYU0MyNTZJWDNwejRoemt3OGNkdW80LWNfa3k0NDRXcy1sTDRxR1BrazMwZFBqM0lBa1J4dVJLRXZuYUszWkhweFBKN1F5WTJ6VUJ1em0wbzhnMk8yb0xMbXg?oc=5\" target=\"_blank\">Recuperaron una moto robada en un operativo policial en el Parque Industrial de San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ANBariloche</font>",
+          "source": "ANBariloche",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "recuperaron moto robada operativo policial parque industrial anbariloche",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOXdZV1BZamc0b2FGazdhdDJFNmw0Z2QtZVJocEJIZkF6RnVrZERnTERKeFlpMENnVzQxQ0N5M3BrVEt5NjhQV2hRbU11RzRYWHM2bW9OODRzeHRDWTNQeXBOalkya3dYQ09ESkZULXRiSktkSE5zd3djUFAySHFFRHQxRHd0Z01ETVlfWmU5THV4WGhiVW1GRjQ3d0N1SnNuangtSXl1UmVmZF82cnVLN2t2Y0pBYXNjNUM2bWFqT1l1OGY5Y1VBXzR2amtfbFpKalhXaDNhVWtyY0xWNGNpTklHM3pnTy1QUURLNmFVSTNrT2PSAfgBQVVfeXFMTU5mNDFST1Q3Q1F3RlQ4djhIVnFNblBBMVZWamR2c01WdnVReDZReTVvR0UwRGJsWm9mLVdNRG45RVV4bWtXdTJkV3BaY2xjTm83dDExTndPaGVTelJsR1VHcmxxWWhGRmk4SHpwY01vVUw2elh6bUU0MFpyeDhRbkt6ZnAzb21rR2h5UXgzMTFMWFc2SDRtd0h1bkhlX1VYU0MyNTZJWDNwejRoemt3OGNkdW80LWNfa3k0NDRXcy1sTDRxR1BrazMwZFBqM0lBa1J4dVJLRXZuYUszWkhweFBKN1F5WTJ6VUJ1em0wbzhnMk8yb0xMbXg?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "EMERGENTE",
+      "movementDelta": 42,
+      "previousCoverage": 1,
+      "newSources": [
+        "ANBariloche"
+      ],
+      "sourceDiversity": 1,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar",
+          "Parque Industrial"
+        ],
+        "sectors": [
+          "Parque Industrial"
+        ],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar → Parque Industrial",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          },
+          {
+            "node": "Parque Industrial",
+            "level": "sector",
+            "evidence": "TEXTUAL"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-0367563122db",
+      "title": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos - Chañar Digital",
+      "publishedAt": "2026-12-15T14:08:46+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "lastSeen": "2026-12-15T14:08:46+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "PRODUCCIÓN",
+      "movement": 52,
+      "coverage": 2,
+      "sourceCount": 2,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar",
+        "viñedo",
+        "viñedos"
+      ],
+      "sources": [
+        "Chañar Digital",
+        "Neuquén Al Instante"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5",
+      "items": [
+        {
+          "title": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos - Chañar Digital",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5",
+          "publishedAt": "2026-12-15T14:08:46+00:00",
+          "published": "2026-12-15T14:08:46+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5\" target=\"_blank\">San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+          "source": "Chañar Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "consagro campeon provincial voley sub juegos neuquinos digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Malma despide el año con un sunset entre los viñedos de El Chañar - Neuquén Al Instante",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGMtYXM5ZmRVT1BocE5CdE9IN0lZQVlRMEk2Tmp1VllfRkRRT0xWRWNlcW1pYzU5V0NMUXlSVXVMVHZaZkVhWnVkc0sxb3BUREw0Y2lXZnFPZUJKYkxqS2h5LUMxbG1KNjB6a1gzMWRhVXdFOGNqRnMwdldiUDFTd0hsc040VE54RkM1ZUdzd0ZDcHFNeVBQSDVuTGxHRS1OQTA0TFZadVZqa19qLVE5LWNqaXM0OUs4ekFHczhPdDR5aWtzQU4wcdIBzgFBVV95cUxPRjJncnR2LTc4Q1hNajdRNzFBeE1qNEljSC1ZYzBGemY4S2RNN0F6dUlsTGVFeDU5ZTA0R09FZmx2a0dlZUFaWS1qREJZTnRoN1pKTkVrY3kzZzd6dnNMYUtoc3VmbTRJUTAxYTY3RnhiZUxEM0NodTJvQk56TmpQM01IZXM4Y09wTWpjV042RFA0anRaMmliaDhsWDgxY0FZSGhoVXN2U2JRWk51TGZxUllRbTdkN2pNME9SeE1DdldNS3Iya3ZkMV9qcTQ2QQ?oc=5",
+          "publishedAt": "2026-12-14T14:26:48+00:00",
+          "published": "2026-12-14T14:26:48+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGMtYXM5ZmRVT1BocE5CdE9IN0lZQVlRMEk2Tmp1VllfRkRRT0xWRWNlcW1pYzU5V0NMUXlSVXVMVHZaZkVhWnVkc0sxb3BUREw0Y2lXZnFPZUJKYkxqS2h5LUMxbG1KNjB6a1gzMWRhVXdFOGNqRnMwdldiUDFTd0hsc040VE54RkM1ZUdzd0ZDcHFNeVBQSDVuTGxHRS1OQTA0TFZadVZqa19qLVE5LWNqaXM0OUs4ekFHczhPdDR5aWtzQU4wcdIBzgFBVV95cUxPRjJncnR2LTc4Q1hNajdRNzFBeE1qNEljSC1ZYzBGemY4S2RNN0F6dUlsTGVFeDU5ZTA0R09FZmx2a0dlZUFaWS1qREJZTnRoN1pKTkVrY3kzZzd6dnNMYUtoc3VmbTRJUTAxYTY3RnhiZUxEM0NodTJvQk56TmpQM01IZXM4Y09wTWpjV042RFA0anRaMmliaDhsWDgxY0FZSGhoVXN2U2JRWk51TGZxUllRbTdkN2pNME9SeE1DdldNS3Iya3ZkMV9qcTQ2QQ?oc=5\" target=\"_blank\">Malma despide el año con un sunset entre los viñedos de El Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
+          "source": "Neuquén Al Instante",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "malma despide año sunset entre viñedos instante",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGMtYXM5ZmRVT1BocE5CdE9IN0lZQVlRMEk2Tmp1VllfRkRRT0xWRWNlcW1pYzU5V0NMUXlSVXVMVHZaZkVhWnVkc0sxb3BUREw0Y2lXZnFPZUJKYkxqS2h5LUMxbG1KNjB6a1gzMWRhVXdFOGNqRnMwdldiUDFTd0hsc040VE54RkM1ZUdzd0ZDcHFNeVBQSDVuTGxHRS1OQTA0TFZadVZqa19qLVE5LWNqaXM0OUs4ekFHczhPdDR5aWtzQU4wcdIBzgFBVV95cUxPRjJncnR2LTc4Q1hNajdRNzFBeE1qNEljSC1ZYzBGemY4S2RNN0F6dUlsTGVFeDU5ZTA0R09FZmx2a0dlZUFaWS1qREJZTnRoN1pKTkVrY3kzZzd6dnNMYUtoc3VmbTRJUTAxYTY3RnhiZUxEM0NodTJvQk56TmpQM01IZXM4Y09wTWpjV042RFA0anRaMmliaDhsWDgxY0FZSGhoVXN2U2JRWk51TGZxUllRbTdkN2pNME9SeE1DdldNS3Iya3ZkMV9qcTQ2QQ?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "EMERGENTE",
+      "movementDelta": 36,
+      "previousCoverage": 1,
+      "newSources": [
+        "Neuquén Al Instante"
+      ],
+      "sourceDiversity": 2,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
       "territory": {
         "version": "2.0",
         "primary": "San Patricio del Chañar",
@@ -3130,7 +3618,7 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 36,
-      "coverage": 4,
+      "coverage": 6,
       "sourceCount": 2,
       "directSourceCount": 0,
       "territorialAnchors": [
@@ -3218,6 +3706,44 @@
           "titleKey": "cerveza obtuvo medalla plata copa patagonica digital",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
           "sourcePriority": 3
+        },
+        {
+          "title": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar - El Planeta Urbano",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+          "publishedAt": "2026-12-10T16:54:44+00:00",
+          "published": "2026-12-10T16:54:44+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5\" target=\"_blank\">Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Planeta Urbano</font>",
+          "source": "El Planeta Urbano",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "malbec patagonico nueva expresion rosada desde planeta urbano",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica - Chañar Digital",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
+          "publishedAt": "2026-12-09T18:14:34+00:00",
+          "published": "2026-12-09T18:14:34+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5\" target=\"_blank\">Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+          "source": "Chañar Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "cerveza obtuvo medalla plata copa patagonica digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
+          "sourcePriority": 3
         }
       ],
       "lifecycle": "SIN NUEVA COBERTURA",
@@ -3263,7 +3789,7 @@
       "eventId": "CHA-cd1d82c2ba51",
       "title": "San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal - Chañar Digital",
       "publishedAt": "2026-12-05T16:57:33+00:00",
-      "firstSeen": "2026-12-10T20:04:57.996687+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
       "lastSeen": "2026-12-05T16:57:33+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
@@ -3295,20 +3821,22 @@
           "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-10T20:04:57.996687+00:00",
-          "isNew": false,
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
           "titleKey": "inauguro nueva posta policial acceso balneario municipal digital",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "SIN NUEVA COBERTURA",
+      "lifecycle": "ACTIVO",
       "movementDelta": 0,
-      "previousCoverage": 1,
-      "newSources": [],
+      "previousCoverage": 0,
+      "newSources": [
+        "Chañar Digital"
+      ],
       "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
+      "memoryMatched": false,
+      "isNew": true,
       "view": "INCIDENCIA",
       "incidenceEligible": true,
       "signalReason": "reservado a incidencia territorial",
@@ -3343,8 +3871,167 @@
             "evidence": "TEXTUAL"
           }
         ]
-      },
-      "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
+      }
+    },
+    {
+      "eventId": "CHA-7039f535ff17",
+      "title": "Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar - Chañar Digital",
+      "publishedAt": "2026-12-03T18:18:14+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "lastSeen": "2026-12-03T18:18:14+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "SERVICIOS",
+      "movement": 16,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar"
+      ],
+      "sources": [
+        "Chañar Digital"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+      "items": [
+        {
+          "title": "Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar - Chañar Digital",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+          "publishedAt": "2026-12-03T18:18:14+00:00",
+          "published": "2026-12-03T18:18:14+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5\" target=\"_blank\">Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+          "source": "Chañar Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "lucas werro presento candidatura intendente digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "ACTIVO",
+      "movementDelta": 0,
+      "previousCoverage": 0,
+      "newSources": [
+        "Chañar Digital"
+      ],
+      "sourceDiversity": 1,
+      "memoryMatched": false,
+      "isNew": true,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-f44ce01d9510",
+      "title": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c - MejorInformado.com",
+      "publishedAt": "2026-12-03T13:08:53+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "lastSeen": "2026-12-03T13:08:53+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "PRODUCCIÓN",
+      "movement": 16,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "el chañar",
+        "chacra"
+      ],
+      "sources": [
+        "MejorInformado.com"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
+      "items": [
+        {
+          "title": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c - MejorInformado.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
+          "publishedAt": "2026-12-03T13:08:53+00:00",
+          "published": "2026-12-03T13:08:53+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5\" target=\"_blank\">Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+          "source": "MejorInformado.com",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": true,
+          "titleKey": "robaron chacra añelo escaparon hacia atraparon heladera colchon mejorinformado com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "ACTIVO",
+      "movementDelta": 0,
+      "previousCoverage": 0,
+      "newSources": [
+        "MejorInformado.com"
+      ],
+      "sourceDiversity": 1,
+      "memoryMatched": false,
+      "isNew": true,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          }
+        ]
+      }
     },
     {
       "eventId": "CHA-f29f9a2b8b81",
@@ -3696,47 +4383,294 @@
   ],
   "items": [
     {
-      "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso",
-      "url": "https://www.rionegro.com.ar/municipales/san-patricio-del-chanar-pone-en-marcha-un-anillo-digital-con-camaras-de-ia-en-las-rutas-de-ingreso-4839011/",
-      "publishedAt": "2026-12-16T16:36:10+00:00",
-      "published": "2026-12-16T16:36:10+00:00",
-      "description": "",
-      "source": "Diario Río Negro",
-      "sourceType": "MEDIO REGIONAL",
-      "sourceUrl": "https://www.rionegro.com.ar/",
-      "collection": "DIRECTA",
-      "query": "https://www.rionegro.com.ar/feed/",
+      "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+      "publishedAt": "2026-12-16T17:16:11+00:00",
+      "published": "2026-12-16T17:16:11+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5\" target=\"_blank\">El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">econojournal.com.ar</font>",
+      "source": "econojournal.com.ar",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-16T17:01:22.460968+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
       "isNew": true,
-      "titleKey": "pone marcha anillo digital camaras rutas ingreso",
-      "evidenceUrl": "https://www.rionegro.com.ar/municipales/san-patricio-del-chanar-pone-en-marcha-un-anillo-digital-con-camaras-de-ia-en-las-rutas-de-ingreso-4839011/",
-      "sourcePriority": 2
+      "titleKey": "hay candidatos intendente gonzalo nuñez pelea reeleccion final abierto otro clave vaca muerta econojournal com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+      "sourcePriority": 3
     },
     {
-      "title": "Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal",
-      "url": "https://www.rionegro.com.ar/politica/guardia-mitre-festeja-164-anos-con-la-inauguracion-del-nuevo-polideportivo-municipal-4838882/",
-      "publishedAt": "2026-12-16T15:39:35+00:00",
-      "published": "2026-12-16T15:39:35+00:00",
-      "description": "",
+      "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso - Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5",
+      "publishedAt": "2026-12-16T16:36:10+00:00",
+      "published": "2026-12-16T16:36:10+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5\" target=\"_blank\">San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
       "source": "Diario Río Negro",
-      "sourceType": "MEDIO REGIONAL",
-      "sourceUrl": "https://www.rionegro.com.ar/",
-      "collection": "DIRECTA",
-      "query": "https://www.rionegro.com.ar/feed/",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-16T17:01:22.460968+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
       "isNew": true,
-      "titleKey": "guardia mitre festeja 164 años inauguracion nuevo polideportivo municipal",
-      "evidenceUrl": "https://www.rionegro.com.ar/politica/guardia-mitre-festeja-164-anos-con-la-inauguracion-del-nuevo-polideportivo-municipal-4838882/",
-      "sourcePriority": 2
+      "titleKey": "pone marcha anillo digital camaras rutas ingreso diario rio negro",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal - Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFwcFZtR0t2OFFBNVptekVhLVoxQnZKTm11WXZKam5WUVAyTHkyYkhGU2hQcnV1M1VTRl9Va3hjWnpjbVlGTS1TSFNaNEFCRVh4WjJjZmFVTXVDcFBycTBYbTFVMDcwRWxhd3Z1M1pvcHBidHpZSnRmd0J5V2w3dlFBRm1RU2wtZDA0RlVLTno0ZW1HMnVkLUZmSzE0OEhaa2VSbGdFcFB1am1tbmwzQlhpRFRxeWZfTXlqeXZkaHN6NUxMUTVzMjhR0gHSAUFVX3lxTE1RVERFejlwNWZLVndVXzZuS201eE83c0VpOE4zS1R1Rk1Ja2NUUXVsS3Zncy0yeHZKMVVvXy1KNFlBcFNaSWZzUnhCZHBCRWQ4U1NkekpidmZfSEFqdDVmdVJRQmZmcktCREhWOTdTZ2l6LXBJRXdvOERvRzlrdUpoblgyVXNMSVJhYWJaLUxDTHFYUUh6cnZLamJwaHl4eE5FUGdsdHlYeW4wdzhnU21nLWxrVlNOWTlRUGJsVTFDd1FCd2thQTZ2Z1BfU3A3TFJZZw?oc=5",
+      "publishedAt": "2026-12-16T15:39:35+00:00",
+      "published": "2026-12-16T15:39:35+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFwcFZtR0t2OFFBNVptekVhLVoxQnZKTm11WXZKam5WUVAyTHkyYkhGU2hQcnV1M1VTRl9Va3hjWnpjbVlGTS1TSFNaNEFCRVh4WjJjZmFVTXVDcFBycTBYbTFVMDcwRWxhd3Z1M1pvcHBidHpZSnRmd0J5V2w3dlFBRm1RU2wtZDA0RlVLTno0ZW1HMnVkLUZmSzE0OEhaa2VSbGdFcFB1am1tbmwzQlhpRFRxeWZfTXlqeXZkaHN6NUxMUTVzMjhR0gHSAUFVX3lxTE1RVERFejlwNWZLVndVXzZuS201eE83c0VpOE4zS1R1Rk1Ja2NUUXVsS3Zncy0yeHZKMVVvXy1KNFlBcFNaSWZzUnhCZHBCRWQ4U1NkekpidmZfSEFqdDVmdVJRQmZmcktCREhWOTdTZ2l6LXBJRXdvOERvRzlrdUpoblgyVXNMSVJhYWJaLUxDTHFYUUh6cnZLamJwaHl4eE5FUGdsdHlYeW4wdzhnU21nLWxrVlNOWTlRUGJsVTFDd1FCd2thQTZ2Z1BfU3A3TFJZZw?oc=5\" target=\"_blank\">Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
+      "source": "Diario Río Negro",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:rionegro.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "guardia mitre festeja 164 años inauguracion nuevo polideportivo municipal diario rio negro",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFwcFZtR0t2OFFBNVptekVhLVoxQnZKTm11WXZKam5WUVAyTHkyYkhGU2hQcnV1M1VTRl9Va3hjWnpjbVlGTS1TSFNaNEFCRVh4WjJjZmFVTXVDcFBycTBYbTFVMDcwRWxhd3Z1M1pvcHBidHpZSnRmd0J5V2w3dlFBRm1RU2wtZDA0RlVLTno0ZW1HMnVkLUZmSzE0OEhaa2VSbGdFcFB1am1tbmwzQlhpRFRxeWZfTXlqeXZkaHN6NUxMUTVzMjhR0gHSAUFVX3lxTE1RVERFejlwNWZLVndVXzZuS201eE83c0VpOE4zS1R1Rk1Ja2NUUXVsS3Zncy0yeHZKMVVvXy1KNFlBcFNaSWZzUnhCZHBCRWQ4U1NkekpidmZfSEFqdDVmdVJRQmZmcktCREhWOTdTZ2l6LXBJRXdvOERvRzlrdUpoblgyVXNMSVJhYWJaLUxDTHFYUUh6cnZLamJwaHl4eE5FUGdsdHlYeW4wdzhnU21nLWxrVlNOWTlRUGJsVTFDd1FCd2thQTZ2Z1BfU3A3TFJZZw?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Condenaron a una mujer por venta de drogas en El Chañar y decomisaron más de $10 millones - Minuto Neuquén",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5",
+      "publishedAt": "2026-12-16T15:00:00+00:00",
+      "published": "2026-12-16T15:00:00+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5\" target=\"_blank\">Condenaron a una mujer por venta de drogas en El Chañar y decomisaron más de $10 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
+      "source": "Minuto Neuquén",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "condenaron mujer venta drogas decomisaron mas millones minuto",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Recuperaron una moto robada en un operativo policial en el Parque Industrial de San Patricio del Chañar - ANBariloche",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOXdZV1BZamc0b2FGazdhdDJFNmw0Z2QtZVJocEJIZkF6RnVrZERnTERKeFlpMENnVzQxQ0N5M3BrVEt5NjhQV2hRbU11RzRYWHM2bW9OODRzeHRDWTNQeXBOalkya3dYQ09ESkZULXRiSktkSE5zd3djUFAySHFFRHQxRHd0Z01ETVlfWmU5THV4WGhiVW1GRjQ3d0N1SnNuangtSXl1UmVmZF82cnVLN2t2Y0pBYXNjNUM2bWFqT1l1OGY5Y1VBXzR2amtfbFpKalhXaDNhVWtyY0xWNGNpTklHM3pnTy1QUURLNmFVSTNrT2PSAfgBQVVfeXFMTU5mNDFST1Q3Q1F3RlQ4djhIVnFNblBBMVZWamR2c01WdnVReDZReTVvR0UwRGJsWm9mLVdNRG45RVV4bWtXdTJkV3BaY2xjTm83dDExTndPaGVTelJsR1VHcmxxWWhGRmk4SHpwY01vVUw2elh6bUU0MFpyeDhRbkt6ZnAzb21rR2h5UXgzMTFMWFc2SDRtd0h1bkhlX1VYU0MyNTZJWDNwejRoemt3OGNkdW80LWNfa3k0NDRXcy1sTDRxR1BrazMwZFBqM0lBa1J4dVJLRXZuYUszWkhweFBKN1F5WTJ6VUJ1em0wbzhnMk8yb0xMbXg?oc=5",
+      "publishedAt": "2026-12-16T13:18:50+00:00",
+      "published": "2026-12-16T13:18:50+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOXdZV1BZamc0b2FGazdhdDJFNmw0Z2QtZVJocEJIZkF6RnVrZERnTERKeFlpMENnVzQxQ0N5M3BrVEt5NjhQV2hRbU11RzRYWHM2bW9OODRzeHRDWTNQeXBOalkya3dYQ09ESkZULXRiSktkSE5zd3djUFAySHFFRHQxRHd0Z01ETVlfWmU5THV4WGhiVW1GRjQ3d0N1SnNuangtSXl1UmVmZF82cnVLN2t2Y0pBYXNjNUM2bWFqT1l1OGY5Y1VBXzR2amtfbFpKalhXaDNhVWtyY0xWNGNpTklHM3pnTy1QUURLNmFVSTNrT2PSAfgBQVVfeXFMTU5mNDFST1Q3Q1F3RlQ4djhIVnFNblBBMVZWamR2c01WdnVReDZReTVvR0UwRGJsWm9mLVdNRG45RVV4bWtXdTJkV3BaY2xjTm83dDExTndPaGVTelJsR1VHcmxxWWhGRmk4SHpwY01vVUw2elh6bUU0MFpyeDhRbkt6ZnAzb21rR2h5UXgzMTFMWFc2SDRtd0h1bkhlX1VYU0MyNTZJWDNwejRoemt3OGNkdW80LWNfa3k0NDRXcy1sTDRxR1BrazMwZFBqM0lBa1J4dVJLRXZuYUszWkhweFBKN1F5WTJ6VUJ1em0wbzhnMk8yb0xMbXg?oc=5\" target=\"_blank\">Recuperaron una moto robada en un operativo policial en el Parque Industrial de San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ANBariloche</font>",
+      "source": "ANBariloche",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "recuperaron moto robada operativo policial parque industrial anbariloche",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOXdZV1BZamc0b2FGazdhdDJFNmw0Z2QtZVJocEJIZkF6RnVrZERnTERKeFlpMENnVzQxQ0N5M3BrVEt5NjhQV2hRbU11RzRYWHM2bW9OODRzeHRDWTNQeXBOalkya3dYQ09ESkZULXRiSktkSE5zd3djUFAySHFFRHQxRHd0Z01ETVlfWmU5THV4WGhiVW1GRjQ3d0N1SnNuangtSXl1UmVmZF82cnVLN2t2Y0pBYXNjNUM2bWFqT1l1OGY5Y1VBXzR2amtfbFpKalhXaDNhVWtyY0xWNGNpTklHM3pnTy1QUURLNmFVSTNrT2PSAfgBQVVfeXFMTU5mNDFST1Q3Q1F3RlQ4djhIVnFNblBBMVZWamR2c01WdnVReDZReTVvR0UwRGJsWm9mLVdNRG45RVV4bWtXdTJkV3BaY2xjTm83dDExTndPaGVTelJsR1VHcmxxWWhGRmk4SHpwY01vVUw2elh6bUU0MFpyeDhRbkt6ZnAzb21rR2h5UXgzMTFMWFc2SDRtd0h1bkhlX1VYU0MyNTZJWDNwejRoemt3OGNkdW80LWNfa3k0NDRXcy1sTDRxR1BrazMwZFBqM0lBa1J4dVJLRXZuYUszWkhweFBKN1F5WTJ6VUJ1em0wbzhnMk8yb0xMbXg?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "San Patricio del Chañar - Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGYk45SkFTbTVWMEZMUmxqYlVpZm5NVDhiYVBKZExOV1Rxd29veUtnSVpWLTlEdU0xOWZjRnpncHlfNGNQM1ZmYk12THNvaW1ldDJCdEdpSm9JMkFRNTNoOEVkb3Z6RHdOdXhBWTFwTWFEdw?oc=5",
+      "publishedAt": "2026-12-16T12:43:33+00:00",
+      "published": "2026-12-16T12:43:33+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBGYk45SkFTbTVWMEZMUmxqYlVpZm5NVDhiYVBKZExOV1Rxd29veUtnSVpWLTlEdU0xOWZjRnpncHlfNGNQM1ZmYk12THNvaW1ldDJCdEdpSm9JMkFRNTNoOEVkb3Z6RHdOdXhBWTFwTWFEdw?oc=5\" target=\"_blank\">San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
+      "source": "Diario Río Negro",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:rionegro.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "diario rio negro",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGYk45SkFTbTVWMEZMUmxqYlVpZm5NVDhiYVBKZExOV1Rxd29veUtnSVpWLTlEdU0xOWZjRnpncHlfNGNQM1ZmYk12THNvaW1ldDJCdEdpSm9JMkFRNTNoOEVkb3Z6RHdOdXhBWTFwTWFEdw?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal - Lmneuquen.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
+      "publishedAt": "2026-12-16T09:41:00+00:00",
+      "published": "2026-12-16T09:41:00+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5\" target=\"_blank\">Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lmneuquen.com</font>",
+      "source": "Lmneuquen.com",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "narco coleccionar condenas sumo castigo justicia federal lmneuquen com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos - Chañar Digital",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5",
+      "publishedAt": "2026-12-15T14:08:46+00:00",
+      "published": "2026-12-15T14:08:46+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5\" target=\"_blank\">San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+      "source": "Chañar Digital",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "consagro campeon provincial voley sub juegos neuquinos digital",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "San Patricio del Chañar: rematan los restos de un parque automotor en crisis - Chañar Digital",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
+      "publishedAt": "2026-12-14T20:30:14+00:00",
+      "published": "2026-12-14T20:30:14+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5\" target=\"_blank\">San Patricio del Chañar: rematan los restos de un parque automotor en crisis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+      "source": "Chañar Digital",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "rematan restos parque automotor crisis digital",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Malma despide el año con un sunset entre los viñedos de El Chañar - Neuquén Al Instante",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGMtYXM5ZmRVT1BocE5CdE9IN0lZQVlRMEk2Tmp1VllfRkRRT0xWRWNlcW1pYzU5V0NMUXlSVXVMVHZaZkVhWnVkc0sxb3BUREw0Y2lXZnFPZUJKYkxqS2h5LUMxbG1KNjB6a1gzMWRhVXdFOGNqRnMwdldiUDFTd0hsc040VE54RkM1ZUdzd0ZDcHFNeVBQSDVuTGxHRS1OQTA0TFZadVZqa19qLVE5LWNqaXM0OUs4ekFHczhPdDR5aWtzQU4wcdIBzgFBVV95cUxPRjJncnR2LTc4Q1hNajdRNzFBeE1qNEljSC1ZYzBGemY4S2RNN0F6dUlsTGVFeDU5ZTA0R09FZmx2a0dlZUFaWS1qREJZTnRoN1pKTkVrY3kzZzd6dnNMYUtoc3VmbTRJUTAxYTY3RnhiZUxEM0NodTJvQk56TmpQM01IZXM4Y09wTWpjV042RFA0anRaMmliaDhsWDgxY0FZSGhoVXN2U2JRWk51TGZxUllRbTdkN2pNME9SeE1DdldNS3Iya3ZkMV9qcTQ2QQ?oc=5",
+      "publishedAt": "2026-12-14T14:26:48+00:00",
+      "published": "2026-12-14T14:26:48+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGMtYXM5ZmRVT1BocE5CdE9IN0lZQVlRMEk2Tmp1VllfRkRRT0xWRWNlcW1pYzU5V0NMUXlSVXVMVHZaZkVhWnVkc0sxb3BUREw0Y2lXZnFPZUJKYkxqS2h5LUMxbG1KNjB6a1gzMWRhVXdFOGNqRnMwdldiUDFTd0hsc040VE54RkM1ZUdzd0ZDcHFNeVBQSDVuTGxHRS1OQTA0TFZadVZqa19qLVE5LWNqaXM0OUs4ekFHczhPdDR5aWtzQU4wcdIBzgFBVV95cUxPRjJncnR2LTc4Q1hNajdRNzFBeE1qNEljSC1ZYzBGemY4S2RNN0F6dUlsTGVFeDU5ZTA0R09FZmx2a0dlZUFaWS1qREJZTnRoN1pKTkVrY3kzZzd6dnNMYUtoc3VmbTRJUTAxYTY3RnhiZUxEM0NodTJvQk56TmpQM01IZXM4Y09wTWpjV042RFA0anRaMmliaDhsWDgxY0FZSGhoVXN2U2JRWk51TGZxUllRbTdkN2pNME9SeE1DdldNS3Iya3ZkMV9qcTQ2QQ?oc=5\" target=\"_blank\">Malma despide el año con un sunset entre los viñedos de El Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
+      "source": "Neuquén Al Instante",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "malma despide año sunset entre viñedos instante",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGMtYXM5ZmRVT1BocE5CdE9IN0lZQVlRMEk2Tmp1VllfRkRRT0xWRWNlcW1pYzU5V0NMUXlSVXVMVHZaZkVhWnVkc0sxb3BUREw0Y2lXZnFPZUJKYkxqS2h5LUMxbG1KNjB6a1gzMWRhVXdFOGNqRnMwdldiUDFTd0hsc040VE54RkM1ZUdzd0ZDcHFNeVBQSDVuTGxHRS1OQTA0TFZadVZqa19qLVE5LWNqaXM0OUs4ekFHczhPdDR5aWtzQU4wcdIBzgFBVV95cUxPRjJncnR2LTc4Q1hNajdRNzFBeE1qNEljSC1ZYzBGemY4S2RNN0F6dUlsTGVFeDU5ZTA0R09FZmx2a0dlZUFaWS1qREJZTnRoN1pKTkVrY3kzZzd6dnNMYUtoc3VmbTRJUTAxYTY3RnhiZUxEM0NodTJvQk56TmpQM01IZXM4Y09wTWpjV042RFA0anRaMmliaDhsWDgxY0FZSGhoVXN2U2JRWk51TGZxUllRbTdkN2pNME9SeE1DdldNS3Iya3ZkMV9qcTQ2QQ?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar - El Planeta Urbano",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+      "publishedAt": "2026-12-10T16:54:44+00:00",
+      "published": "2026-12-10T16:54:44+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5\" target=\"_blank\">Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Planeta Urbano</font>",
+      "source": "El Planeta Urbano",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "malbec patagonico nueva expresion rosada desde planeta urbano",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica - Chañar Digital",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
+      "publishedAt": "2026-12-09T18:14:34+00:00",
+      "published": "2026-12-09T18:14:34+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5\" target=\"_blank\">Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+      "source": "Chañar Digital",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "cerveza obtuvo medalla plata copa patagonica digital",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal - Chañar Digital",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
+      "publishedAt": "2026-12-05T16:57:33+00:00",
+      "published": "2026-12-05T16:57:33+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5\" target=\"_blank\">San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+      "source": "Chañar Digital",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "inauguro nueva posta policial acceso balneario municipal digital",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar - Chañar Digital",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+      "publishedAt": "2026-12-03T18:18:14+00:00",
+      "published": "2026-12-03T18:18:14+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5\" target=\"_blank\">Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+      "source": "Chañar Digital",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "lucas werro presento candidatura intendente digital",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c - MejorInformado.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
+      "publishedAt": "2026-12-03T13:08:53+00:00",
+      "published": "2026-12-03T13:08:53+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5\" target=\"_blank\">Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+      "source": "MejorInformado.com",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": true,
+      "titleKey": "robaron chacra añelo escaparon hacia atraparon heladera colchon mejorinformado com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
+      "sourcePriority": 3
     }
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-16T17:01:48.798762+00:00",
+    "generatedAt": "2026-12-16T23:23:28.258689+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -3763,7 +4697,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 8
+        "eventCount": 12
       },
       {
         "id": "rio-neuquen",
@@ -3972,7 +4906,7 @@
         "aliases": [
           "parque industrial"
         ],
-        "eventCount": 0
+        "eventCount": 1
       },
       {
         "id": "loteo-social",
@@ -4283,13 +5217,27 @@
         "relation": "COOCURRENCIA_TEXTUAL",
         "eventCount": 1,
         "evidence": "menciones de ambos nodos dentro del mismo hecho"
+      },
+      {
+        "from": "parque-industrial",
+        "to": "spc",
+        "relation": "COOCURRENCIA_TEXTUAL",
+        "eventCount": 1,
+        "evidence": "menciones de ambos nodos dentro del mismo hecho"
       }
     ],
     "eventNodes": {
-      "CHA-9a9a0287a86f": [
+      "CHA-8885a2b99ae7": [
         "spc"
       ],
       "CHA-791591316f0c": [
+        "spc"
+      ],
+      "CHA-fe2c502fd28e": [
+        "spc",
+        "parque-industrial"
+      ],
+      "CHA-0367563122db": [
         "spc"
       ],
       "CHA-f29f9a2b8b81": [
@@ -4298,6 +5246,12 @@
       "CHA-cd1d82c2ba51": [
         "spc",
         "balneario"
+      ],
+      "CHA-7039f535ff17": [
+        "spc"
+      ],
+      "CHA-f44ce01d9510": [
+        "spc"
       ],
       "CHA-6c9744293869": [
         "spc"
@@ -4323,18 +5277,18 @@
     },
     "stats": {
       "nodes": 46,
-      "activeNodes": 3,
-      "edges": 2,
-      "eventsLinked": 7,
+      "activeNodes": 4,
+      "edges": 3,
+      "eventsLinked": 11,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
-      "eventsWithSectors": 1,
+      "eventsWithSectors": 2,
       "levelActivity": {
         "localidad": 1,
         "microregion": 0,
         "corredor": 0,
         "microzona": 0,
-        "sector": 1,
+        "sector": 2,
         "barrio": 0,
         "institucion": 0,
         "servicio": 0,
@@ -4345,24 +5299,24 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-16T17:01:48.828029+00:00",
+    "updatedAt": "2026-12-16T23:23:28.298301+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 8,
-    "coverage": 13,
-    "coveragePerFact": 1.62,
-    "directAnchorFacts": 8,
+    "facts": 12,
+    "coverage": 26,
+    "coveragePerFact": 2.17,
+    "directAnchorFacts": 12,
     "directAnchorPct": 100.0,
-    "territorySpecificFacts": 1,
-    "territorySpecificPct": 12.5,
-    "averageSourcesPerFact": 1.38,
-    "activeTerritorialNodes": 3,
+    "territorySpecificFacts": 2,
+    "territorySpecificPct": 16.7,
+    "averageSourcesPerFact": 1.58,
+    "activeTerritorialNodes": 4,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 1,
     "examplesAcceptedWithoutLocalEvidence": [
       {
-        "title": "Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal",
+        "title": "Guardia Mitre festeja 164 años con la inauguración del nuevo polideportivo municipal - Diario Río Negro",
         "source": "Diario Río Negro",
-        "url": "https://www.rionegro.com.ar/politica/guardia-mitre-festeja-164-anos-con-la-inauguracion-del-nuevo-polideportivo-municipal-4838882/"
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFwcFZtR0t2OFFBNVptekVhLVoxQnZKTm11WXZKam5WUVAyTHkyYkhGU2hQcnV1M1VTRl9Va3hjWnpjbVlGTS1TSFNaNEFCRVh4WjJjZmFVTXVDcFBycTBYbTFVMDcwRWxhd3Z1M1pvcHBidHpZSnRmd0J5V2w3dlFBRm1RU2wtZDA0RlVLTno0ZW1HMnVkLUZmSzE0OEhaa2VSbGdFcFB1am1tbmwzQlhpRFRxeWZfTXlqeXZkaHN6NUxMUTVzMjhR0gHSAUFVX3lxTE1RVERFejlwNWZLVndVXzZuS201eE83c0VpOE4zS1R1Rk1Ja2NUUXVsS3Zncy0yeHZKMVVvXy1KNFlBcFNaSWZzUnhCZHBCRWQ4U1NkekpidmZfSEFqdDVmdVJRQmZmcktCREhWOTdTZ2l6LXBJRXdvOERvRzlrdUpoblgyVXNMSVJhYWJaLUxDTHFYUUh6cnZLamJwaHl4eE5FUGdsdHlYeW4wdzhnU21nLWxrVlNOWTlRUGJsVTFDd1FCd2thQTZ2Z1BfU3A3TFJZZw?oc=5"
       }
     ],
     "interpretation": "auditoria técnica; no mide importancia, calidad periodística ni verdad del hecho"
