@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:27:37.794273+00:00",
+  "updatedAt": "2026-12-17T10:27:00.334528+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-17T03:27:15.170205+00:00",
+      "lastFetch": "2026-12-17T10:26:24.795885+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:HTTPError",
+        "RSS:ParseError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-17T03:27:17.041382+00:00",
+      "lastFetch": "2026-12-17T10:26:25.255330+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-17T03:27:19.414986+00:00",
+      "lastFetch": "2026-12-17T10:26:26.127270+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-17T03:27:19.826528+00:00",
+      "lastFetch": "2026-12-17T10:26:26.966859+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-17T03:27:21.424327+00:00",
+      "lastFetch": "2026-12-17T10:26:27.609647+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-17T03:27:22.404023+00:00",
+      "lastFetch": "2026-12-17T10:26:28.724036+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-17T03:27:23.440098+00:00",
+      "lastFetch": "2026-12-17T10:26:49.002430+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-17T03:27:23.651195+00:00",
+      "lastFetch": "2026-12-17T10:26:49.090303+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,14 +174,14 @@
       "mode": "RSS DIRECTO",
       "signals": 1,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-17T03:27:26.193648+00:00",
+      "lastFetch": "2026-12-17T10:26:51.092876+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
         "WEB:AttributeError"
       ],
       "directAvailability": "available",
-      "freshnessHours": 3.7
+      "freshnessHours": 10.7
     },
     {
       "name": "Mejor Informado",
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-17T03:27:27.001055+00:00",
+      "lastFetch": "2026-12-17T10:26:51.670025+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-17T03:27:27.564768+00:00",
+      "lastFetch": "2026-12-17T10:26:52.361201+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -386,8 +386,8 @@
       "group": "LOCAL",
       "role": "medio local",
       "url": "https://chanardigital.com.ar/",
-      "signals": 4,
-      "directSignals": 4,
+      "signals": 5,
+      "directSignals": 5,
       "anchoredSignals": 0,
       "lastSeen": "2026-12-15T14:08:46+00:00",
       "status": "CON SEÑALES",
@@ -709,13 +709,13 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 13,
-      "direct": 13
+      "hits": 14,
+      "direct": 14
     },
     {
       "term": "san patricio del chañar",
-      "hits": 9,
-      "direct": 9
+      "hits": 10,
+      "direct": 10
     },
     {
       "term": "viñedos",
@@ -1008,8 +1008,8 @@
         "source": "Chañar Digital",
         "group": "LOCAL",
         "role": "medio local",
-        "accepted": 10,
-        "direct": 10,
+        "accepted": 11,
+        "direct": 11,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1362,8 +1362,8 @@
       {
         "source": "Chañar Digital",
         "topic": "SERVICIOS",
-        "accepted": 7,
-        "direct": 7,
+        "accepted": 8,
+        "direct": 8,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
@@ -1545,8 +1545,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 17,
-        "directHits": 17,
+        "acceptedHits": 18,
+        "directHits": 18,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1559,8 +1559,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 22,
-        "directHits": 22,
+        "acceptedHits": 23,
+        "directHits": 23,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1885,8 +1885,8 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 15,
-    "direct": 15,
+    "total": 16,
+    "direct": 16,
     "regional": 0,
     "new": 1,
     "sources": 9,
@@ -1899,11 +1899,11 @@
   "environment": {
     "weather": {
       "dataType": "forecast",
-      "forecastWindKmh": 29.0,
-      "forecastGustKmh": 45.0,
-      "forecastWindDirection": "SO",
-      "forecastTemperatureC": 33.0,
-      "retrievedAt": "2026-12-17T03:27:13.068071+00:00",
+      "forecastWindKmh": 31.0,
+      "forecastGustKmh": 53.0,
+      "forecastWindDirection": "O",
+      "forecastTemperatureC": 28.0,
+      "retrievedAt": "2026-12-17T10:26:23.110779+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1933,7 +1933,7 @@
       "currentProgrammedMinM3s": 400,
       "programDate": "2026-12-18",
       "tableDate": "2026-12-17",
-      "retrievedAt": "2026-12-17T03:27:13.068071+00:00",
+      "retrievedAt": "2026-12-17T10:26:23.110779+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1953,33 +1953,27 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-17T03:27:13.068071+00:00"
+    "updatedAt": "2026-12-17T10:26:23.110779+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-17T03:27:13.068071+00:00",
+    "updatedAt": "2026-12-17T10:26:23.110779+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
-      "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-17T03:27:13.068071+00:00",
-      "evidence": {
-        "route7Mention": true,
-        "route8Mention": false
-      }
+      "publicationState": "source_unreachable",
+      "retrievedAt": "2026-12-17T10:26:23.110779+00:00",
+      "evidence": {}
     },
     "route8": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
-      "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-17T03:27:13.068071+00:00",
-      "evidence": {
-        "route7Mention": true,
-        "route8Mention": false
-      }
+      "publicationState": "source_unreachable",
+      "retrievedAt": "2026-12-17T10:26:23.110779+00:00",
+      "evidence": {}
     },
     "energy": {
       "source": "EPEN",
@@ -1989,7 +1983,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-17T03:27:13.068071+00:00"
+      "retrievedAt": "2026-12-17T10:26:23.110779+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -1999,15 +1993,16 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-17T03:27:13.068071+00:00"
+      "retrievedAt": "2026-12-17T10:26:23.110779+00:00"
     },
     "sources": [
       {
         "name": "Dirección Provincial de Vialidad",
         "tier": "primary",
-        "mode": "reachable",
+        "mode": "connection_error",
         "kind": "road_official",
-        "url": "https://www.dpvneuquen.gov.ar/"
+        "url": "https://www.dpvneuquen.gov.ar/",
+        "error": "URLError"
       },
       {
         "name": "EPEN",
@@ -2409,11 +2404,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 12,
+      "signal": 13,
       "status": "cobertura editorial",
-      "freshnessHours": 3.8,
+      "freshnessHours": 10.7,
       "mode": "evidencia editorial",
-      "evidenceCount": 12,
+      "evidenceCount": 13,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2490,12 +2485,9 @@
         "sourceTier": "primary",
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
-        "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-17T03:27:13.068071+00:00",
-        "evidence": {
-          "route7Mention": true,
-          "route8Mention": false
-        }
+        "publicationState": "source_unreachable",
+        "retrievedAt": "2026-12-17T10:26:23.110779+00:00",
+        "evidence": {}
       }
     },
     {
@@ -2542,18 +2534,15 @@
         "sourceTier": "primary",
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
-        "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-17T03:27:13.068071+00:00",
-        "evidence": {
-          "route7Mention": true,
-          "route8Mention": false
-        }
+        "publicationState": "source_unreachable",
+        "retrievedAt": "2026-12-17T10:26:23.110779+00:00",
+        "evidence": {}
       }
     },
     {
       "id": "VIENTO",
       "label": "Condición de viento",
-      "signal": 29.0,
+      "signal": 31.0,
       "status": "pronóstico local",
       "freshnessHours": null,
       "mode": "DATO DIRECTO",
@@ -2643,7 +2632,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-17T03:27:13.068071+00:00"
+        "retrievedAt": "2026-12-17T10:26:23.110779+00:00"
       }
     },
     {
@@ -2693,7 +2682,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-17T03:27:13.068071+00:00"
+        "retrievedAt": "2026-12-17T10:26:23.110779+00:00"
       }
     },
     {
@@ -2701,7 +2690,7 @@
       "label": "Servicios e infraestructura",
       "signal": 1,
       "status": "evidencia de servicio",
-      "freshnessHours": 521.3,
+      "freshnessHours": 528.3,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2741,7 +2730,7 @@
       "label": "Salud",
       "signal": 2,
       "status": "evidencia sanitaria",
-      "freshnessHours": 11.8,
+      "freshnessHours": 18.8,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2821,7 +2810,7 @@
       "label": "Producción rural",
       "signal": 2,
       "status": "evidencia productiva",
-      "freshnessHours": 37.3,
+      "freshnessHours": 44.3,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2861,7 +2850,7 @@
       "label": "Seguridad / emergencias",
       "signal": 3,
       "status": "cobertura de emergencia",
-      "freshnessHours": 3.8,
+      "freshnessHours": 10.7,
       "mode": "evidencia editorial",
       "evidenceCount": 3,
       "sourceContract": {
@@ -2901,7 +2890,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 14.1,
+      "freshnessHours": 21.1,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2958,11 +2947,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-17T03:27:15.170205+00:00",
+        "lastFetch": "2026-12-17T10:26:24.795885+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:HTTPError",
+          "RSS:ParseError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -2974,7 +2963,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-17T03:27:17.041382+00:00",
+        "lastFetch": "2026-12-17T10:26:25.255330+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2989,7 +2978,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-17T03:27:19.414986+00:00",
+        "lastFetch": "2026-12-17T10:26:26.127270+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3004,7 +2993,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-17T03:27:19.826528+00:00",
+        "lastFetch": "2026-12-17T10:26:26.966859+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3020,7 +3009,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-17T03:27:21.424327+00:00",
+        "lastFetch": "2026-12-17T10:26:27.609647+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3037,7 +3026,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-17T03:27:22.404023+00:00",
+        "lastFetch": "2026-12-17T10:26:28.724036+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3052,7 +3041,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-17T03:27:23.440098+00:00",
+        "lastFetch": "2026-12-17T10:26:49.002430+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3067,7 +3056,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-17T03:27:23.651195+00:00",
+        "lastFetch": "2026-12-17T10:26:49.090303+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3083,14 +3072,14 @@
         "mode": "RSS DIRECTO",
         "signals": 1,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-17T03:27:26.193648+00:00",
+        "lastFetch": "2026-12-17T10:26:51.092876+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
           "WEB:AttributeError"
         ],
         "directAvailability": "available",
-        "freshnessHours": 3.7
+        "freshnessHours": 10.7
       },
       {
         "name": "Mejor Informado",
@@ -3098,7 +3087,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-17T03:27:27.001055+00:00",
+        "lastFetch": "2026-12-17T10:26:51.670025+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3114,7 +3103,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-17T03:27:27.564768+00:00",
+        "lastFetch": "2026-12-17T10:26:52.361201+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3141,7 +3130,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 81,
+      "movement": 79,
       "coverage": 6,
       "sourceCount": 5,
       "directSourceCount": 0,
@@ -3274,8 +3263,8 @@
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": -1,
-      "previousCoverage": 8,
+      "movementDelta": -2,
+      "previousCoverage": 6,
       "newSources": [
         "econojournal.com.ar",
         "Minuto Neuquén"
@@ -3321,7 +3310,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 60,
+      "movement": 58,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 1,
@@ -3347,18 +3336,16 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-17T03:27:37.794273+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "colecta navideña bomberos voluntarios roca como colaborar cuando sera recorrida papa noel",
           "evidenceUrl": "https://www.rionegro.com.ar/sociedad/colecta-navidena-de-bomberos-voluntarios-en-general-roca-como-colaborar-y-cuando-sera-la-recorrida-con-papa-noel-4839640/",
           "sourcePriority": 2
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": 44,
+      "movementDelta": -2,
       "previousCoverage": 1,
-      "newSources": [
-        "Diario Río Negro"
-      ],
+      "newSources": [],
       "sourceDiversity": 1,
       "memoryMatched": true,
       "isNew": false,
@@ -3408,7 +3395,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "DEPORTE",
-      "movement": 58,
+      "movement": 56,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3441,7 +3428,7 @@
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3485,7 +3472,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 57,
+      "movement": 55,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3520,7 +3507,7 @@
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3572,7 +3559,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 51,
+      "movement": 49,
       "coverage": 2,
       "sourceCount": 2,
       "directSourceCount": 0,
@@ -3628,7 +3615,7 @@
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 2,
       "newSources": [
         "Neuquén Al Instante"
@@ -3675,7 +3662,7 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 36,
-      "coverage": 8,
+      "coverage": 10,
       "sourceCount": 2,
       "directSourceCount": 0,
       "territorialAnchors": [
@@ -3964,6 +3951,86 @@
             "node": "Balneario Municipal",
             "level": "espacio",
             "evidence": "TEXTUAL"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-7039f535ff17",
+      "title": "Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar - Chañar Digital",
+      "publishedAt": "2026-12-03T18:18:14+00:00",
+      "firstSeen": "2026-12-17T10:27:00.334528+00:00",
+      "lastSeen": "2026-12-03T18:18:14+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "SERVICIOS",
+      "movement": 16,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar"
+      ],
+      "sources": [
+        "Chañar Digital"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+      "items": [
+        {
+          "title": "Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar - Chañar Digital",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+          "publishedAt": "2026-12-03T18:18:14+00:00",
+          "published": "2026-12-03T18:18:14+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5\" target=\"_blank\">Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+          "source": "Chañar Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-17T10:27:00.334528+00:00",
+          "isNew": true,
+          "titleKey": "lucas werro presento candidatura intendente digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "ACTIVO",
+      "movementDelta": 0,
+      "previousCoverage": 0,
+      "newSources": [
+        "Chañar Digital"
+      ],
+      "sourceDiversity": 1,
+      "memoryMatched": false,
+      "isNew": true,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
           }
         ]
       }
@@ -4411,7 +4478,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-17T03:27:37.794273+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "colecta navideña bomberos voluntarios roca como colaborar cuando sera recorrida papa noel",
       "evidenceUrl": "https://www.rionegro.com.ar/sociedad/colecta-navidena-de-bomberos-voluntarios-en-general-roca-como-colaborar-y-cuando-sera-la-recorrida-con-papa-noel-4839640/",
       "sourcePriority": 2
@@ -4664,6 +4731,25 @@
       "sourcePriority": 3
     },
     {
+      "title": "Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar - Chañar Digital",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+      "publishedAt": "2026-12-03T18:18:14+00:00",
+      "published": "2026-12-03T18:18:14+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5\" target=\"_blank\">Lucas Werro presentó su candidatura a intendente de San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+      "source": "Chañar Digital",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-17T10:27:00.334528+00:00",
+      "isNew": true,
+      "titleKey": "lucas werro presento candidatura intendente digital",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUdSVHdJb19OSmxGMWdOVTdhWUdkOWFqTlhzSDZHX2I5WVVqN3phV1JsZTJ1aVJhT05heXFKNGFNLXBkZ0lZNVBMcExYQTN0a0xxUTQzSFFnUGZydl9yNHg5T3gxYlczZ0hrUXptTzB5Xzl2NWdvNnFQTFZUQkQ3eEl3NkZIZmluMHhIRXA0U2xuNy1BOHBtVGxLZGhOa3JMYlR5MXFRcm9zQ0FMTFRhVzZWUzExUEVGRjNiUWhURVM0TWZFa2ZEQQ?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "Robaron en una chacra de Añelo y escaparon hacia El Chañar: los atraparon con una heladera, un colchón y una c - MejorInformado.com",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZ9IBwgFBVV95cUxQaFR3UHhTamFJTnZ4TU5DSHhrQU90OXMwZGtMNHlMT3pQV3FvSC1MWGxUX2hndVdZdlNfaVZNenFIYUY3TUZzTUFXNHdrZkZnTG80Q0NmUWV3QkxhVTBZMG1GcnM5cnZud3A2Ukp3YnZTcldHSWFKT29CNDJiUVIzTDFGVkxJZ1NGQWw0ZFAtdDdySDdkNmxKNXVYdmRyOFlSaVN4eFAtd3lDU0FJdjRoQllQZjV4R1ZmZ0ZST1ViMDNWZw?oc=5",
       "publishedAt": "2026-12-03T13:08:53+00:00",
@@ -4685,7 +4771,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-17T03:27:46.903432+00:00",
+    "generatedAt": "2026-12-17T10:27:26.966961+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4712,7 +4798,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 12
+        "eventCount": 13
       },
       {
         "id": "rio-neuquen",
@@ -5273,6 +5359,9 @@
         "spc",
         "balneario"
       ],
+      "CHA-7039f535ff17": [
+        "spc"
+      ],
       "CHA-f44ce01d9510": [
         "spc"
       ],
@@ -5302,7 +5391,7 @@
       "nodes": 46,
       "activeNodes": 5,
       "edges": 4,
-      "eventsLinked": 11,
+      "eventsLinked": 12,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
       "eventsWithSectors": 2,
@@ -5322,16 +5411,16 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-17T03:27:46.948799+00:00",
+    "updatedAt": "2026-12-17T10:27:26.996667+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 12,
-    "coverage": 26,
-    "coveragePerFact": 2.17,
-    "directAnchorFacts": 12,
+    "facts": 13,
+    "coverage": 29,
+    "coveragePerFact": 2.23,
+    "directAnchorFacts": 13,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 3,
-    "territorySpecificPct": 25.0,
-    "averageSourcesPerFact": 1.58,
+    "territorySpecificPct": 23.1,
+    "averageSourcesPerFact": 1.54,
     "activeTerritorialNodes": 5,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 2,
