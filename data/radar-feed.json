@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:20:30.010872+00:00",
+  "updatedAt": "2026-12-19T01:32:46.431465+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-18T22:19:53.973004+00:00",
+      "lastFetch": "2026-12-19T01:32:27.131249+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:ParseError",
+        "RSS:HTTPError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-18T22:19:54.408860+00:00",
+      "lastFetch": "2026-12-19T01:32:28.881688+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-18T22:19:55.342324+00:00",
+      "lastFetch": "2026-12-19T01:32:30.761698+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-18T22:19:56.113065+00:00",
+      "lastFetch": "2026-12-19T01:32:31.392537+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-18T22:19:56.720278+00:00",
+      "lastFetch": "2026-12-19T01:32:32.910974+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-18T22:19:57.767871+00:00",
+      "lastFetch": "2026-12-19T01:32:34.088975+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-18T22:20:18.143087+00:00",
+      "lastFetch": "2026-12-19T01:32:35.265368+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-18T22:20:18.243108+00:00",
+      "lastFetch": "2026-12-19T01:32:35.506748+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-18T22:20:20.660164+00:00",
+      "lastFetch": "2026-12-19T01:32:37.352034+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-18T22:20:21.402812+00:00",
+      "lastFetch": "2026-12-19T01:32:38.019484+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-18T22:20:22.104128+00:00",
+      "lastFetch": "2026-12-19T01:32:38.877535+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -1930,7 +1930,7 @@
     "total": 20,
     "direct": 20,
     "regional": 0,
-    "new": 2,
+    "new": 0,
     "sources": 11,
     "directSignals": 0,
     "localDirectSignals": 0,
@@ -1945,7 +1945,7 @@
       "forecastGustKmh": 31.0,
       "forecastWindDirection": "O",
       "forecastTemperatureC": 28.0,
-      "retrievedAt": "2026-12-18T22:19:52.299758+00:00",
+      "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1973,9 +1973,9 @@
       ],
       "currentProgrammedMaxM3s": 430,
       "currentProgrammedMinM3s": 400,
-      "programDate": "2026-12-19",
-      "tableDate": "2026-12-18",
-      "retrievedAt": "2026-12-18T22:19:52.299758+00:00",
+      "programDate": "2026-12-20",
+      "tableDate": "2026-12-19",
+      "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1995,27 +1995,33 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-18T22:19:52.299758+00:00"
+    "updatedAt": "2026-12-19T01:32:24.705284+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-18T22:19:52.299758+00:00",
+    "updatedAt": "2026-12-19T01:32:24.705284+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
-      "publicationState": "source_unreachable",
-      "retrievedAt": "2026-12-18T22:19:52.299758+00:00",
-      "evidence": {}
+      "publicationState": "source_reachable_no_current_machine_readable_state",
+      "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+      "evidence": {
+        "route7Mention": true,
+        "route8Mention": false
+      }
     },
     "route8": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
-      "publicationState": "source_unreachable",
-      "retrievedAt": "2026-12-18T22:19:52.299758+00:00",
-      "evidence": {}
+      "publicationState": "source_reachable_no_current_machine_readable_state",
+      "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+      "evidence": {
+        "route7Mention": true,
+        "route8Mention": false
+      }
     },
     "energy": {
       "source": "EPEN",
@@ -2025,7 +2031,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-18T22:19:52.299758+00:00"
+      "retrievedAt": "2026-12-19T01:32:24.705284+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -2035,16 +2041,15 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-18T22:19:52.299758+00:00"
+      "retrievedAt": "2026-12-19T01:32:24.705284+00:00"
     },
     "sources": [
       {
         "name": "Dirección Provincial de Vialidad",
         "tier": "primary",
-        "mode": "connection_error",
+        "mode": "reachable",
         "kind": "road_official",
-        "url": "https://www.dpvneuquen.gov.ar/",
-        "error": "URLError"
+        "url": "https://www.dpvneuquen.gov.ar/"
       },
       {
         "name": "EPEN",
@@ -2448,7 +2453,7 @@
       "label": "Conversación general",
       "signal": 12,
       "status": "cobertura editorial",
-      "freshnessHours": 0.6,
+      "freshnessHours": 3.8,
       "mode": "evidencia editorial",
       "evidenceCount": 12,
       "sourceContract": {
@@ -2527,9 +2532,12 @@
         "sourceTier": "primary",
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
-        "publicationState": "source_unreachable",
-        "retrievedAt": "2026-12-18T22:19:52.299758+00:00",
-        "evidence": {}
+        "publicationState": "source_reachable_no_current_machine_readable_state",
+        "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+        "evidence": {
+          "route7Mention": true,
+          "route8Mention": false
+        }
       }
     },
     {
@@ -2576,9 +2584,12 @@
         "sourceTier": "primary",
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
-        "publicationState": "source_unreachable",
-        "retrievedAt": "2026-12-18T22:19:52.299758+00:00",
-        "evidence": {}
+        "publicationState": "source_reachable_no_current_machine_readable_state",
+        "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+        "evidence": {
+          "route7Mention": true,
+          "route8Mention": false
+        }
       }
     },
     {
@@ -2674,7 +2685,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-18T22:19:52.299758+00:00"
+        "retrievedAt": "2026-12-19T01:32:24.705284+00:00"
       }
     },
     {
@@ -2682,7 +2693,7 @@
       "label": "Agua / abastecimiento",
       "signal": 1,
       "status": "evento hídrico",
-      "freshnessHours": 21.8,
+      "freshnessHours": 25.0,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2724,7 +2735,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-18T22:19:52.299758+00:00"
+        "retrievedAt": "2026-12-19T01:32:24.705284+00:00"
       }
     },
     {
@@ -2732,7 +2743,7 @@
       "label": "Servicios e infraestructura",
       "signal": 3,
       "status": "evidencia de servicio",
-      "freshnessHours": 21.8,
+      "freshnessHours": 25.0,
       "mode": "evidencia editorial",
       "evidenceCount": 3,
       "sourceContract": {
@@ -2772,7 +2783,7 @@
       "label": "Salud",
       "signal": 2,
       "status": "evidencia sanitaria",
-      "freshnessHours": 54.7,
+      "freshnessHours": 57.9,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2852,7 +2863,7 @@
       "label": "Producción rural",
       "signal": 2,
       "status": "evidencia productiva",
-      "freshnessHours": 80.2,
+      "freshnessHours": 83.4,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2892,7 +2903,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 57.0,
+      "freshnessHours": 60.2,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2932,7 +2943,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 57.0,
+      "freshnessHours": 60.2,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2989,11 +3000,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-18T22:19:53.973004+00:00",
+        "lastFetch": "2026-12-19T01:32:27.131249+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:ParseError",
+          "RSS:HTTPError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -3005,7 +3016,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-18T22:19:54.408860+00:00",
+        "lastFetch": "2026-12-19T01:32:28.881688+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3020,7 +3031,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-18T22:19:55.342324+00:00",
+        "lastFetch": "2026-12-19T01:32:30.761698+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3035,7 +3046,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-18T22:19:56.113065+00:00",
+        "lastFetch": "2026-12-19T01:32:31.392537+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3051,7 +3062,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-18T22:19:56.720278+00:00",
+        "lastFetch": "2026-12-19T01:32:32.910974+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3068,7 +3079,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-18T22:19:57.767871+00:00",
+        "lastFetch": "2026-12-19T01:32:34.088975+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3083,7 +3094,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-18T22:20:18.143087+00:00",
+        "lastFetch": "2026-12-19T01:32:35.265368+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3098,7 +3109,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-18T22:20:18.243108+00:00",
+        "lastFetch": "2026-12-19T01:32:35.506748+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3114,7 +3125,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-18T22:20:20.660164+00:00",
+        "lastFetch": "2026-12-19T01:32:37.352034+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3129,7 +3140,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-18T22:20:21.402812+00:00",
+        "lastFetch": "2026-12-19T01:32:38.019484+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3145,7 +3156,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-18T22:20:22.104128+00:00",
+        "lastFetch": "2026-12-19T01:32:38.877535+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3172,7 +3183,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 100,
+      "movement": 99,
       "coverage": 8,
       "sourceCount": 7,
       "directSourceCount": 0,
@@ -3205,7 +3216,7 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-18T22:20:30.010872+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "elecciones 2027 diez candidatos disputaran intendencia febrero diario neuquino",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0Nra1VGXzNPcC1NeHEzTEhmOXZaZ0wxbl93VVMxeGJIYmdoeTdZMjRfc0JJVFNFUk5jUXZmM1FzLU9UTVBoZ0F2YTZQYnpvSUpZYWQtUWNpYTlrUVBsSE9WbWRfQlByQko1dzZHZ3FDaTFDTG5SLU9CRUdVUkZXNWhLOXpxM2lpSFZIZlJEMU1RUnJGY3FIMWxOUG12ZWQ2QWtrQV8tQWthZnRJZjAxa1J5dkgxRFF2bXRnNk9RS242azhk?oc=5",
           "sourcePriority": 3
@@ -3319,7 +3330,7 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-18T22:20:30.010872+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "suma nuevos tecnicos hidrocarburos geociencias lmneuquen com",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTdyRVhZQzN1TUdQZ2M2bWI2NGo1eDRTS2V5akdacmV3Sk9XQWpORllCOFF2dW9UYkhvRk5KQThsNmdJS0dFZHpMS2JTdTZmNU1mMDhrdkQ3ZDF4UzREdVZaSFNNT3VjcUl2T21BWmdyUlJCSzI3eHNJelRvb1hZZGR6SlpSRUYxVGc0MG56akRJajR0ODB1NDA5NVhJajZ4MzdtSUxkSDhmUjZ2UU80czZzS3QxZ03SAbwBQVVfeXFMTUVNaGxacEFvX2tnbjNhRFZMN1pHMWVlNV9pYkQtUmE3eUxsS3ZtU3ZiRHVrQjhOaWYzRFpKdGZnQkY3QjRPNlZMQ1ZRUHFyaHc4d19IWTFlc3o3VlZEU0tzajFNSWFfeGZLMTc1WFFqcTcyeEpPcnhVbnYzN1Qwbm9VVXlEbFJEUmFMXzRSZHJiUzIyVm5tY2pscktlSVFvbTZCZHFtNjhLYV9GakJmbkxycUNqN1Jyek9tUFE?oc=5",
           "sourcePriority": 3
@@ -3345,13 +3356,11 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 9,
-      "previousCoverage": 10,
+      "movementDelta": -1,
+      "previousCoverage": 8,
       "newSources": [
-        "Diario Neuquino",
         "Fuego24",
-        "Minuto Neuquén",
-        "Lmneuquen.com"
+        "Minuto Neuquén"
       ],
       "sourceDiversity": 7,
       "memoryMatched": true,
@@ -3394,7 +3403,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 70,
+      "movement": 69,
       "coverage": 4,
       "sourceCount": 3,
       "directSourceCount": 0,
@@ -3487,7 +3496,7 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 54,
+      "movementDelta": 53,
       "previousCoverage": 1,
       "newSources": [
         "Diario Río Negro",
@@ -3535,7 +3544,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "INSTITUCIONES",
-      "movement": 55,
+      "movement": 54,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3568,7 +3577,7 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "EMERGENTE",
+      "lifecycle": "SOSTENIDO",
       "movementDelta": -1,
       "previousCoverage": 1,
       "newSources": [],
@@ -3613,7 +3622,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "DEPORTE",
-      "movement": 46,
+      "movement": 45,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3690,7 +3699,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 46,
+      "movement": 45,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3777,7 +3786,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 39,
+      "movement": 38,
       "coverage": 2,
       "sourceCount": 2,
       "directSourceCount": 0,
@@ -4381,7 +4390,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-18T22:20:30.010872+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "elecciones 2027 diez candidatos disputaran intendencia febrero diario neuquino",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0Nra1VGXzNPcC1NeHEzTEhmOXZaZ0wxbl93VVMxeGJIYmdoeTdZMjRfc0JJVFNFUk5jUXZmM1FzLU9UTVBoZ0F2YTZQYnpvSUpZYWQtUWNpYTlrUVBsSE9WbWRfQlByQko1dzZHZ3FDaTFDTG5SLU9CRUdVUkZXNWhLOXpxM2lpSFZIZlJEMU1RUnJGY3FIMWxOUG12ZWQ2QWtrQV8tQWthZnRJZjAxa1J5dkgxRFF2bXRnNk9RS242azhk?oc=5",
       "sourcePriority": 3
@@ -4400,7 +4409,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-18T22:20:30.010872+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "suma nuevos tecnicos hidrocarburos geociencias lmneuquen com",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTdyRVhZQzN1TUdQZ2M2bWI2NGo1eDRTS2V5akdacmV3Sk9XQWpORllCOFF2dW9UYkhvRk5KQThsNmdJS0dFZHpMS2JTdTZmNU1mMDhrdkQ3ZDF4UzREdVZaSFNNT3VjcUl2T21BWmdyUlJCSzI3eHNJelRvb1hZZGR6SlpSRUYxVGc0MG56akRJajR0ODB1NDA5NVhJajZ4MzdtSUxkSDhmUjZ2UU80czZzS3QxZ03SAbwBQVVfeXFMTUVNaGxacEFvX2tnbjNhRFZMN1pHMWVlNV9pYkQtUmE3eUxsS3ZtU3ZiRHVrQjhOaWYzRFpKdGZnQkY3QjRPNlZMQ1ZRUHFyaHc4d19IWTFlc3o3VlZEU0tzajFNSWFfeGZLMTc1WFFqcTcyeEpPcnhVbnYzN1Qwbm9VVXlEbFJEUmFMXzRSZHJiUzIyVm5tY2pscktlSVFvbTZCZHFtNjhLYV9GakJmbkxycUNqN1Jyek9tUFE?oc=5",
       "sourcePriority": 3
@@ -4750,7 +4759,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-18T22:20:56.337866+00:00",
+    "generatedAt": "2026-12-19T01:32:56.242883+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -5382,7 +5391,7 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-18T22:20:56.369522+00:00",
+    "updatedAt": "2026-12-19T01:32:56.283679+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
     "facts": 12,
     "coverage": 23,
