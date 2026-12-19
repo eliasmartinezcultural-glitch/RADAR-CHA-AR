@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:32:46.431465+00:00",
+  "updatedAt": "2026-12-19T07:39:16.944153+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-19T01:32:27.131249+00:00",
+      "lastFetch": "2026-12-19T07:39:01.407438+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:HTTPError",
+        "RSS:ParseError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-19T01:32:28.881688+00:00",
+      "lastFetch": "2026-12-19T07:39:01.863360+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-19T01:32:30.761698+00:00",
+      "lastFetch": "2026-12-19T07:39:02.824413+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-19T01:32:31.392537+00:00",
+      "lastFetch": "2026-12-19T07:39:03.457404+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-19T01:32:32.910974+00:00",
+      "lastFetch": "2026-12-19T07:39:04.258940+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-19T01:32:34.088975+00:00",
+      "lastFetch": "2026-12-19T07:39:05.352822+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-19T01:32:35.265368+00:00",
+      "lastFetch": "2026-12-19T07:39:06.235224+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-19T01:32:35.506748+00:00",
+      "lastFetch": "2026-12-19T07:39:06.378705+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-19T01:32:37.352034+00:00",
+      "lastFetch": "2026-12-19T07:39:08.229144+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-19T01:32:38.019484+00:00",
+      "lastFetch": "2026-12-19T07:39:08.747847+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-19T01:32:38.877535+00:00",
+      "lastFetch": "2026-12-19T07:39:09.401884+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -709,23 +709,23 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 19,
-      "direct": 19
+      "hits": 20,
+      "direct": 20
     },
     {
       "term": "san patricio del chañar",
-      "hits": 15,
-      "direct": 15
+      "hits": 16,
+      "direct": 16
     },
     {
       "term": "viñedos",
-      "hits": 2,
-      "direct": 2
+      "hits": 3,
+      "direct": 3
     },
     {
       "term": "viñedo",
-      "hits": 2,
-      "direct": 2
+      "hits": 3,
+      "direct": 3
     },
     {
       "term": "polideportivo municipal",
@@ -1262,8 +1262,8 @@
         "source": "Neuquén Al Instante",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
+        "accepted": 2,
+        "direct": 2,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1409,6 +1409,20 @@
         "territorialTerms": [
           "san patricio del chañar",
           "el chañar"
+        ]
+      },
+      {
+        "source": "Neuquén Al Instante",
+        "topic": "PRODUCCIÓN",
+        "accepted": 2,
+        "direct": 2,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar",
+          "viñedo",
+          "viñedos"
         ]
       },
       {
@@ -1558,20 +1572,6 @@
         ]
       },
       {
-        "source": "Neuquén Al Instante",
-        "topic": "PRODUCCIÓN",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar",
-          "viñedo",
-          "viñedos"
-        ]
-      },
-      {
         "source": "econojournal.com.ar",
         "topic": "SERVICIOS",
         "accepted": 1,
@@ -1587,8 +1587,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 15,
-        "directHits": 15,
+        "acceptedHits": 16,
+        "directHits": 16,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1601,8 +1601,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 20,
-        "directHits": 20,
+        "acceptedHits": 21,
+        "directHits": 21,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1713,15 +1713,15 @@
       },
       {
         "term": "viñedo",
-        "acceptedHits": 2,
-        "directHits": 2,
+        "acceptedHits": 3,
+        "directHits": 3,
         "rejectedTitleHits": 0,
         "territorialStrength": "DÉBIL"
       },
       {
         "term": "viñedos",
-        "acceptedHits": 2,
-        "directHits": 2,
+        "acceptedHits": 3,
+        "directHits": 3,
         "rejectedTitleHits": 0,
         "territorialStrength": "DÉBIL"
       },
@@ -1927,10 +1927,10 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 20,
-    "direct": 20,
+    "total": 21,
+    "direct": 21,
     "regional": 0,
-    "new": 0,
+    "new": 2,
     "sources": 11,
     "directSignals": 0,
     "localDirectSignals": 0,
@@ -1945,7 +1945,7 @@
       "forecastGustKmh": 31.0,
       "forecastWindDirection": "O",
       "forecastTemperatureC": 28.0,
-      "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+      "retrievedAt": "2026-12-19T07:38:59.757136+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1975,7 +1975,7 @@
       "currentProgrammedMinM3s": 400,
       "programDate": "2026-12-20",
       "tableDate": "2026-12-19",
-      "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+      "retrievedAt": "2026-12-19T07:38:59.757136+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1995,17 +1995,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-19T01:32:24.705284+00:00"
+    "updatedAt": "2026-12-19T07:38:59.757136+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-19T01:32:24.705284+00:00",
+    "updatedAt": "2026-12-19T07:38:59.757136+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+      "retrievedAt": "2026-12-19T07:38:59.757136+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2017,7 +2017,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+      "retrievedAt": "2026-12-19T07:38:59.757136+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2031,7 +2031,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-19T01:32:24.705284+00:00"
+      "retrievedAt": "2026-12-19T07:38:59.757136+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -2041,7 +2041,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-19T01:32:24.705284+00:00"
+      "retrievedAt": "2026-12-19T07:38:59.757136+00:00"
     },
     "sources": [
       {
@@ -2451,11 +2451,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 12,
+      "signal": 13,
       "status": "cobertura editorial",
-      "freshnessHours": 3.8,
+      "freshnessHours": 9.9,
       "mode": "evidencia editorial",
-      "evidenceCount": 12,
+      "evidenceCount": 13,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2533,7 +2533,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+        "retrievedAt": "2026-12-19T07:38:59.757136+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2585,7 +2585,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-19T01:32:24.705284+00:00",
+        "retrievedAt": "2026-12-19T07:38:59.757136+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2685,7 +2685,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-19T01:32:24.705284+00:00"
+        "retrievedAt": "2026-12-19T07:38:59.757136+00:00"
       }
     },
     {
@@ -2693,7 +2693,7 @@
       "label": "Agua / abastecimiento",
       "signal": 1,
       "status": "evento hídrico",
-      "freshnessHours": 25.0,
+      "freshnessHours": 31.2,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2735,7 +2735,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-19T01:32:24.705284+00:00"
+        "retrievedAt": "2026-12-19T07:38:59.757136+00:00"
       }
     },
     {
@@ -2743,7 +2743,7 @@
       "label": "Servicios e infraestructura",
       "signal": 3,
       "status": "evidencia de servicio",
-      "freshnessHours": 25.0,
+      "freshnessHours": 31.2,
       "mode": "evidencia editorial",
       "evidenceCount": 3,
       "sourceContract": {
@@ -2783,7 +2783,7 @@
       "label": "Salud",
       "signal": 2,
       "status": "evidencia sanitaria",
-      "freshnessHours": 57.9,
+      "freshnessHours": 64.0,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2861,11 +2861,11 @@
     {
       "id": "PRODUCCIÓN",
       "label": "Producción rural",
-      "signal": 2,
+      "signal": 3,
       "status": "evidencia productiva",
-      "freshnessHours": 83.4,
+      "freshnessHours": 24.7,
       "mode": "evidencia editorial",
-      "evidenceCount": 2,
+      "evidenceCount": 3,
       "sourceContract": {
         "primary": "Ministerio de Producción e Industria del Neuquén",
         "secondary": "organismo provincial productivo competente",
@@ -2903,7 +2903,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 60.2,
+      "freshnessHours": 66.3,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2943,7 +2943,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 60.2,
+      "freshnessHours": 66.3,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -3000,11 +3000,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-19T01:32:27.131249+00:00",
+        "lastFetch": "2026-12-19T07:39:01.407438+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:HTTPError",
+          "RSS:ParseError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -3016,7 +3016,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-19T01:32:28.881688+00:00",
+        "lastFetch": "2026-12-19T07:39:01.863360+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3031,7 +3031,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-19T01:32:30.761698+00:00",
+        "lastFetch": "2026-12-19T07:39:02.824413+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3046,7 +3046,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-19T01:32:31.392537+00:00",
+        "lastFetch": "2026-12-19T07:39:03.457404+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3062,7 +3062,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-19T01:32:32.910974+00:00",
+        "lastFetch": "2026-12-19T07:39:04.258940+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3079,7 +3079,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-19T01:32:34.088975+00:00",
+        "lastFetch": "2026-12-19T07:39:05.352822+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3094,7 +3094,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-19T01:32:35.265368+00:00",
+        "lastFetch": "2026-12-19T07:39:06.235224+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3109,7 +3109,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-19T01:32:35.506748+00:00",
+        "lastFetch": "2026-12-19T07:39:06.378705+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3125,7 +3125,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-19T01:32:37.352034+00:00",
+        "lastFetch": "2026-12-19T07:39:08.229144+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3140,7 +3140,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-19T01:32:38.019484+00:00",
+        "lastFetch": "2026-12-19T07:39:08.747847+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3156,7 +3156,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-19T01:32:38.877535+00:00",
+        "lastFetch": "2026-12-19T07:39:09.401884+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3183,7 +3183,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 99,
+      "movement": 97,
       "coverage": 8,
       "sourceCount": 7,
       "directSourceCount": 0,
@@ -3356,7 +3356,7 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 8,
       "newSources": [
         "Fuego24",
@@ -3403,7 +3403,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 69,
+      "movement": 67,
       "coverage": 4,
       "sourceCount": 3,
       "directSourceCount": 0,
@@ -3496,7 +3496,7 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 53,
+      "movementDelta": 51,
       "previousCoverage": 1,
       "newSources": [
         "Diario Río Negro",
@@ -3535,6 +3535,94 @@
       }
     },
     {
+      "eventId": "CHA-036faaf237a6",
+      "title": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 - IN Neuquén",
+      "publishedAt": "2026-12-18T06:59:46+00:00",
+      "firstSeen": "2026-12-19T07:39:16.944153+00:00",
+      "lastSeen": "2026-12-18T06:59:46+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "PRODUCCIÓN",
+      "movement": 54,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar",
+        "viñedo",
+        "viñedos"
+      ],
+      "sources": [
+        "IN Neuquén"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGNjMWx0enk5bVVXN1N6UFZYTjFfb09oblFXdFVUdHExTkJsRm5zV0taUDg4dzA3aEtON09mVXRDMlowNWtZcTZ1eDlRTW0ySjlFM3o3Y1k1V21aWmc2Z05CRXgxRHA1eWUyWlpDSlR2Vzc1a1d3S2RsYW9ZNm1EVFNkY3R1UmphVjRJOVRJVHNHVS1nbUg5bjZVQmluNVdoVmRVSVJRWExUV0ZpSGY0cHEwdU9sQjJxTzdzM0lJQV9DdndLOUtydkFKaTZpNnZP0gHfAUFVX3lxTE5tTjBCdmZ3eGluS092SGU1T3dfZVFkWV9qLUtTb2t1elRsZGNIUlhncHkwOUM4TzV1b1VpWXgwU1lrSC02TXplc3MxeTVEZVVad2sxT0NMSEtDeFRic2FvSXBleEt0WXowQTBQWlg5eXNXb0I2VF9TS3JZazJabDVvSmx6N2trVC1vSUR5S3NyeUtkam9sRlhyQmotZXltZ2VrNDRHM05xYVFUT1ZLeDQ3LTFmdVhETFhDbElOT2dDY0ROczh0SzBZX2dDa2tpWkxvZmx6bjN5SG9yZjIyMk0?oc=5",
+      "items": [
+        {
+          "title": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 - IN Neuquén",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGNjMWx0enk5bVVXN1N6UFZYTjFfb09oblFXdFVUdHExTkJsRm5zV0taUDg4dzA3aEtON09mVXRDMlowNWtZcTZ1eDlRTW0ySjlFM3o3Y1k1V21aWmc2Z05CRXgxRHA1eWUyWlpDSlR2Vzc1a1d3S2RsYW9ZNm1EVFNkY3R1UmphVjRJOVRJVHNHVS1nbUg5bjZVQmluNVdoVmRVSVJRWExUV0ZpSGY0cHEwdU9sQjJxTzdzM0lJQV9DdndLOUtydkFKaTZpNnZP0gHfAUFVX3lxTE5tTjBCdmZ3eGluS092SGU1T3dfZVFkWV9qLUtTb2t1elRsZGNIUlhncHkwOUM4TzV1b1VpWXgwU1lrSC02TXplc3MxeTVEZVVad2sxT0NMSEtDeFRic2FvSXBleEt0WXowQTBQWlg5eXNXb0I2VF9TS3JZazJabDVvSmx6N2trVC1vSUR5S3NyeUtkam9sRlhyQmotZXltZ2VrNDRHM05xYVFUT1ZLeDQ3LTFmdVhETFhDbElOT2dDY0ROczh0SzBZX2dDa2tpWkxvZmx6bjN5SG9yZjIyMk0?oc=5",
+          "publishedAt": "2026-12-18T06:59:46+00:00",
+          "published": "2026-12-18T06:59:46+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGNjMWx0enk5bVVXN1N6UFZYTjFfb09oblFXdFVUdHExTkJsRm5zV0taUDg4dzA3aEtON09mVXRDMlowNWtZcTZ1eDlRTW0ySjlFM3o3Y1k1V21aWmc2Z05CRXgxRHA1eWUyWlpDSlR2Vzc1a1d3S2RsYW9ZNm1EVFNkY3R1UmphVjRJOVRJVHNHVS1nbUg5bjZVQmluNVdoVmRVSVJRWExUV0ZpSGY0cHEwdU9sQjJxTzdzM0lJQV9DdndLOUtydkFKaTZpNnZP0gHfAUFVX3lxTE5tTjBCdmZ3eGluS092SGU1T3dfZVFkWV9qLUtTb2t1elRsZGNIUlhncHkwOUM4TzV1b1VpWXgwU1lrSC02TXplc3MxeTVEZVVad2sxT0NMSEtDeFRic2FvSXBleEt0WXowQTBQWlg5eXNXb0I2VF9TS3JZazJabDVvSmx6N2trVC1vSUR5S3NyeUtkam9sRlhyQmotZXltZ2VrNDRHM05xYVFUT1ZLeDQ3LTFmdVhETFhDbElOT2dDY0ROczh0SzBZX2dDa2tpWkxvZmx6bjN5SG9yZjIyMk0?oc=5\" target=\"_blank\">Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IN Neuquén</font>",
+          "source": "IN Neuquén",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-19T07:39:16.944153+00:00",
+          "isNew": true,
+          "titleKey": "bodega malma despide año sunset entre viñedos entradas desde 000",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGNjMWx0enk5bVVXN1N6UFZYTjFfb09oblFXdFVUdHExTkJsRm5zV0taUDg4dzA3aEtON09mVXRDMlowNWtZcTZ1eDlRTW0ySjlFM3o3Y1k1V21aWmc2Z05CRXgxRHA1eWUyWlpDSlR2Vzc1a1d3S2RsYW9ZNm1EVFNkY3R1UmphVjRJOVRJVHNHVS1nbUg5bjZVQmluNVdoVmRVSVJRWExUV0ZpSGY0cHEwdU9sQjJxTzdzM0lJQV9DdndLOUtydkFKaTZpNnZP0gHfAUFVX3lxTE5tTjBCdmZ3eGluS092SGU1T3dfZVFkWV9qLUtTb2t1elRsZGNIUlhncHkwOUM4TzV1b1VpWXgwU1lrSC02TXplc3MxeTVEZVVad2sxT0NMSEtDeFRic2FvSXBleEt0WXowQTBQWlg5eXNXb0I2VF9TS3JZazJabDVvSmx6N2trVC1vSUR5S3NyeUtkam9sRlhyQmotZXltZ2VrNDRHM05xYVFUT1ZLeDQ3LTFmdVhETFhDbElOT2dDY0ROczh0SzBZX2dDa2tpWkxvZmx6bjN5SG9yZjIyMk0?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "EMERGENTE",
+      "movementDelta": 38,
+      "previousCoverage": 1,
+      "newSources": [],
+      "sourceDiversity": 1,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar",
+          "Bodegas y viñedos"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [
+          "Bodegas y viñedos"
+        ],
+        "path": "San Patricio del Chañar → Bodegas y viñedos",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          },
+          {
+            "node": "Bodegas y viñedos",
+            "level": "produccion",
+            "evidence": "TEXTUAL"
+          }
+        ]
+      }
+    },
+    {
       "eventId": "CHA-f386a45c26c5",
       "title": "Seis empresas compiten por una obra de cloacas en San Patricio del Chañar - Minuto Neuquén",
       "publishedAt": "2026-12-18T00:30:00+00:00",
@@ -3544,7 +3632,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "INSTITUCIONES",
-      "movement": 54,
+      "movement": 52,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3578,7 +3666,7 @@
         }
       ],
       "lifecycle": "SOSTENIDO",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3622,7 +3710,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "DEPORTE",
-      "movement": 45,
+      "movement": 44,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3699,7 +3787,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 45,
+      "movement": 43,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3734,7 +3822,7 @@
         }
       ],
       "lifecycle": "SOSTENIDO",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3786,7 +3874,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 38,
+      "movement": 37,
       "coverage": 2,
       "sourceCount": 2,
       "directSourceCount": 0,
@@ -3879,11 +3967,11 @@
       }
     },
     {
-      "eventId": "CHA-036faaf237a6",
-      "title": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos - IN Neuquén",
-      "publishedAt": "2026-12-11T03:05:20+00:00",
-      "firstSeen": "2026-12-17T16:52:08.896376+00:00",
-      "lastSeen": "2026-12-11T03:05:20+00:00",
+      "eventId": "CHA-417f77ce9fa1",
+      "title": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos - Neuquén Al Instante",
+      "publishedAt": "2026-12-11T18:37:03+00:00",
+      "firstSeen": "2026-12-19T07:39:16.944153+00:00",
+      "lastSeen": "2026-12-11T18:37:03+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
@@ -3899,39 +3987,39 @@
         "viñedos"
       ],
       "sources": [
-        "IN Neuquén"
+        "Neuquén Al Instante"
       ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeENPQjJVUldYNGNRb08yMEc0N0JfdjdxMnIzRHRXdlVDSkpYdTBHRnh4cDl1OUEzRFFvZ2R4cDZZRzV0UUJqNXIyVXltY2JBMHBOZzZ5aVJ2WTNTcDR4SUl4UTc2Xy1VRHVrajZJX3R2TmhCdFZmWXpYXzNhcEFFby0yT2lLU0ZNZFBZWjlxS00yQ0RpVEJTYXB6UEhsQ3pZb0dHUkxNbTdPcDJZWnVqakpMOFNkYmdubmlPRnkydWM2b21ORHhwTU5WZnNQOVXSAdQBQVVfeXFMTlZlQUFBWFdQa2lWM2RsbkNnUU1zT3JhYVItYUotYzNsWi03dXRISlVfRFpCVFRZZTNZcGVxcnNxRDhoSnFyd2hMNkJqZ1p4UUtlWWZhT3hDa2VBTG9tYXA4ZzJHWUZ4MVk4UzByUE4xSjZSNnFHU1IyRFd4R0EtTjRROHRvYjcxRGhOVHpKM3dWQUx3MjhsclNpaXJXbUVyY1ZGRkRXcVRqdGRSdFQwaGZ5U21LeTRyNTdRQmFEMVZiT2FyM3ByZThTdUREYk9yWDhTcDk?oc=5",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDRneG9id3RwcFJ4TFFTOTdkVlYwb05Vcnd3Q2ZTWkQ3bG9IV3VYcGhUbTNwZTI2Q0ZoVTkybmE3SnlxbjJsZzdZVG53bEd6OUw3a2kzOFh1U1pSczVqQ1I2YmNWYXRkZjVIYm5faUcxdzFLRFpCZndadHN2TjhWQnZsakI5WlJfOWNzOVBKQktna3EyeFhmUHNEWV85VjRRU1FadVlwd3lLMkdGd2JtWWh3Qk5IMC1LVnROWG1nRDRiai0yMVFCSDZuXzhZSlRGczN0RGxRRklDZXBscjAzR3RrUXhnUjdfTWxJS1dJU3RPeHF4Rkxfd3hn0gH_AUFVX3lxTE9oNG91REZPaXcxRncyMktCZks0UWR5YVh0YmhHMWpHcERPNFJGQUpRbkNQVmhCMzJjMzNjZ1dKTzlLS0FaOHNpNlRfdGZ0VlVQdkp2MEowSXAwUFcteV9YaVNpU1MteUtZRmt3bklMU0FqNWgxaklGNEpVVm5CWm9GcW5fMjBQblg1R2doZzZfeHZXZ3llY2MwRERCLWtjOEhkdXA3WVFfWUNVTEwyb1c2Nl95aVBEc3F4SXNVeVV3dXdmdW12N1QxRjhIUVBJdmxmZENrMXp0QkFMSUE0TnN3VzVtSHFuOVdOM0JLZ3pobTN1MnNCa05lSlppSjJqQQ?oc=5",
       "items": [
         {
-          "title": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos - IN Neuquén",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeENPQjJVUldYNGNRb08yMEc0N0JfdjdxMnIzRHRXdlVDSkpYdTBHRnh4cDl1OUEzRFFvZ2R4cDZZRzV0UUJqNXIyVXltY2JBMHBOZzZ5aVJ2WTNTcDR4SUl4UTc2Xy1VRHVrajZJX3R2TmhCdFZmWXpYXzNhcEFFby0yT2lLU0ZNZFBZWjlxS00yQ0RpVEJTYXB6UEhsQ3pZb0dHUkxNbTdPcDJZWnVqakpMOFNkYmdubmlPRnkydWM2b21ORHhwTU5WZnNQOVXSAdQBQVVfeXFMTlZlQUFBWFdQa2lWM2RsbkNnUU1zT3JhYVItYUotYzNsWi03dXRISlVfRFpCVFRZZTNZcGVxcnNxRDhoSnFyd2hMNkJqZ1p4UUtlWWZhT3hDa2VBTG9tYXA4ZzJHWUZ4MVk4UzByUE4xSjZSNnFHU1IyRFd4R0EtTjRROHRvYjcxRGhOVHpKM3dWQUx3MjhsclNpaXJXbUVyY1ZGRkRXcVRqdGRSdFQwaGZ5U21LeTRyNTdRQmFEMVZiT2FyM3ByZThTdUREYk9yWDhTcDk?oc=5",
-          "publishedAt": "2026-12-11T03:05:20+00:00",
-          "published": "2026-12-11T03:05:20+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOeENPQjJVUldYNGNRb08yMEc0N0JfdjdxMnIzRHRXdlVDSkpYdTBHRnh4cDl1OUEzRFFvZ2R4cDZZRzV0UUJqNXIyVXltY2JBMHBOZzZ5aVJ2WTNTcDR4SUl4UTc2Xy1VRHVrajZJX3R2TmhCdFZmWXpYXzNhcEFFby0yT2lLU0ZNZFBZWjlxS00yQ0RpVEJTYXB6UEhsQ3pZb0dHUkxNbTdPcDJZWnVqakpMOFNkYmdubmlPRnkydWM2b21ORHhwTU5WZnNQOVXSAdQBQVVfeXFMTlZlQUFBWFdQa2lWM2RsbkNnUU1zT3JhYVItYUotYzNsWi03dXRISlVfRFpCVFRZZTNZcGVxcnNxRDhoSnFyd2hMNkJqZ1p4UUtlWWZhT3hDa2VBTG9tYXA4ZzJHWUZ4MVk4UzByUE4xSjZSNnFHU1IyRFd4R0EtTjRROHRvYjcxRGhOVHpKM3dWQUx3MjhsclNpaXJXbUVyY1ZGRkRXcVRqdGRSdFQwaGZ5U21LeTRyNTdRQmFEMVZiT2FyM3ByZThTdUREYk9yWDhTcDk?oc=5\" target=\"_blank\">Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IN Neuquén</font>",
-          "source": "IN Neuquén",
+          "title": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos - Neuquén Al Instante",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDRneG9id3RwcFJ4TFFTOTdkVlYwb05Vcnd3Q2ZTWkQ3bG9IV3VYcGhUbTNwZTI2Q0ZoVTkybmE3SnlxbjJsZzdZVG53bEd6OUw3a2kzOFh1U1pSczVqQ1I2YmNWYXRkZjVIYm5faUcxdzFLRFpCZndadHN2TjhWQnZsakI5WlJfOWNzOVBKQktna3EyeFhmUHNEWV85VjRRU1FadVlwd3lLMkdGd2JtWWh3Qk5IMC1LVnROWG1nRDRiai0yMVFCSDZuXzhZSlRGczN0RGxRRklDZXBscjAzR3RrUXhnUjdfTWxJS1dJU3RPeHF4Rkxfd3hn0gH_AUFVX3lxTE9oNG91REZPaXcxRncyMktCZks0UWR5YVh0YmhHMWpHcERPNFJGQUpRbkNQVmhCMzJjMzNjZ1dKTzlLS0FaOHNpNlRfdGZ0VlVQdkp2MEowSXAwUFcteV9YaVNpU1MteUtZRmt3bklMU0FqNWgxaklGNEpVVm5CWm9GcW5fMjBQblg1R2doZzZfeHZXZ3llY2MwRERCLWtjOEhkdXA3WVFfWUNVTEwyb1c2Nl95aVBEc3F4SXNVeVV3dXdmdW12N1QxRjhIUVBJdmxmZENrMXp0QkFMSUE0TnN3VzVtSHFuOVdOM0JLZ3pobTN1MnNCa05lSlppSjJqQQ?oc=5",
+          "publishedAt": "2026-12-11T18:37:03+00:00",
+          "published": "2026-12-11T18:37:03+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDRneG9id3RwcFJ4TFFTOTdkVlYwb05Vcnd3Q2ZTWkQ3bG9IV3VYcGhUbTNwZTI2Q0ZoVTkybmE3SnlxbjJsZzdZVG53bEd6OUw3a2kzOFh1U1pSczVqQ1I2YmNWYXRkZjVIYm5faUcxdzFLRFpCZndadHN2TjhWQnZsakI5WlJfOWNzOVBKQktna3EyeFhmUHNEWV85VjRRU1FadVlwd3lLMkdGd2JtWWh3Qk5IMC1LVnROWG1nRDRiai0yMVFCSDZuXzhZSlRGczN0RGxRRklDZXBscjAzR3RrUXhnUjdfTWxJS1dJU3RPeHF4Rkxfd3hn0gH_AUFVX3lxTE9oNG91REZPaXcxRncyMktCZks0UWR5YVh0YmhHMWpHcERPNFJGQUpRbkNQVmhCMzJjMzNjZ1dKTzlLS0FaOHNpNlRfdGZ0VlVQdkp2MEowSXAwUFcteV9YaVNpU1MteUtZRmt3bklMU0FqNWgxaklGNEpVVm5CWm9GcW5fMjBQblg1R2doZzZfeHZXZ3llY2MwRERCLWtjOEhkdXA3WVFfWUNVTEwyb1c2Nl95aVBEc3F4SXNVeVV3dXdmdW12N1QxRjhIUVBJdmxmZENrMXp0QkFMSUE0TnN3VzVtSHFuOVdOM0JLZ3pobTN1MnNCa05lSlppSjJqQQ?oc=5\" target=\"_blank\">Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
+          "source": "Neuquén Al Instante",
           "sourceType": "BUSCADOR / RESPALDO",
           "sourceUrl": "",
           "collection": "BUSCADOR",
           "query": "\"San Patricio del Chañar\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-17T16:52:08.896376+00:00",
-          "isNew": false,
-          "titleKey": "sunset malma vuelve vinos patagonicos gastronomia musica entre viñedos",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeENPQjJVUldYNGNRb08yMEc0N0JfdjdxMnIzRHRXdlVDSkpYdTBHRnh4cDl1OUEzRFFvZ2R4cDZZRzV0UUJqNXIyVXltY2JBMHBOZzZ5aVJ2WTNTcDR4SUl4UTc2Xy1VRHVrajZJX3R2TmhCdFZmWXpYXzNhcEFFby0yT2lLU0ZNZFBZWjlxS00yQ0RpVEJTYXB6UEhsQ3pZb0dHUkxNbTdPcDJZWnVqakpMOFNkYmdubmlPRnkydWM2b21ORHhwTU5WZnNQOVXSAdQBQVVfeXFMTlZlQUFBWFdQa2lWM2RsbkNnUU1zT3JhYVItYUotYzNsWi03dXRISlVfRFpCVFRZZTNZcGVxcnNxRDhoSnFyd2hMNkJqZ1p4UUtlWWZhT3hDa2VBTG9tYXA4ZzJHWUZ4MVk4UzByUE4xSjZSNnFHU1IyRFd4R0EtTjRROHRvYjcxRGhOVHpKM3dWQUx3MjhsclNpaXJXbUVyY1ZGRkRXcVRqdGRSdFQwaGZ5U21LeTRyNTdRQmFEMVZiT2FyM3ByZThTdUREYk9yWDhTcDk?oc=5",
+          "firstSeen": "2026-12-19T07:39:16.944153+00:00",
+          "isNew": true,
+          "titleKey": "sunset malma vuelve vinos patagonicos gastronomia musica entre viñedos instante",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDRneG9id3RwcFJ4TFFTOTdkVlYwb05Vcnd3Q2ZTWkQ3bG9IV3VYcGhUbTNwZTI2Q0ZoVTkybmE3SnlxbjJsZzdZVG53bEd6OUw3a2kzOFh1U1pSczVqQ1I2YmNWYXRkZjVIYm5faUcxdzFLRFpCZndadHN2TjhWQnZsakI5WlJfOWNzOVBKQktna3EyeFhmUHNEWV85VjRRU1FadVlwd3lLMkdGd2JtWWh3Qk5IMC1LVnROWG1nRDRiai0yMVFCSDZuXzhZSlRGczN0RGxRRklDZXBscjAzR3RrUXhnUjdfTWxJS1dJU3RPeHF4Rkxfd3hn0gH_AUFVX3lxTE9oNG91REZPaXcxRncyMktCZks0UWR5YVh0YmhHMWpHcERPNFJGQUpRbkNQVmhCMzJjMzNjZ1dKTzlLS0FaOHNpNlRfdGZ0VlVQdkp2MEowSXAwUFcteV9YaVNpU1MteUtZRmt3bklMU0FqNWgxaklGNEpVVm5CWm9GcW5fMjBQblg1R2doZzZfeHZXZ3llY2MwRERCLWtjOEhkdXA3WVFfWUNVTEwyb1c2Nl95aVBEc3F4SXNVeVV3dXdmdW12N1QxRjhIUVBJdmxmZENrMXp0QkFMSUE0TnN3VzVtSHFuOVdOM0JLZ3pobTN1MnNCa05lSlppSjJqQQ?oc=5",
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "RECIENTE",
+      "lifecycle": "ACTIVO",
       "movementDelta": 0,
-      "previousCoverage": 1,
+      "previousCoverage": 0,
       "newSources": [
-        "IN Neuquén"
+        "Neuquén Al Instante"
       ],
       "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
+      "memoryMatched": false,
+      "isNew": true,
       "view": "INCIDENCIA",
       "incidenceEligible": true,
       "signalReason": "reservado a incidencia territorial",
@@ -4453,6 +4541,25 @@
       "sourcePriority": 3
     },
     {
+      "title": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 - IN Neuquén",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGNjMWx0enk5bVVXN1N6UFZYTjFfb09oblFXdFVUdHExTkJsRm5zV0taUDg4dzA3aEtON09mVXRDMlowNWtZcTZ1eDlRTW0ySjlFM3o3Y1k1V21aWmc2Z05CRXgxRHA1eWUyWlpDSlR2Vzc1a1d3S2RsYW9ZNm1EVFNkY3R1UmphVjRJOVRJVHNHVS1nbUg5bjZVQmluNVdoVmRVSVJRWExUV0ZpSGY0cHEwdU9sQjJxTzdzM0lJQV9DdndLOUtydkFKaTZpNnZP0gHfAUFVX3lxTE5tTjBCdmZ3eGluS092SGU1T3dfZVFkWV9qLUtTb2t1elRsZGNIUlhncHkwOUM4TzV1b1VpWXgwU1lrSC02TXplc3MxeTVEZVVad2sxT0NMSEtDeFRic2FvSXBleEt0WXowQTBQWlg5eXNXb0I2VF9TS3JZazJabDVvSmx6N2trVC1vSUR5S3NyeUtkam9sRlhyQmotZXltZ2VrNDRHM05xYVFUT1ZLeDQ3LTFmdVhETFhDbElOT2dDY0ROczh0SzBZX2dDa2tpWkxvZmx6bjN5SG9yZjIyMk0?oc=5",
+      "publishedAt": "2026-12-18T06:59:46+00:00",
+      "published": "2026-12-18T06:59:46+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGNjMWx0enk5bVVXN1N6UFZYTjFfb09oblFXdFVUdHExTkJsRm5zV0taUDg4dzA3aEtON09mVXRDMlowNWtZcTZ1eDlRTW0ySjlFM3o3Y1k1V21aWmc2Z05CRXgxRHA1eWUyWlpDSlR2Vzc1a1d3S2RsYW9ZNm1EVFNkY3R1UmphVjRJOVRJVHNHVS1nbUg5bjZVQmluNVdoVmRVSVJRWExUV0ZpSGY0cHEwdU9sQjJxTzdzM0lJQV9DdndLOUtydkFKaTZpNnZP0gHfAUFVX3lxTE5tTjBCdmZ3eGluS092SGU1T3dfZVFkWV9qLUtTb2t1elRsZGNIUlhncHkwOUM4TzV1b1VpWXgwU1lrSC02TXplc3MxeTVEZVVad2sxT0NMSEtDeFRic2FvSXBleEt0WXowQTBQWlg5eXNXb0I2VF9TS3JZazJabDVvSmx6N2trVC1vSUR5S3NyeUtkam9sRlhyQmotZXltZ2VrNDRHM05xYVFUT1ZLeDQ3LTFmdVhETFhDbElOT2dDY0ROczh0SzBZX2dDa2tpWkxvZmx6bjN5SG9yZjIyMk0?oc=5\" target=\"_blank\">Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IN Neuquén</font>",
+      "source": "IN Neuquén",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-19T07:39:16.944153+00:00",
+      "isNew": true,
+      "titleKey": "bodega malma despide año sunset entre viñedos entradas desde 000",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGNjMWx0enk5bVVXN1N6UFZYTjFfb09oblFXdFVUdHExTkJsRm5zV0taUDg4dzA3aEtON09mVXRDMlowNWtZcTZ1eDlRTW0ySjlFM3o3Y1k1V21aWmc2Z05CRXgxRHA1eWUyWlpDSlR2Vzc1a1d3S2RsYW9ZNm1EVFNkY3R1UmphVjRJOVRJVHNHVS1nbUg5bjZVQmluNVdoVmRVSVJRWExUV0ZpSGY0cHEwdU9sQjJxTzdzM0lJQV9DdndLOUtydkFKaTZpNnZP0gHfAUFVX3lxTE5tTjBCdmZ3eGluS092SGU1T3dfZVFkWV9qLUtTb2t1elRsZGNIUlhncHkwOUM4TzV1b1VpWXgwU1lrSC02TXplc3MxeTVEZVVad2sxT0NMSEtDeFRic2FvSXBleEt0WXowQTBQWlg5eXNXb0I2VF9TS3JZazJabDVvSmx6N2trVC1vSUR5S3NyeUtkam9sRlhyQmotZXltZ2VrNDRHM05xYVFUT1ZLeDQ3LTFmdVhETFhDbElOT2dDY0ROczh0SzBZX2dDa2tpWkxvZmx6bjN5SG9yZjIyMk0?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "Seis empresas compiten por una obra de cloacas en San Patricio del Chañar - Minuto Neuquén",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdFc0UjZBVWpzYmM2NU53eGg5VnlmekhJVGRuZUxybUQtWkRDVFpodmt1dksxMktNZnl6bVRnUld3UUx1SUpnQUxHc3pJRC1Qd0NRV3ZJWlpFd2pNMjdiQmNuVE1XY05ZM0RuMGNUM3V0SmF3X2o4SFFacG5DUk82aXVVNFNhb3c3eWJoeEt6M0JJUmZuYzZ0a3lOV3IyRGRzUjB4X3d1WFhRSXlOc3RrdXcyTVVNMVRZbXVmWmFQVWRCcnB0X2NZa29zQ1lHaDg?oc=5",
       "publishedAt": "2026-12-18T00:30:00+00:00",
@@ -4700,22 +4807,22 @@
       "sourcePriority": 3
     },
     {
-      "title": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos - IN Neuquén",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeENPQjJVUldYNGNRb08yMEc0N0JfdjdxMnIzRHRXdlVDSkpYdTBHRnh4cDl1OUEzRFFvZ2R4cDZZRzV0UUJqNXIyVXltY2JBMHBOZzZ5aVJ2WTNTcDR4SUl4UTc2Xy1VRHVrajZJX3R2TmhCdFZmWXpYXzNhcEFFby0yT2lLU0ZNZFBZWjlxS00yQ0RpVEJTYXB6UEhsQ3pZb0dHUkxNbTdPcDJZWnVqakpMOFNkYmdubmlPRnkydWM2b21ORHhwTU5WZnNQOVXSAdQBQVVfeXFMTlZlQUFBWFdQa2lWM2RsbkNnUU1zT3JhYVItYUotYzNsWi03dXRISlVfRFpCVFRZZTNZcGVxcnNxRDhoSnFyd2hMNkJqZ1p4UUtlWWZhT3hDa2VBTG9tYXA4ZzJHWUZ4MVk4UzByUE4xSjZSNnFHU1IyRFd4R0EtTjRROHRvYjcxRGhOVHpKM3dWQUx3MjhsclNpaXJXbUVyY1ZGRkRXcVRqdGRSdFQwaGZ5U21LeTRyNTdRQmFEMVZiT2FyM3ByZThTdUREYk9yWDhTcDk?oc=5",
-      "publishedAt": "2026-12-11T03:05:20+00:00",
-      "published": "2026-12-11T03:05:20+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOeENPQjJVUldYNGNRb08yMEc0N0JfdjdxMnIzRHRXdlVDSkpYdTBHRnh4cDl1OUEzRFFvZ2R4cDZZRzV0UUJqNXIyVXltY2JBMHBOZzZ5aVJ2WTNTcDR4SUl4UTc2Xy1VRHVrajZJX3R2TmhCdFZmWXpYXzNhcEFFby0yT2lLU0ZNZFBZWjlxS00yQ0RpVEJTYXB6UEhsQ3pZb0dHUkxNbTdPcDJZWnVqakpMOFNkYmdubmlPRnkydWM2b21ORHhwTU5WZnNQOVXSAdQBQVVfeXFMTlZlQUFBWFdQa2lWM2RsbkNnUU1zT3JhYVItYUotYzNsWi03dXRISlVfRFpCVFRZZTNZcGVxcnNxRDhoSnFyd2hMNkJqZ1p4UUtlWWZhT3hDa2VBTG9tYXA4ZzJHWUZ4MVk4UzByUE4xSjZSNnFHU1IyRFd4R0EtTjRROHRvYjcxRGhOVHpKM3dWQUx3MjhsclNpaXJXbUVyY1ZGRkRXcVRqdGRSdFQwaGZ5U21LeTRyNTdRQmFEMVZiT2FyM3ByZThTdUREYk9yWDhTcDk?oc=5\" target=\"_blank\">Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IN Neuquén</font>",
-      "source": "IN Neuquén",
+      "title": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos - Neuquén Al Instante",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDRneG9id3RwcFJ4TFFTOTdkVlYwb05Vcnd3Q2ZTWkQ3bG9IV3VYcGhUbTNwZTI2Q0ZoVTkybmE3SnlxbjJsZzdZVG53bEd6OUw3a2kzOFh1U1pSczVqQ1I2YmNWYXRkZjVIYm5faUcxdzFLRFpCZndadHN2TjhWQnZsakI5WlJfOWNzOVBKQktna3EyeFhmUHNEWV85VjRRU1FadVlwd3lLMkdGd2JtWWh3Qk5IMC1LVnROWG1nRDRiai0yMVFCSDZuXzhZSlRGczN0RGxRRklDZXBscjAzR3RrUXhnUjdfTWxJS1dJU3RPeHF4Rkxfd3hn0gH_AUFVX3lxTE9oNG91REZPaXcxRncyMktCZks0UWR5YVh0YmhHMWpHcERPNFJGQUpRbkNQVmhCMzJjMzNjZ1dKTzlLS0FaOHNpNlRfdGZ0VlVQdkp2MEowSXAwUFcteV9YaVNpU1MteUtZRmt3bklMU0FqNWgxaklGNEpVVm5CWm9GcW5fMjBQblg1R2doZzZfeHZXZ3llY2MwRERCLWtjOEhkdXA3WVFfWUNVTEwyb1c2Nl95aVBEc3F4SXNVeVV3dXdmdW12N1QxRjhIUVBJdmxmZENrMXp0QkFMSUE0TnN3VzVtSHFuOVdOM0JLZ3pobTN1MnNCa05lSlppSjJqQQ?oc=5",
+      "publishedAt": "2026-12-11T18:37:03+00:00",
+      "published": "2026-12-11T18:37:03+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDRneG9id3RwcFJ4TFFTOTdkVlYwb05Vcnd3Q2ZTWkQ3bG9IV3VYcGhUbTNwZTI2Q0ZoVTkybmE3SnlxbjJsZzdZVG53bEd6OUw3a2kzOFh1U1pSczVqQ1I2YmNWYXRkZjVIYm5faUcxdzFLRFpCZndadHN2TjhWQnZsakI5WlJfOWNzOVBKQktna3EyeFhmUHNEWV85VjRRU1FadVlwd3lLMkdGd2JtWWh3Qk5IMC1LVnROWG1nRDRiai0yMVFCSDZuXzhZSlRGczN0RGxRRklDZXBscjAzR3RrUXhnUjdfTWxJS1dJU3RPeHF4Rkxfd3hn0gH_AUFVX3lxTE9oNG91REZPaXcxRncyMktCZks0UWR5YVh0YmhHMWpHcERPNFJGQUpRbkNQVmhCMzJjMzNjZ1dKTzlLS0FaOHNpNlRfdGZ0VlVQdkp2MEowSXAwUFcteV9YaVNpU1MteUtZRmt3bklMU0FqNWgxaklGNEpVVm5CWm9GcW5fMjBQblg1R2doZzZfeHZXZ3llY2MwRERCLWtjOEhkdXA3WVFfWUNVTEwyb1c2Nl95aVBEc3F4SXNVeVV3dXdmdW12N1QxRjhIUVBJdmxmZENrMXp0QkFMSUE0TnN3VzVtSHFuOVdOM0JLZ3pobTN1MnNCa05lSlppSjJqQQ?oc=5\" target=\"_blank\">Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
+      "source": "Neuquén Al Instante",
       "sourceType": "BUSCADOR / RESPALDO",
       "sourceUrl": "",
       "collection": "BUSCADOR",
       "query": "\"San Patricio del Chañar\"",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-17T16:52:08.896376+00:00",
-      "isNew": false,
-      "titleKey": "sunset malma vuelve vinos patagonicos gastronomia musica entre viñedos",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeENPQjJVUldYNGNRb08yMEc0N0JfdjdxMnIzRHRXdlVDSkpYdTBHRnh4cDl1OUEzRFFvZ2R4cDZZRzV0UUJqNXIyVXltY2JBMHBOZzZ5aVJ2WTNTcDR4SUl4UTc2Xy1VRHVrajZJX3R2TmhCdFZmWXpYXzNhcEFFby0yT2lLU0ZNZFBZWjlxS00yQ0RpVEJTYXB6UEhsQ3pZb0dHUkxNbTdPcDJZWnVqakpMOFNkYmdubmlPRnkydWM2b21ORHhwTU5WZnNQOVXSAdQBQVVfeXFMTlZlQUFBWFdQa2lWM2RsbkNnUU1zT3JhYVItYUotYzNsWi03dXRISlVfRFpCVFRZZTNZcGVxcnNxRDhoSnFyd2hMNkJqZ1p4UUtlWWZhT3hDa2VBTG9tYXA4ZzJHWUZ4MVk4UzByUE4xSjZSNnFHU1IyRFd4R0EtTjRROHRvYjcxRGhOVHpKM3dWQUx3MjhsclNpaXJXbUVyY1ZGRkRXcVRqdGRSdFQwaGZ5U21LeTRyNTdRQmFEMVZiT2FyM3ByZThTdUREYk9yWDhTcDk?oc=5",
+      "firstSeen": "2026-12-19T07:39:16.944153+00:00",
+      "isNew": true,
+      "titleKey": "sunset malma vuelve vinos patagonicos gastronomia musica entre viñedos instante",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDRneG9id3RwcFJ4TFFTOTdkVlYwb05Vcnd3Q2ZTWkQ3bG9IV3VYcGhUbTNwZTI2Q0ZoVTkybmE3SnlxbjJsZzdZVG53bEd6OUw3a2kzOFh1U1pSczVqQ1I2YmNWYXRkZjVIYm5faUcxdzFLRFpCZndadHN2TjhWQnZsakI5WlJfOWNzOVBKQktna3EyeFhmUHNEWV85VjRRU1FadVlwd3lLMkdGd2JtWWh3Qk5IMC1LVnROWG1nRDRiai0yMVFCSDZuXzhZSlRGczN0RGxRRklDZXBscjAzR3RrUXhnUjdfTWxJS1dJU3RPeHF4Rkxfd3hn0gH_AUFVX3lxTE9oNG91REZPaXcxRncyMktCZks0UWR5YVh0YmhHMWpHcERPNFJGQUpRbkNQVmhCMzJjMzNjZ1dKTzlLS0FaOHNpNlRfdGZ0VlVQdkp2MEowSXAwUFcteV9YaVNpU1MteUtZRmt3bklMU0FqNWgxaklGNEpVVm5CWm9GcW5fMjBQblg1R2doZzZfeHZXZ3llY2MwRERCLWtjOEhkdXA3WVFfWUNVTEwyb1c2Nl95aVBEc3F4SXNVeVV3dXdmdW12N1QxRjhIUVBJdmxmZENrMXp0QkFMSUE0TnN3VzVtSHFuOVdOM0JLZ3pobTN1MnNCa05lSlppSjJqQQ?oc=5",
       "sourcePriority": 3
     },
     {
@@ -4759,7 +4866,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-19T01:32:56.242883+00:00",
+    "generatedAt": "2026-12-19T07:39:25.994759+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4786,7 +4893,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 12
+        "eventCount": 13
       },
       {
         "id": "rio-neuquen",
@@ -5258,7 +5365,7 @@
           "bodega del fin del mundo",
           "bodega malma"
         ],
-        "eventCount": 0
+        "eventCount": 1
       },
       {
         "id": "balneario",
@@ -5301,6 +5408,13 @@
         "evidence": "menciones de ambos nodos dentro del mismo hecho"
       },
       {
+        "from": "bodegas",
+        "to": "spc",
+        "relation": "COOCURRENCIA_TEXTUAL",
+        "eventCount": 1,
+        "evidence": "menciones de ambos nodos dentro del mismo hecho"
+      },
+      {
         "from": "loteo-social",
         "to": "spc",
         "relation": "COOCURRENCIA_TEXTUAL",
@@ -5322,6 +5436,10 @@
       "CHA-8885a2b99ae7": [
         "spc"
       ],
+      "CHA-036faaf237a6": [
+        "spc",
+        "bodegas"
+      ],
       "CHA-f386a45c26c5": [
         "spc"
       ],
@@ -5335,7 +5453,7 @@
       "CHA-0367563122db": [
         "spc"
       ],
-      "CHA-036faaf237a6": [
+      "CHA-417f77ce9fa1": [
         "spc"
       ],
       "CHA-c29d66b7c79c": [
@@ -5369,9 +5487,9 @@
     },
     "stats": {
       "nodes": 46,
-      "activeNodes": 4,
-      "edges": 3,
-      "eventsLinked": 12,
+      "activeNodes": 5,
+      "edges": 4,
+      "eventsLinked": 13,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
       "eventsWithSectors": 2,
@@ -5384,24 +5502,24 @@
         "barrio": 0,
         "institucion": 0,
         "servicio": 0,
-        "produccion": 0,
+        "produccion": 1,
         "espacio": 1
       }
     }
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-19T01:32:56.283679+00:00",
+    "updatedAt": "2026-12-19T07:39:26.027365+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 12,
-    "coverage": 23,
-    "coveragePerFact": 1.92,
-    "directAnchorFacts": 12,
+    "facts": 13,
+    "coverage": 24,
+    "coveragePerFact": 1.85,
+    "directAnchorFacts": 13,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 2,
-    "territorySpecificPct": 16.7,
-    "averageSourcesPerFact": 1.75,
-    "activeTerritorialNodes": 4,
+    "territorySpecificPct": 15.4,
+    "averageSourcesPerFact": 1.69,
+    "activeTerritorialNodes": 5,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 1,
     "examplesAcceptedWithoutLocalEvidence": [
