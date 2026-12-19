@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:58:20.160858+00:00",
+  "updatedAt": "2026-12-19T18:14:45.938227+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-19T13:57:44.187242+00:00",
+      "lastFetch": "2026-12-19T18:14:28.327907+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:ParseError",
+        "RSS:HTTPError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-19T13:57:44.731652+00:00",
+      "lastFetch": "2026-12-19T18:14:29.234864+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,11 +80,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-19T13:58:05.241541+00:00",
+      "lastFetch": "2026-12-19T18:14:30.905074+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
-        "WEB:URLError"
+        "WEB:AttributeError"
       ],
       "directAvailability": "failed",
       "freshnessHours": null
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-19T13:58:05.833278+00:00",
+      "lastFetch": "2026-12-19T18:14:31.275405+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-19T13:58:06.836213+00:00",
+      "lastFetch": "2026-12-19T18:14:32.662383+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-19T13:58:07.889193+00:00",
+      "lastFetch": "2026-12-19T18:14:33.633047+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-19T13:58:08.612232+00:00",
+      "lastFetch": "2026-12-19T18:14:34.373821+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-19T13:58:08.687951+00:00",
+      "lastFetch": "2026-12-19T18:14:34.560063+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-19T13:58:11.253592+00:00",
+      "lastFetch": "2026-12-19T18:14:35.889193+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-19T13:58:11.886194+00:00",
+      "lastFetch": "2026-12-19T18:14:36.367145+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-19T13:58:12.741610+00:00",
+      "lastFetch": "2026-12-19T18:14:37.035079+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -386,8 +386,8 @@
       "group": "LOCAL",
       "role": "medio local",
       "url": "https://chanardigital.com.ar/",
-      "signals": 6,
-      "directSignals": 6,
+      "signals": 5,
+      "directSignals": 5,
       "anchoredSignals": 0,
       "lastSeen": "2026-12-18T00:43:08+00:00",
       "status": "CON SEÑALES",
@@ -709,23 +709,23 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 22,
-      "direct": 22
+      "hits": 26,
+      "direct": 26
     },
     {
       "term": "san patricio del chañar",
-      "hits": 17,
-      "direct": 17
+      "hits": 19,
+      "direct": 19
     },
     {
       "term": "viñedos",
-      "hits": 2,
-      "direct": 2
+      "hits": 3,
+      "direct": 3
     },
     {
       "term": "viñedo",
-      "hits": 2,
-      "direct": 2
+      "hits": 3,
+      "direct": 3
     },
     {
       "term": "parque industrial",
@@ -1116,6 +1116,19 @@
         "topics": []
       },
       {
+        "source": "Flipr.news",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
+      },
+      {
         "source": "Fuego24",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
@@ -1213,13 +1226,14 @@
         "source": "Minuto Neuquén",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
+        "accepted": 2,
+        "direct": 2,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": [
-          "INSTITUCIONES"
+          "INSTITUCIONES",
+          "SERVICIOS"
         ]
       },
       {
@@ -1261,8 +1275,8 @@
         "source": "Neuquén Al Instante",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 3,
+        "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1370,6 +1384,19 @@
         "topics": [
           "SERVICIOS"
         ]
+      },
+      {
+        "source": "» Cholila Online",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
       }
     ],
     "matrix": [
@@ -1381,9 +1408,23 @@
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
+          "el chañar",
+          "san patricio del chañar",
+          "loteo social"
+        ]
+      },
+      {
+        "source": "Neuquén Al Instante",
+        "topic": "PRODUCCIÓN",
+        "accepted": 3,
+        "direct": 3,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
           "san patricio del chañar",
           "el chañar",
-          "loteo social"
+          "viñedo",
+          "viñedos"
         ]
       },
       {
@@ -1406,22 +1447,8 @@
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
-        ]
-      },
-      {
-        "source": "Neuquén Al Instante",
-        "topic": "PRODUCCIÓN",
-        "accepted": 2,
-        "direct": 2,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
           "el chañar",
-          "viñedo",
-          "viñedos"
+          "san patricio del chañar"
         ]
       },
       {
@@ -1505,8 +1532,20 @@
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
+          "el chañar",
+          "san patricio del chañar"
+        ]
+      },
+      {
+        "source": "Flipr.news",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "el chañar",
+          "san patricio del chañar"
         ]
       },
       {
@@ -1546,7 +1585,7 @@
         ]
       },
       {
-        "source": "Neuquen Post",
+        "source": "Minuto Neuquén",
         "topic": "SERVICIOS",
         "accepted": 1,
         "direct": 1,
@@ -1558,6 +1597,18 @@
         ]
       },
       {
+        "source": "Neuquen Post",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "el chañar",
+          "san patricio del chañar"
+        ]
+      },
+      {
         "source": "econojournal.com.ar",
         "topic": "SERVICIOS",
         "accepted": 1,
@@ -1565,16 +1616,28 @@
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
+          "el chañar",
+          "san patricio del chañar"
+        ]
+      },
+      {
+        "source": "» Cholila Online",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "el chañar",
+          "san patricio del chañar"
         ]
       }
     ],
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 16,
-        "directHits": 16,
+        "acceptedHits": 18,
+        "directHits": 18,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1587,8 +1650,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 21,
-        "directHits": 21,
+        "acceptedHits": 25,
+        "directHits": 25,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1699,15 +1762,15 @@
       },
       {
         "term": "viñedo",
-        "acceptedHits": 2,
-        "directHits": 2,
+        "acceptedHits": 3,
+        "directHits": 3,
         "rejectedTitleHits": 0,
         "territorialStrength": "DÉBIL"
       },
       {
         "term": "viñedos",
-        "acceptedHits": 2,
-        "directHits": 2,
+        "acceptedHits": 3,
+        "directHits": 3,
         "rejectedTitleHits": 0,
         "territorialStrength": "DÉBIL"
       },
@@ -1913,11 +1976,11 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 22,
-    "direct": 22,
+    "total": 26,
+    "direct": 26,
     "regional": 0,
-    "new": 3,
-    "sources": 11,
+    "new": 5,
+    "sources": 14,
     "directSignals": 0,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
@@ -1931,7 +1994,7 @@
       "forecastGustKmh": 38.0,
       "forecastWindDirection": "SO",
       "forecastTemperatureC": 31.0,
-      "retrievedAt": "2026-12-19T13:57:42.554195+00:00",
+      "retrievedAt": "2026-12-19T18:14:26.210626+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1961,7 +2024,7 @@
       "currentProgrammedMinM3s": 400,
       "programDate": "2026-12-20",
       "tableDate": "2026-12-19",
-      "retrievedAt": "2026-12-19T13:57:42.554195+00:00",
+      "retrievedAt": "2026-12-19T18:14:26.210626+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1981,17 +2044,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-19T13:57:42.554195+00:00"
+    "updatedAt": "2026-12-19T18:14:26.210626+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-19T13:57:42.554195+00:00",
+    "updatedAt": "2026-12-19T18:14:26.210626+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-19T13:57:42.554195+00:00",
+      "retrievedAt": "2026-12-19T18:14:26.210626+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2003,7 +2066,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-19T13:57:42.554195+00:00",
+      "retrievedAt": "2026-12-19T18:14:26.210626+00:00",
       "evidence": {
         "route7Mention": true,
         "route8Mention": false
@@ -2017,7 +2080,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-19T13:57:42.554195+00:00"
+      "retrievedAt": "2026-12-19T18:14:26.210626+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -2027,7 +2090,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-19T13:57:42.554195+00:00"
+      "retrievedAt": "2026-12-19T18:14:26.210626+00:00"
     },
     "sources": [
       {
@@ -2437,11 +2500,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 11,
+      "signal": 13,
       "status": "cobertura editorial",
-      "freshnessHours": 2.9,
+      "freshnessHours": 1.9,
       "mode": "evidencia editorial",
-      "evidenceCount": 11,
+      "evidenceCount": 13,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2519,7 +2582,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-19T13:57:42.554195+00:00",
+        "retrievedAt": "2026-12-19T18:14:26.210626+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2571,7 +2634,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-19T13:57:42.554195+00:00",
+        "retrievedAt": "2026-12-19T18:14:26.210626+00:00",
         "evidence": {
           "route7Mention": true,
           "route8Mention": false
@@ -2671,17 +2734,17 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-19T13:57:42.554195+00:00"
+        "retrievedAt": "2026-12-19T18:14:26.210626+00:00"
       }
     },
     {
       "id": "AGUA",
       "label": "Agua / abastecimiento",
-      "signal": 1,
+      "signal": 2,
       "status": "evento hídrico",
-      "freshnessHours": 2.9,
+      "freshnessHours": 7.1,
       "mode": "evidencia editorial",
-      "evidenceCount": 1,
+      "evidenceCount": 2,
       "sourceContract": {
         "primary": "Ente Provincial de Agua y Saneamiento (EPAS)",
         "secondary": "Municipalidad de San Patricio del Chañar",
@@ -2721,17 +2784,17 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-19T13:57:42.554195+00:00"
+        "retrievedAt": "2026-12-19T18:14:26.210626+00:00"
       }
     },
     {
       "id": "SERVICIOS",
       "label": "Servicios e infraestructura",
-      "signal": 3,
+      "signal": 4,
       "status": "evidencia de servicio",
-      "freshnessHours": 2.9,
+      "freshnessHours": 7.1,
       "mode": "evidencia editorial",
-      "evidenceCount": 3,
+      "evidenceCount": 4,
       "sourceContract": {
         "primary": "Municipalidad de San Patricio del Chañar",
         "secondary": "organismo provincial competente según servicio",
@@ -2769,7 +2832,7 @@
       "label": "Salud",
       "signal": 1,
       "status": "evidencia sanitaria",
-      "freshnessHours": 687.8,
+      "freshnessHours": 692.1,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2847,11 +2910,11 @@
     {
       "id": "PRODUCCIÓN",
       "label": "Producción rural",
-      "signal": 2,
+      "signal": 3,
       "status": "evidencia productiva",
-      "freshnessHours": 95.8,
+      "freshnessHours": 22.8,
       "mode": "evidencia editorial",
-      "evidenceCount": 2,
+      "evidenceCount": 3,
       "sourceContract": {
         "primary": "Ministerio de Producción e Industria del Neuquén",
         "secondary": "organismo provincial productivo competente",
@@ -2889,7 +2952,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 72.7,
+      "freshnessHours": 76.9,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2929,7 +2992,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 72.7,
+      "freshnessHours": 76.9,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2986,11 +3049,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-19T13:57:44.187242+00:00",
+        "lastFetch": "2026-12-19T18:14:28.327907+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:ParseError",
+          "RSS:HTTPError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -3002,7 +3065,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-19T13:57:44.731652+00:00",
+        "lastFetch": "2026-12-19T18:14:29.234864+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3017,11 +3080,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-19T13:58:05.241541+00:00",
+        "lastFetch": "2026-12-19T18:14:30.905074+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
-          "WEB:URLError"
+          "WEB:AttributeError"
         ],
         "directAvailability": "failed",
         "freshnessHours": null
@@ -3032,7 +3095,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-19T13:58:05.833278+00:00",
+        "lastFetch": "2026-12-19T18:14:31.275405+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3048,7 +3111,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-19T13:58:06.836213+00:00",
+        "lastFetch": "2026-12-19T18:14:32.662383+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3065,7 +3128,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-19T13:58:07.889193+00:00",
+        "lastFetch": "2026-12-19T18:14:33.633047+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3080,7 +3143,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-19T13:58:08.612232+00:00",
+        "lastFetch": "2026-12-19T18:14:34.373821+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3095,7 +3158,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-19T13:58:08.687951+00:00",
+        "lastFetch": "2026-12-19T18:14:34.560063+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3111,7 +3174,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-19T13:58:11.253592+00:00",
+        "lastFetch": "2026-12-19T18:14:35.889193+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3126,7 +3189,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-19T13:58:11.886194+00:00",
+        "lastFetch": "2026-12-19T18:14:36.367145+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3142,7 +3205,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-19T13:58:12.741610+00:00",
+        "lastFetch": "2026-12-19T18:14:37.035079+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3160,35 +3223,54 @@
   },
   "events": [
     {
-      "eventId": "CHA-f29f9a2b8b81",
+      "eventId": "CHA-c4c4e6a58b14",
       "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
-      "publishedAt": "2026-12-18T21:44:18+00:00",
+      "publishedAt": "2026-12-19T16:18:56+00:00",
       "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-      "lastSeen": "2026-12-18T21:44:18+00:00",
+      "lastSeen": "2026-12-19T16:18:56+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 96,
-      "coverage": 10,
+      "movement": 98,
+      "coverage": 11,
       "sourceCount": 8,
       "directSourceCount": 0,
       "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar"
+        "el chañar",
+        "san patricio del chañar"
       ],
       "sources": [
+        "» Cholila Online",
         "Diario Neuquino",
         "Neuquen Post",
         "Lmneuquen.com",
         "Chañar Digital",
         "econojournal.com.ar",
-        "Fuego24",
-        "MejorInformado.com",
-        "Minuto Neuquén"
+        "Flipr.news",
+        "Patagonia Press"
       ],
       "evidenceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
       "items": [
+        {
+          "title": "Elecciones en Neuquén el 14 de febrero: cómo se arman las alianzas en Cutral Co, Añelo, el Chañar y Buta Ranquil - » Cholila Online",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVU0LWU4cVBta0JJM2h4R2VXVEg0TXE2NTAycWlRVWs5MWowWFU2S2Noanc1OFBMTktlT3dxRzhKWFhKWW9OSS0wUGRLSGF1eEhzVkt4Q2duTVV0bDJILU1PSE53VG1kVWtFRWpmdWhSTW1zUkVycFRCdlBnRjd1dkpmeVZuTWtRR0dKNFRRTXFWZWxac255QWc2Z3RiUGtCaFpDTlZmWWxuYUw1Yi01bGd3?oc=5",
+          "publishedAt": "2026-12-19T11:36:00+00:00",
+          "published": "2026-12-19T11:36:00+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVU0LWU4cVBta0JJM2h4R2VXVEg0TXE2NTAycWlRVWs5MWowWFU2S2Noanc1OFBMTktlT3dxRzhKWFhKWW9OSS0wUGRLSGF1eEhzVkt4Q2duTVV0bDJILU1PSE53VG1kVWtFRWpmdWhSTW1zUkVycFRCdlBnRjd1dkpmeVZuTWtRR0dKNFRRTXFWZWxac255QWc2Z3RiUGtCaFpDTlZmWWxuYUw1Yi01bGd3?oc=5\" target=\"_blank\">Elecciones en Neuquén el 14 de febrero: cómo se arman las alianzas en Cutral Co, Añelo, el Chañar y Buta Ranquil</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">» Cholila Online</font>",
+          "source": "» Cholila Online",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\" \"Ruta 7\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-19T18:14:45.938227+00:00",
+          "isNew": true,
+          "titleKey": "elecciones febrero como arman alianzas cutral añelo buta ranquil cholila online",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVU0LWU4cVBta0JJM2h4R2VXVEg0TXE2NTAycWlRVWs5MWowWFU2S2Noanc1OFBMTktlT3dxRzhKWFhKWW9OSS0wUGRLSGF1eEhzVkt4Q2duTVV0bDJILU1PSE53VG1kVWtFRWpmdWhSTW1zUkVycFRCdlBnRjd1dkpmeVZuTWtRR0dKNFRRTXFWZWxac255QWc2Z3RiUGtCaFpDTlZmWWxuYUw1Yi01bGd3?oc=5",
+          "sourcePriority": 3
+        },
         {
           "title": "Elecciones 2027: diez candidatos disputarán la intendencia de San Patricio del Chañar en febrero - Diario Neuquino",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0Nra1VGXzNPcC1NeHEzTEhmOXZaZ0wxbl93VVMxeGJIYmdoeTdZMjRfc0JJVFNFUk5jUXZmM1FzLU9UTVBoZ0F2YTZQYnpvSUpZYWQtUWNpYTlrUVBsSE9WbWRfQlByQko1dzZHZ3FDaTFDTG5SLU9CRUdVUkZXNWhLOXpxM2lpSFZIZlJEMU1RUnJGY3FIMWxOUG12ZWQ2QWtrQV8tQWthZnRJZjAxa1J5dkgxRFF2bXRnNk9RS242azhk?oc=5",
@@ -3260,7 +3342,7 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-19T13:58:20.160858+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "eleccion inedita diez candidatos ponen prueba mapa politico digital",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMzF5YVAyRWR2V2E3bDZQcnRXdkhwTndMejR2LUQzTVhNeXJyeFMwNlBmX0gxSTBWTE00UDEtYWF6NUZoZE1MdG5DSFM5Nm4zeTBsYXdNSzlNZmNWUE9McnluRHY4aUJGSXlxbk42LUlGb3hSanFwTGxMQjlsZ2tRMTR1QkZPSEpKZXpXdm82MTQ5ZERkeWt2cWpBNDNfbTgxSE1YZ3BCaldxMzZjRlFjTFR1dmdRUXA3c3hHTmkwTzdTZ3pJMVdqUGV1TVpWcGlP?oc=5",
           "sourcePriority": 3
@@ -3304,51 +3386,36 @@
           "sourcePriority": 3
         },
         {
-          "title": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar - Fuego24",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamFzMEVaaFBrZV9aa1ZSLWNVSVNBaGhKRWVPc3Jxb0NzSjdFdURlN1JwTGs3MUpvQ1dldGI5ZlNyWnltdDJGUXN5VER2SnJKdVoxcDJsM1E2ZUhScTVjdFMya0VabkJ1S2lHdlotcG5aNW5nXzhVWFRYdzBrWnhxTXR4NG5fY0ZYbTMtbkM1Rk1OUDBpZmNqd1Y2NWRCdnhZMzgzS0M5NkppaHNNRjF3V0VB?oc=5",
-          "publishedAt": "2026-12-17T15:48:15+00:00",
-          "published": "2026-12-17T15:48:15+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQamFzMEVaaFBrZV9aa1ZSLWNVSVNBaGhKRWVPc3Jxb0NzSjdFdURlN1JwTGs3MUpvQ1dldGI5ZlNyWnltdDJGUXN5VER2SnJKdVoxcDJsM1E2ZUhScTVjdFMya0VabkJ1S2lHdlotcG5aNW5nXzhVWFRYdzBrWnhxTXR4NG5fY0ZYbTMtbkM1Rk1OUDBpZmNqd1Y2NWRCdnhZMzgzS0M5NkppaHNNRjF3V0VB?oc=5\" target=\"_blank\">Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fuego24</font>",
-          "source": "Fuego24",
+          "title": "Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor - Flipr.news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUo5LUVTckdfTG1oclF0VWxzdmZjbENfTG5ZaEtHZFdvcWJraGlLZ3lGQ0EyX09ySWtZYW9jNnN2dG14THhLQk52UWVYTGFBMTJpZ0tmOHI2d29Gdnd4U0E5WWhPNjRYRGs3ZVpESFR2ZmwtSnBmMHFiVjB1ckdqck1pVnp6RnhNaGhwTkEzYm5icGl6WjlxQ0doYzVaRDhNMy1BS1RGTTV0ZmVzdUg4UE9JdWN0UzQ4cjAwT3FMMnpSQTJhcGd3dU9CWXNBY2l1WmVjYkNXY19rZmM?oc=5",
+          "publishedAt": "2026-12-19T16:18:56+00:00",
+          "published": "2026-12-19T16:18:56+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUo5LUVTckdfTG1oclF0VWxzdmZjbENfTG5ZaEtHZFdvcWJraGlLZ3lGQ0EyX09ySWtZYW9jNnN2dG14THhLQk52UWVYTGFBMTJpZ0tmOHI2d29Gdnd4U0E5WWhPNjRYRGs3ZVpESFR2ZmwtSnBmMHFiVjB1ckdqck1pVnp6RnhNaGhwTkEzYm5icGl6WjlxQ0doYzVaRDhNMy1BS1RGTTV0ZmVzdUg4UE9JdWN0UzQ4cjAwT3FMMnpSQTJhcGd3dU9CWXNBY2l1WmVjYkNXY19rZmM?oc=5\" target=\"_blank\">Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Flipr.news</font>",
+          "source": "Flipr.news",
           "sourceType": "BUSCADOR / RESPALDO",
           "sourceUrl": "",
           "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\" \"Vaca Muerta\"",
+          "query": "\"San Patricio del Chañar\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-17T16:52:08.896376+00:00",
-          "isNew": false,
-          "titleKey": "conocieron ofertas ejecutar red cloacal fuego24",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamFzMEVaaFBrZV9aa1ZSLWNVSVNBaGhKRWVPc3Jxb0NzSjdFdURlN1JwTGs3MUpvQ1dldGI5ZlNyWnltdDJGUXN5VER2SnJKdVoxcDJsM1E2ZUhScTVjdFMya0VabkJ1S2lHdlotcG5aNW5nXzhVWFRYdzBrWnhxTXR4NG5fY0ZYbTMtbkM1Rk1OUDBpZmNqd1Y2NWRCdnhZMzgzS0M5NkppaHNNRjF3V0VB?oc=5",
-          "sourcePriority": 3
-        },
-        {
-          "title": "Seis empresas buscan ejecutar la red cloacal de San Patricio del Chañar: el presupuesto estimado es de $1.200 - MejorInformado.com",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTdIB4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTQ?oc=5",
-          "publishedAt": "2026-12-17T13:28:23+00:00",
-          "published": "2026-12-17T13:28:23+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTdIB4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTQ?oc=5\" target=\"_blank\">Seis empresas buscan ejecutar la red cloacal de San Patricio del Chañar: el presupuesto estimado es de $1.200</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-          "source": "MejorInformado.com",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\" obra servicio agua gas cloacas",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-19T13:58:20.160858+00:00",
+          "firstSeen": "2026-12-19T18:14:45.938227+00:00",
           "isNew": true,
-          "titleKey": "seis empresas buscan ejecutar red cloacal presupuesto estimado 200 mejorinformado com",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTdIB4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTQ?oc=5",
+          "titleKey": "vuelco hallaron fiat strada dada vuelta sin rastros conductor flipr news",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUo5LUVTckdfTG1oclF0VWxzdmZjbENfTG5ZaEtHZFdvcWJraGlLZ3lGQ0EyX09ySWtZYW9jNnN2dG14THhLQk52UWVYTGFBMTJpZ0tmOHI2d29Gdnd4U0E5WWhPNjRYRGs3ZVpESFR2ZmwtSnBmMHFiVjB1ckdqck1pVnp6RnhNaGhwTkEzYm5icGl6WjlxQ0doYzVaRDhNMy1BS1RGTTV0ZmVzdUg4UE9JdWN0UzQ4cjAwT3FMMnpSQTJhcGd3dU9CWXNBY2l1WmVjYkNXY19rZmM?oc=5",
           "sourcePriority": 3
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": -1,
-      "previousCoverage": 8,
+      "movementDelta": 32,
+      "previousCoverage": 4,
       "newSources": [
-        "Fuego24",
-        "MejorInformado.com",
-        "Minuto Neuquén"
+        "» Cholila Online",
+        "Diario Neuquino",
+        "Neuquen Post",
+        "econojournal.com.ar",
+        "Flipr.news",
+        "Patagonia Press",
+        "Lmneuquen.com"
       ],
       "sourceDiversity": 8,
       "memoryMatched": true,
@@ -3382,54 +3449,76 @@
       }
     },
     {
-      "eventId": "CHA-f386a45c26c5",
-      "title": "San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes - Diario Neuquino",
-      "publishedAt": "2026-12-19T11:06:34+00:00",
-      "firstSeen": "2026-12-18T00:55:56.579211+00:00",
-      "lastSeen": "2026-12-19T11:06:34+00:00",
+      "eventId": "CHA-6d68b4f01451",
+      "title": "Seis empresas buscan ejecutar la red cloacal de San Patricio del Chañar: el presupuesto estimado es de $1.200 - MejorInformado.com",
+      "publishedAt": "2026-12-17T15:48:15+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "lastSeen": "2026-12-17T15:48:15+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "INSTITUCIONES",
-      "movement": 76,
-      "coverage": 2,
-      "sourceCount": 2,
+      "topic": "SERVICIOS",
+      "movement": 79,
+      "coverage": 6,
+      "sourceCount": 5,
       "directSourceCount": 0,
       "territorialAnchors": [
         "san patricio del chañar",
         "el chañar"
       ],
       "sources": [
-        "Diario Neuquino",
-        "Minuto Neuquén"
+        "Fuego24",
+        "MejorInformado.com",
+        "Minuto Neuquén",
+        "Diario Río Negro",
+        "Lmneuquen.com"
       ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTdIB4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTQ?oc=5",
       "items": [
         {
-          "title": "San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes - Diario Neuquino",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5",
-          "publishedAt": "2026-12-19T11:06:34+00:00",
-          "published": "2026-12-19T11:06:34+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5\" target=\"_blank\">San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Neuquino</font>",
-          "source": "Diario Neuquino",
+          "title": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar - Fuego24",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamFzMEVaaFBrZV9aa1ZSLWNVSVNBaGhKRWVPc3Jxb0NzSjdFdURlN1JwTGs3MUpvQ1dldGI5ZlNyWnltdDJGUXN5VER2SnJKdVoxcDJsM1E2ZUhScTVjdFMya0VabkJ1S2lHdlotcG5aNW5nXzhVWFRYdzBrWnhxTXR4NG5fY0ZYbTMtbkM1Rk1OUDBpZmNqd1Y2NWRCdnhZMzgzS0M5NkppaHNNRjF3V0VB?oc=5",
+          "publishedAt": "2026-12-17T15:48:15+00:00",
+          "published": "2026-12-17T15:48:15+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQamFzMEVaaFBrZV9aa1ZSLWNVSVNBaGhKRWVPc3Jxb0NzSjdFdURlN1JwTGs3MUpvQ1dldGI5ZlNyWnltdDJGUXN5VER2SnJKdVoxcDJsM1E2ZUhScTVjdFMya0VabkJ1S2lHdlotcG5aNW5nXzhVWFRYdzBrWnhxTXR4NG5fY0ZYbTMtbkM1Rk1OUDBpZmNqd1Y2NWRCdnhZMzgzS0M5NkppaHNNRjF3V0VB?oc=5\" target=\"_blank\">Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fuego24</font>",
+          "source": "Fuego24",
           "sourceType": "BUSCADOR / RESPALDO",
           "sourceUrl": "",
           "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
+          "query": "\"San Patricio del Chañar\" \"Vaca Muerta\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-19T13:58:20.160858+00:00",
-          "isNew": true,
-          "titleKey": "seis empresas compiten obra cloacal 216 millones beneficiara 347 lotes diario neuquino",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5",
+          "firstSeen": "2026-12-17T16:52:08.896376+00:00",
+          "isNew": false,
+          "titleKey": "conocieron ofertas ejecutar red cloacal fuego24",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamFzMEVaaFBrZV9aa1ZSLWNVSVNBaGhKRWVPc3Jxb0NzSjdFdURlN1JwTGs3MUpvQ1dldGI5ZlNyWnltdDJGUXN5VER2SnJKdVoxcDJsM1E2ZUhScTVjdFMya0VabkJ1S2lHdlotcG5aNW5nXzhVWFRYdzBrWnhxTXR4NG5fY0ZYbTMtbkM1Rk1OUDBpZmNqd1Y2NWRCdnhZMzgzS0M5NkppaHNNRjF3V0VB?oc=5",
           "sourcePriority": 3
         },
         {
-          "title": "Seis empresas compiten por una obra de cloacas en San Patricio del Chañar - Minuto Neuquén",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdFc0UjZBVWpzYmM2NU53eGg5VnlmekhJVGRuZUxybUQtWkRDVFpodmt1dksxMktNZnl6bVRnUld3UUx1SUpnQUxHc3pJRC1Qd0NRV3ZJWlpFd2pNMjdiQmNuVE1XY05ZM0RuMGNUM3V0SmF3X2o4SFFacG5DUk82aXVVNFNhb3c3eWJoeEt6M0JJUmZuYzZ0a3lOV3IyRGRzUjB4X3d1WFhRSXlOc3RrdXcyTVVNMVRZbXVmWmFQVWRCcnB0X2NZa29zQ1lHaDg?oc=5",
-          "publishedAt": "2026-12-18T00:30:00+00:00",
-          "published": "2026-12-18T00:30:00+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNdFc0UjZBVWpzYmM2NU53eGg5VnlmekhJVGRuZUxybUQtWkRDVFpodmt1dksxMktNZnl6bVRnUld3UUx1SUpnQUxHc3pJRC1Qd0NRV3ZJWlpFd2pNMjdiQmNuVE1XY05ZM0RuMGNUM3V0SmF3X2o4SFFacG5DUk82aXVVNFNhb3c3eWJoeEt6M0JJUmZuYzZ0a3lOV3IyRGRzUjB4X3d1WFhRSXlOc3RrdXcyTVVNMVRZbXVmWmFQVWRCcnB0X2NZa29zQ1lHaDg?oc=5\" target=\"_blank\">Seis empresas compiten por una obra de cloacas en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
+          "title": "Seis empresas buscan ejecutar la red cloacal de San Patricio del Chañar: el presupuesto estimado es de $1.200 - MejorInformado.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTdIB4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTQ?oc=5",
+          "publishedAt": "2026-12-17T13:28:23+00:00",
+          "published": "2026-12-17T13:28:23+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTdIB4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTQ?oc=5\" target=\"_blank\">Seis empresas buscan ejecutar la red cloacal de San Patricio del Chañar: el presupuesto estimado es de $1.200</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+          "source": "MejorInformado.com",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\" obra servicio agua gas cloacas",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-19T13:58:20.160858+00:00",
+          "isNew": false,
+          "titleKey": "seis empresas buscan ejecutar red cloacal presupuesto estimado 200 mejorinformado com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTdIB4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTQ?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Condenaron a una mujer por venta de drogas en El Chañar y decomisaron más de $10 millones - Minuto Neuquén",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5",
+          "publishedAt": "2026-12-16T15:00:00+00:00",
+          "published": "2026-12-16T15:00:00+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5\" target=\"_blank\">Condenaron a una mujer por venta de drogas en El Chañar y decomisaron más de $10 millones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
           "source": "Minuto Neuquén",
           "sourceType": "BUSCADOR / RESPALDO",
           "sourceUrl": "",
@@ -3437,75 +3526,12 @@
           "query": "\"San Patricio del Chañar\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-18T00:55:56.579211+00:00",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
           "isNew": false,
-          "titleKey": "seis empresas compiten obra cloacas minuto",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdFc0UjZBVWpzYmM2NU53eGg5VnlmekhJVGRuZUxybUQtWkRDVFpodmt1dksxMktNZnl6bVRnUld3UUx1SUpnQUxHc3pJRC1Qd0NRV3ZJWlpFd2pNMjdiQmNuVE1XY05ZM0RuMGNUM3V0SmF3X2o4SFFacG5DUk82aXVVNFNhb3c3eWJoeEt6M0JJUmZuYzZ0a3lOV3IyRGRzUjB4X3d1WFhRSXlOc3RrdXcyTVVNMVRZbXVmWmFQVWRCcnB0X2NZa29zQ1lHaDg?oc=5",
+          "titleKey": "condenaron mujer venta drogas decomisaron mas millones minuto",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5",
           "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "ACTIVO",
-      "movementDelta": 24,
-      "previousCoverage": 1,
-      "newSources": [
-        "Diario Neuquino"
-      ],
-      "sourceDiversity": 2,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar"
-        ],
-        "sectors": [],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          }
-        ]
-      }
-    },
-    {
-      "eventId": "CHA-8885a2b99ae7",
-      "title": "Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal - Lmneuquen.com",
-      "publishedAt": "2026-12-16T16:36:10+00:00",
-      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-      "lastSeen": "2026-12-16T16:36:10+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "SERVICIOS",
-      "movement": 66,
-      "coverage": 4,
-      "sourceCount": 3,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "san patricio del chañar",
-        "el chañar"
-      ],
-      "sources": [
-        "Diario Río Negro",
-        "Lmneuquen.com",
-        "Chañar Digital"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
-      "items": [
+        },
         {
           "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso - Diario Río Negro",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5",
@@ -3562,35 +3588,19 @@
           "titleKey": "narco coleccionar condenas sumo castigo justicia federal lmneuquen com",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
           "sourcePriority": 3
-        },
-        {
-          "title": "San Patricio del Chañar: rematan los restos de un parque automotor en crisis - Chañar Digital",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
-          "publishedAt": "2026-12-14T20:30:14+00:00",
-          "published": "2026-12-14T20:30:14+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5\" target=\"_blank\">San Patricio del Chañar: rematan los restos de un parque automotor en crisis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-          "source": "Chañar Digital",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-          "isNew": false,
-          "titleKey": "rematan restos parque automotor crisis digital",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
-          "sourcePriority": 3
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 50,
+      "movementDelta": 63,
       "previousCoverage": 1,
       "newSources": [
+        "Fuego24",
+        "MejorInformado.com",
+        "Minuto Neuquén",
         "Diario Río Negro",
         "Lmneuquen.com"
       ],
-      "sourceDiversity": 3,
+      "sourceDiversity": 5,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3622,6 +3632,192 @@
       }
     },
     {
+      "eventId": "CHA-f386a45c26c5",
+      "title": "San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes - Diario Neuquino",
+      "publishedAt": "2026-12-19T11:06:34+00:00",
+      "firstSeen": "2026-12-18T00:55:56.579211+00:00",
+      "lastSeen": "2026-12-19T11:06:34+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "INSTITUCIONES",
+      "movement": 75,
+      "coverage": 2,
+      "sourceCount": 2,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar"
+      ],
+      "sources": [
+        "Diario Neuquino",
+        "Minuto Neuquén"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5",
+      "items": [
+        {
+          "title": "San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes - Diario Neuquino",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5",
+          "publishedAt": "2026-12-19T11:06:34+00:00",
+          "published": "2026-12-19T11:06:34+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5\" target=\"_blank\">San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Neuquino</font>",
+          "source": "Diario Neuquino",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-19T13:58:20.160858+00:00",
+          "isNew": false,
+          "titleKey": "seis empresas compiten obra cloacal 216 millones beneficiara 347 lotes diario neuquino",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Seis empresas compiten por una obra de cloacas en San Patricio del Chañar - Minuto Neuquén",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdFc0UjZBVWpzYmM2NU53eGg5VnlmekhJVGRuZUxybUQtWkRDVFpodmt1dksxMktNZnl6bVRnUld3UUx1SUpnQUxHc3pJRC1Qd0NRV3ZJWlpFd2pNMjdiQmNuVE1XY05ZM0RuMGNUM3V0SmF3X2o4SFFacG5DUk82aXVVNFNhb3c3eWJoeEt6M0JJUmZuYzZ0a3lOV3IyRGRzUjB4X3d1WFhRSXlOc3RrdXcyTVVNMVRZbXVmWmFQVWRCcnB0X2NZa29zQ1lHaDg?oc=5",
+          "publishedAt": "2026-12-18T00:30:00+00:00",
+          "published": "2026-12-18T00:30:00+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNdFc0UjZBVWpzYmM2NU53eGg5VnlmekhJVGRuZUxybUQtWkRDVFpodmt1dksxMktNZnl6bVRnUld3UUx1SUpnQUxHc3pJRC1Qd0NRV3ZJWlpFd2pNMjdiQmNuVE1XY05ZM0RuMGNUM3V0SmF3X2o4SFFacG5DUk82aXVVNFNhb3c3eWJoeEt6M0JJUmZuYzZ0a3lOV3IyRGRzUjB4X3d1WFhRSXlOc3RrdXcyTVVNMVRZbXVmWmFQVWRCcnB0X2NZa29zQ1lHaDg?oc=5\" target=\"_blank\">Seis empresas compiten por una obra de cloacas en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minuto Neuquén</font>",
+          "source": "Minuto Neuquén",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-18T00:55:56.579211+00:00",
+          "isNew": false,
+          "titleKey": "seis empresas compiten obra cloacas minuto",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdFc0UjZBVWpzYmM2NU53eGg5VnlmekhJVGRuZUxybUQtWkRDVFpodmt1dksxMktNZnl6bVRnUld3UUx1SUpnQUxHc3pJRC1Qd0NRV3ZJWlpFd2pNMjdiQmNuVE1XY05ZM0RuMGNUM3V0SmF3X2o4SFFacG5DUk82aXVVNFNhb3c3eWJoeEt6M0JJUmZuYzZ0a3lOV3IyRGRzUjB4X3d1WFhRSXlOc3RrdXcyTVVNMVRZbXVmWmFQVWRCcnB0X2NZa29zQ1lHaDg?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "ACTIVO",
+      "movementDelta": -1,
+      "previousCoverage": 2,
+      "newSources": [],
+      "sourceDiversity": 2,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-417f77ce9fa1",
+      "title": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 - Neuquén Al Instante",
+      "publishedAt": "2026-12-18T19:29:39+00:00",
+      "firstSeen": "2026-12-19T18:14:45.938227+00:00",
+      "lastSeen": "2026-12-18T19:29:39+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "PRODUCCIÓN",
+      "movement": 55,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar",
+        "viñedo",
+        "viñedos"
+      ],
+      "sources": [
+        "Neuquén Al Instante"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZF8xUjJueTg4Y0VsUVJoYk4wLWNUWjJEY0FIWDM1R09lTUxJdTBQTzJwOEF3WUlfMEtNU3diS3RkZmpQWFJlVXZjdUF6dkh0amlpVmdhN1N3M1pYa0hCNUxwOS1jQnFxMndXVDBBVDVON3VnVDc3eTZkOWF5NVpxaUZSUENBeVY5QmJJWWNWdzlFT3JBV3hqSWFBbUNfc1cybTZqemxsMW9wOUFaajVsN3dGR0tRRmhyekE1eVIxS2FnY1d0TFNGc1BqRkd2cUFuejg5NlhzUk14SS1nTkxTLUstSlJpZVZ3VFRDMmZLbUpEMW42RFlNVy1JamrSAYICQVVfeXFMUFFDWFVacWJNeXY5ZEEwUnpEeEJQcjVHcTNybUNfbzdRTm1RcDFjWnY0dG9tOFByYlZzR2dqdENoclBkZ0NkVUExemtwSlhELS1jOVlkZU1wZ3JMTWJyc3VzX2ZzNkVYZVFsV2Jzc0ZGY1lyeEFJRzB6eS1XRFpMZDVwZ1F3T0NvSDZ5OHh4MnFmb0pzNVRSSTI2Q1VVblJab0F4dVY5b3F3SGZVT204MVlVcngzLVhFZjR2YWRhdkpPR2E2ZE9KWFB4YnhsaGRXY2hrTTVNN1NoaGI4UWRldzBUWTBFa2ZCNi12dFQ5b3JpbENWM0RLRjJONnZreHd2aW5R?oc=5",
+      "items": [
+        {
+          "title": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 - Neuquén Al Instante",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZF8xUjJueTg4Y0VsUVJoYk4wLWNUWjJEY0FIWDM1R09lTUxJdTBQTzJwOEF3WUlfMEtNU3diS3RkZmpQWFJlVXZjdUF6dkh0amlpVmdhN1N3M1pYa0hCNUxwOS1jQnFxMndXVDBBVDVON3VnVDc3eTZkOWF5NVpxaUZSUENBeVY5QmJJWWNWdzlFT3JBV3hqSWFBbUNfc1cybTZqemxsMW9wOUFaajVsN3dGR0tRRmhyekE1eVIxS2FnY1d0TFNGc1BqRkd2cUFuejg5NlhzUk14SS1nTkxTLUstSlJpZVZ3VFRDMmZLbUpEMW42RFlNVy1JamrSAYICQVVfeXFMUFFDWFVacWJNeXY5ZEEwUnpEeEJQcjVHcTNybUNfbzdRTm1RcDFjWnY0dG9tOFByYlZzR2dqdENoclBkZ0NkVUExemtwSlhELS1jOVlkZU1wZ3JMTWJyc3VzX2ZzNkVYZVFsV2Jzc0ZGY1lyeEFJRzB6eS1XRFpMZDVwZ1F3T0NvSDZ5OHh4MnFmb0pzNVRSSTI2Q1VVblJab0F4dVY5b3F3SGZVT204MVlVcngzLVhFZjR2YWRhdkpPR2E2ZE9KWFB4YnhsaGRXY2hrTTVNN1NoaGI4UWRldzBUWTBFa2ZCNi12dFQ5b3JpbENWM0RLRjJONnZreHd2aW5R?oc=5",
+          "publishedAt": "2026-12-18T19:29:39+00:00",
+          "published": "2026-12-18T19:29:39+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZF8xUjJueTg4Y0VsUVJoYk4wLWNUWjJEY0FIWDM1R09lTUxJdTBQTzJwOEF3WUlfMEtNU3diS3RkZmpQWFJlVXZjdUF6dkh0amlpVmdhN1N3M1pYa0hCNUxwOS1jQnFxMndXVDBBVDVON3VnVDc3eTZkOWF5NVpxaUZSUENBeVY5QmJJWWNWdzlFT3JBV3hqSWFBbUNfc1cybTZqemxsMW9wOUFaajVsN3dGR0tRRmhyekE1eVIxS2FnY1d0TFNGc1BqRkd2cUFuejg5NlhzUk14SS1nTkxTLUstSlJpZVZ3VFRDMmZLbUpEMW42RFlNVy1JamrSAYICQVVfeXFMUFFDWFVacWJNeXY5ZEEwUnpEeEJQcjVHcTNybUNfbzdRTm1RcDFjWnY0dG9tOFByYlZzR2dqdENoclBkZ0NkVUExemtwSlhELS1jOVlkZU1wZ3JMTWJyc3VzX2ZzNkVYZVFsV2Jzc0ZGY1lyeEFJRzB6eS1XRFpMZDVwZ1F3T0NvSDZ5OHh4MnFmb0pzNVRSSTI2Q1VVblJab0F4dVY5b3F3SGZVT204MVlVcngzLVhFZjR2YWRhdkpPR2E2ZE9KWFB4YnhsaGRXY2hrTTVNN1NoaGI4UWRldzBUWTBFa2ZCNi12dFQ5b3JpbENWM0RLRjJONnZreHd2aW5R?oc=5\" target=\"_blank\">Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
+          "source": "Neuquén Al Instante",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\" Neuquén",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-19T18:14:45.938227+00:00",
+          "isNew": true,
+          "titleKey": "bodega malma despide año sunset entre viñedos entradas desde 000 instante",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZF8xUjJueTg4Y0VsUVJoYk4wLWNUWjJEY0FIWDM1R09lTUxJdTBQTzJwOEF3WUlfMEtNU3diS3RkZmpQWFJlVXZjdUF6dkh0amlpVmdhN1N3M1pYa0hCNUxwOS1jQnFxMndXVDBBVDVON3VnVDc3eTZkOWF5NVpxaUZSUENBeVY5QmJJWWNWdzlFT3JBV3hqSWFBbUNfc1cybTZqemxsMW9wOUFaajVsN3dGR0tRRmhyekE1eVIxS2FnY1d0TFNGc1BqRkd2cUFuejg5NlhzUk14SS1nTkxTLUstSlJpZVZ3VFRDMmZLbUpEMW42RFlNVy1JamrSAYICQVVfeXFMUFFDWFVacWJNeXY5ZEEwUnpEeEJQcjVHcTNybUNfbzdRTm1RcDFjWnY0dG9tOFByYlZzR2dqdENoclBkZ0NkVUExemtwSlhELS1jOVlkZU1wZ3JMTWJyc3VzX2ZzNkVYZVFsV2Jzc0ZGY1lyeEFJRzB6eS1XRFpMZDVwZ1F3T0NvSDZ5OHh4MnFmb0pzNVRSSTI2Q1VVblJab0F4dVY5b3F3SGZVT204MVlVcngzLVhFZjR2YWRhdkpPR2E2ZE9KWFB4YnhsaGRXY2hrTTVNN1NoaGI4UWRldzBUWTBFa2ZCNi12dFQ5b3JpbENWM0RLRjJONnZreHd2aW5R?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "EMERGENTE",
+      "movementDelta": 39,
+      "previousCoverage": 1,
+      "newSources": [],
+      "sourceDiversity": 1,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar",
+          "Bodegas y viñedos"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [
+          "Bodegas y viñedos"
+        ],
+        "path": "San Patricio del Chañar → Bodegas y viñedos",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          },
+          {
+            "node": "Bodegas y viñedos",
+            "level": "produccion",
+            "evidence": "TEXTUAL"
+          }
+        ]
+      }
+    },
+    {
       "eventId": "CHA-fe2c502fd28e",
       "title": "Recuperaron una moto robada en un operativo policial en el Parque Industrial de San Patricio del Chañar - ANBariloche",
       "publishedAt": "2026-12-16T13:18:50+00:00",
@@ -3631,7 +3827,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 41,
+      "movement": 40,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3666,7 +3862,7 @@
         }
       ],
       "lifecycle": "SOSTENIDO",
-      "movementDelta": -2,
+      "movementDelta": -1,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3718,7 +3914,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 35,
+      "movement": 34,
       "coverage": 2,
       "sourceCount": 2,
       "directSourceCount": 0,
@@ -3773,13 +3969,93 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "SOSTENIDO",
-      "movementDelta": -2,
+      "lifecycle": "RECIENTE",
+      "movementDelta": -1,
       "previousCoverage": 2,
       "newSources": [
         "Neuquén Al Instante"
       ],
       "sourceDiversity": 2,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar"
+        ],
+        "sectors": [],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-49f2bf6d5dcb",
+      "title": "San Patricio del Chañar: rematan los restos de un parque automotor en crisis - Chañar Digital",
+      "publishedAt": "2026-12-14T20:30:14+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "lastSeen": "2026-12-14T20:30:14+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "SERVICIOS",
+      "movement": 29,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "san patricio del chañar",
+        "el chañar"
+      ],
+      "sources": [
+        "Chañar Digital"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
+      "items": [
+        {
+          "title": "San Patricio del Chañar: rematan los restos de un parque automotor en crisis - Chañar Digital",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
+          "publishedAt": "2026-12-14T20:30:14+00:00",
+          "published": "2026-12-14T20:30:14+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5\" target=\"_blank\">San Patricio del Chañar: rematan los restos de un parque automotor en crisis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+          "source": "Chañar Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": false,
+          "titleKey": "rematan restos parque automotor crisis digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "RECIENTE",
+      "movementDelta": 13,
+      "previousCoverage": 1,
+      "newSources": [
+        "Chañar Digital"
+      ],
+      "sourceDiversity": 1,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3845,7 +4121,7 @@
           "sourceType": "BUSCADOR / RESPALDO",
           "sourceUrl": "",
           "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
+          "query": "\"San Patricio del Chañar\" \"Vaca Muerta\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-19T07:39:16.944153+00:00",
@@ -3855,13 +4131,15 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "RECIENTE",
+      "lifecycle": "ACTIVO",
       "movementDelta": 0,
-      "previousCoverage": 1,
-      "newSources": [],
+      "previousCoverage": 0,
+      "newSources": [
+        "Neuquén Al Instante"
+      ],
       "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
+      "memoryMatched": false,
+      "isNew": true,
       "view": "INCIDENCIA",
       "incidenceEligible": true,
       "signalReason": "reservado a incidencia territorial",
@@ -3933,15 +4211,15 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "RECIENTE",
+      "lifecycle": "ACTIVO",
       "movementDelta": 0,
-      "previousCoverage": 1,
+      "previousCoverage": 0,
       "newSources": [
         "Chañar Digital"
       ],
       "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
+      "memoryMatched": false,
+      "isNew": true,
       "view": "INCIDENCIA",
       "incidenceEligible": true,
       "signalReason": "reservado a incidencia territorial",
@@ -4013,8 +4291,8 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "RECIENTE",
-      "movementDelta": -28,
+      "lifecycle": "SIN NUEVA COBERTURA",
+      "movementDelta": 0,
       "previousCoverage": 1,
       "newSources": [
         "Chañar Digital"
@@ -4056,7 +4334,8 @@
             "evidence": "TEXTUAL"
           }
         ]
-      }
+      },
+      "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
     },
     {
       "eventId": "CHA-6c9744293869",
@@ -4307,6 +4586,82 @@
   ],
   "items": [
     {
+      "title": "Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor - Flipr.news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUo5LUVTckdfTG1oclF0VWxzdmZjbENfTG5ZaEtHZFdvcWJraGlLZ3lGQ0EyX09ySWtZYW9jNnN2dG14THhLQk52UWVYTGFBMTJpZ0tmOHI2d29Gdnd4U0E5WWhPNjRYRGs3ZVpESFR2ZmwtSnBmMHFiVjB1ckdqck1pVnp6RnhNaGhwTkEzYm5icGl6WjlxQ0doYzVaRDhNMy1BS1RGTTV0ZmVzdUg4UE9JdWN0UzQ4cjAwT3FMMnpSQTJhcGd3dU9CWXNBY2l1WmVjYkNXY19rZmM?oc=5",
+      "publishedAt": "2026-12-19T16:18:56+00:00",
+      "published": "2026-12-19T16:18:56+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUo5LUVTckdfTG1oclF0VWxzdmZjbENfTG5ZaEtHZFdvcWJraGlLZ3lGQ0EyX09ySWtZYW9jNnN2dG14THhLQk52UWVYTGFBMTJpZ0tmOHI2d29Gdnd4U0E5WWhPNjRYRGs3ZVpESFR2ZmwtSnBmMHFiVjB1ckdqck1pVnp6RnhNaGhwTkEzYm5icGl6WjlxQ0doYzVaRDhNMy1BS1RGTTV0ZmVzdUg4UE9JdWN0UzQ4cjAwT3FMMnpSQTJhcGd3dU9CWXNBY2l1WmVjYkNXY19rZmM?oc=5\" target=\"_blank\">Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Flipr.news</font>",
+      "source": "Flipr.news",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-19T18:14:45.938227+00:00",
+      "isNew": true,
+      "titleKey": "vuelco hallaron fiat strada dada vuelta sin rastros conductor flipr news",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUo5LUVTckdfTG1oclF0VWxzdmZjbENfTG5ZaEtHZFdvcWJraGlLZ3lGQ0EyX09ySWtZYW9jNnN2dG14THhLQk52UWVYTGFBMTJpZ0tmOHI2d29Gdnd4U0E5WWhPNjRYRGs3ZVpESFR2ZmwtSnBmMHFiVjB1ckdqck1pVnp6RnhNaGhwTkEzYm5icGl6WjlxQ0doYzVaRDhNMy1BS1RGTTV0ZmVzdUg4UE9JdWN0UzQ4cjAwT3FMMnpSQTJhcGd3dU9CWXNBY2l1WmVjYkNXY19rZmM?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Misterio en El Chañar: hallaron una camioneta dada vuelta y sin ocupantes - Patagonia Press",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2RPODZEOE1wR3ZoMW0zdkxfblRYU0ZBQ1VtdlFnN1J1dWlxNGhTLXJmS1RES1dKQmJhMnJkZTh1ZEtuQkcxZVZEd3g0T294Mi1PMzFEWmh2ZUszMkV5TUctaVFvMTZHQjR3RnRIS24zbzZ0b2ZrNXZvWU85WTNkVEpLMXV1NmVCOVR0MS1acmEzM3BNWG4zZERwZUtjVHZEWXpIYTdkSHIzbS02S0lnS2QzSk9vTGZQcDY4VkJOZnlYb2YxakNGQ0RyMGtTdw?oc=5",
+      "publishedAt": "2026-12-19T15:12:59+00:00",
+      "published": "2026-12-19T15:12:59+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2RPODZEOE1wR3ZoMW0zdkxfblRYU0ZBQ1VtdlFnN1J1dWlxNGhTLXJmS1RES1dKQmJhMnJkZTh1ZEtuQkcxZVZEd3g0T294Mi1PMzFEWmh2ZUszMkV5TUctaVFvMTZHQjR3RnRIS24zbzZ0b2ZrNXZvWU85WTNkVEpLMXV1NmVCOVR0MS1acmEzM3BNWG4zZERwZUtjVHZEWXpIYTdkSHIzbS02S0lnS2QzSk9vTGZQcDY4VkJOZnlYb2YxakNGQ0RyMGtTdw?oc=5\" target=\"_blank\">Misterio en El Chañar: hallaron una camioneta dada vuelta y sin ocupantes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patagonia Press</font>",
+      "source": "Patagonia Press",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-19T18:14:45.938227+00:00",
+      "isNew": true,
+      "titleKey": "misterio hallaron camioneta dada vuelta sin ocupantes patagonia press",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2RPODZEOE1wR3ZoMW0zdkxfblRYU0ZBQ1VtdlFnN1J1dWlxNGhTLXJmS1RES1dKQmJhMnJkZTh1ZEtuQkcxZVZEd3g0T294Mi1PMzFEWmh2ZUszMkV5TUctaVFvMTZHQjR3RnRIS24zbzZ0b2ZrNXZvWU85WTNkVEpLMXV1NmVCOVR0MS1acmEzM3BNWG4zZERwZUtjVHZEWXpIYTdkSHIzbS02S0lnS2QzSk9vTGZQcDY4VkJOZnlYb2YxakNGQ0RyMGtTdw?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor - MejorInformado.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5",
+      "publishedAt": "2026-12-19T15:06:30+00:00",
+      "published": "2026-12-19T15:06:30+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5\" target=\"_blank\">Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+      "source": "MejorInformado.com",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-19T18:14:45.938227+00:00",
+      "isNew": true,
+      "titleKey": "vuelco hallaron fiat strada dada vuelta sin rastros conductor mejorinformado com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Elecciones en Neuquén el 14 de febrero: cómo se arman las alianzas en Cutral Co, Añelo, el Chañar y Buta Ranquil - » Cholila Online",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVU0LWU4cVBta0JJM2h4R2VXVEg0TXE2NTAycWlRVWs5MWowWFU2S2Noanc1OFBMTktlT3dxRzhKWFhKWW9OSS0wUGRLSGF1eEhzVkt4Q2duTVV0bDJILU1PSE53VG1kVWtFRWpmdWhSTW1zUkVycFRCdlBnRjd1dkpmeVZuTWtRR0dKNFRRTXFWZWxac255QWc2Z3RiUGtCaFpDTlZmWWxuYUw1Yi01bGd3?oc=5",
+      "publishedAt": "2026-12-19T11:36:00+00:00",
+      "published": "2026-12-19T11:36:00+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVU0LWU4cVBta0JJM2h4R2VXVEg0TXE2NTAycWlRVWs5MWowWFU2S2Noanc1OFBMTktlT3dxRzhKWFhKWW9OSS0wUGRLSGF1eEhzVkt4Q2duTVV0bDJILU1PSE53VG1kVWtFRWpmdWhSTW1zUkVycFRCdlBnRjd1dkpmeVZuTWtRR0dKNFRRTXFWZWxac255QWc2Z3RiUGtCaFpDTlZmWWxuYUw1Yi01bGd3?oc=5\" target=\"_blank\">Elecciones en Neuquén el 14 de febrero: cómo se arman las alianzas en Cutral Co, Añelo, el Chañar y Buta Ranquil</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">» Cholila Online</font>",
+      "source": "» Cholila Online",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\" \"Ruta 7\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-19T18:14:45.938227+00:00",
+      "isNew": true,
+      "titleKey": "elecciones febrero como arman alianzas cutral añelo buta ranquil cholila online",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVU0LWU4cVBta0JJM2h4R2VXVEg0TXE2NTAycWlRVWs5MWowWFU2S2Noanc1OFBMTktlT3dxRzhKWFhKWW9OSS0wUGRLSGF1eEhzVkt4Q2duTVV0bDJILU1PSE53VG1kVWtFRWpmdWhSTW1zUkVycFRCdlBnRjd1dkpmeVZuTWtRR0dKNFRRTXFWZWxac255QWc2Z3RiUGtCaFpDTlZmWWxuYUw1Yi01bGd3?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes - Diario Neuquino",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5",
       "publishedAt": "2026-12-19T11:06:34+00:00",
@@ -4320,7 +4675,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-19T13:58:20.160858+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "seis empresas compiten obra cloacal 216 millones beneficiara 347 lotes diario neuquino",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcHBCdDRJQkptX1JFTDZ0bUtRa1hoeWxkbTJjYm5Fd3prR3pSM0tWc1JzX0VhMGNWbkFkTUFTNElQTDcxb0hyWVVwWWZuY3RCcl9zeW9QczZiYkhyLTR3cUpTWjlLYl9SU3FiVTRNUzc1WTQ5Ynhpc0t2TnhWZlRNRkxqVGdVbVAwakMtMFZvVm5Qb2FOM1laendQekZoTmtsSHg5RXBhd2V4X3NlWDFoNWo5bkhDcXFpaHJHb0c5OEpKNWpBYXE3cm9Qcm9jUVBPVVBNNnVKSUVHN3Vq?oc=5",
       "sourcePriority": 3
@@ -4342,6 +4697,25 @@
       "isNew": false,
       "titleKey": "elecciones 2027 diez candidatos disputaran intendencia febrero diario neuquino",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0Nra1VGXzNPcC1NeHEzTEhmOXZaZ0wxbl93VVMxeGJIYmdoeTdZMjRfc0JJVFNFUk5jUXZmM1FzLU9UTVBoZ0F2YTZQYnpvSUpZYWQtUWNpYTlrUVBsSE9WbWRfQlByQko1dzZHZ3FDaTFDTG5SLU9CRUdVUkZXNWhLOXpxM2lpSFZIZlJEMU1RUnJGY3FIMWxOUG12ZWQ2QWtrQV8tQWthZnRJZjAxa1J5dkgxRFF2bXRnNk9RS242azhk?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 - Neuquén Al Instante",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZF8xUjJueTg4Y0VsUVJoYk4wLWNUWjJEY0FIWDM1R09lTUxJdTBQTzJwOEF3WUlfMEtNU3diS3RkZmpQWFJlVXZjdUF6dkh0amlpVmdhN1N3M1pYa0hCNUxwOS1jQnFxMndXVDBBVDVON3VnVDc3eTZkOWF5NVpxaUZSUENBeVY5QmJJWWNWdzlFT3JBV3hqSWFBbUNfc1cybTZqemxsMW9wOUFaajVsN3dGR0tRRmhyekE1eVIxS2FnY1d0TFNGc1BqRkd2cUFuejg5NlhzUk14SS1nTkxTLUstSlJpZVZ3VFRDMmZLbUpEMW42RFlNVy1JamrSAYICQVVfeXFMUFFDWFVacWJNeXY5ZEEwUnpEeEJQcjVHcTNybUNfbzdRTm1RcDFjWnY0dG9tOFByYlZzR2dqdENoclBkZ0NkVUExemtwSlhELS1jOVlkZU1wZ3JMTWJyc3VzX2ZzNkVYZVFsV2Jzc0ZGY1lyeEFJRzB6eS1XRFpMZDVwZ1F3T0NvSDZ5OHh4MnFmb0pzNVRSSTI2Q1VVblJab0F4dVY5b3F3SGZVT204MVlVcngzLVhFZjR2YWRhdkpPR2E2ZE9KWFB4YnhsaGRXY2hrTTVNN1NoaGI4UWRldzBUWTBFa2ZCNi12dFQ5b3JpbENWM0RLRjJONnZreHd2aW5R?oc=5",
+      "publishedAt": "2026-12-18T19:29:39+00:00",
+      "published": "2026-12-18T19:29:39+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZF8xUjJueTg4Y0VsUVJoYk4wLWNUWjJEY0FIWDM1R09lTUxJdTBQTzJwOEF3WUlfMEtNU3diS3RkZmpQWFJlVXZjdUF6dkh0amlpVmdhN1N3M1pYa0hCNUxwOS1jQnFxMndXVDBBVDVON3VnVDc3eTZkOWF5NVpxaUZSUENBeVY5QmJJWWNWdzlFT3JBV3hqSWFBbUNfc1cybTZqemxsMW9wOUFaajVsN3dGR0tRRmhyekE1eVIxS2FnY1d0TFNGc1BqRkd2cUFuejg5NlhzUk14SS1nTkxTLUstSlJpZVZ3VFRDMmZLbUpEMW42RFlNVy1JamrSAYICQVVfeXFMUFFDWFVacWJNeXY5ZEEwUnpEeEJQcjVHcTNybUNfbzdRTm1RcDFjWnY0dG9tOFByYlZzR2dqdENoclBkZ0NkVUExemtwSlhELS1jOVlkZU1wZ3JMTWJyc3VzX2ZzNkVYZVFsV2Jzc0ZGY1lyeEFJRzB6eS1XRFpMZDVwZ1F3T0NvSDZ5OHh4MnFmb0pzNVRSSTI2Q1VVblJab0F4dVY5b3F3SGZVT204MVlVcngzLVhFZjR2YWRhdkpPR2E2ZE9KWFB4YnhsaGRXY2hrTTVNN1NoaGI4UWRldzBUWTBFa2ZCNi12dFQ5b3JpbENWM0RLRjJONnZreHd2aW5R?oc=5\" target=\"_blank\">Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neuquén Al Instante</font>",
+      "source": "Neuquén Al Instante",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\" Neuquén",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-19T18:14:45.938227+00:00",
+      "isNew": true,
+      "titleKey": "bodega malma despide año sunset entre viñedos entradas desde 000 instante",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZF8xUjJueTg4Y0VsUVJoYk4wLWNUWjJEY0FIWDM1R09lTUxJdTBQTzJwOEF3WUlfMEtNU3diS3RkZmpQWFJlVXZjdUF6dkh0amlpVmdhN1N3M1pYa0hCNUxwOS1jQnFxMndXVDBBVDVON3VnVDc3eTZkOWF5NVpxaUZSUENBeVY5QmJJWWNWdzlFT3JBV3hqSWFBbUNfc1cybTZqemxsMW9wOUFaajVsN3dGR0tRRmhyekE1eVIxS2FnY1d0TFNGc1BqRkd2cUFuejg5NlhzUk14SS1nTkxTLUstSlJpZVZ3VFRDMmZLbUpEMW42RFlNVy1JamrSAYICQVVfeXFMUFFDWFVacWJNeXY5ZEEwUnpEeEJQcjVHcTNybUNfbzdRTm1RcDFjWnY0dG9tOFByYlZzR2dqdENoclBkZ0NkVUExemtwSlhELS1jOVlkZU1wZ3JMTWJyc3VzX2ZzNkVYZVFsV2Jzc0ZGY1lyeEFJRzB6eS1XRFpMZDVwZ1F3T0NvSDZ5OHh4MnFmb0pzNVRSSTI2Q1VVblJab0F4dVY5b3F3SGZVT204MVlVcngzLVhFZjR2YWRhdkpPR2E2ZE9KWFB4YnhsaGRXY2hrTTVNN1NoaGI4UWRldzBUWTBFa2ZCNi12dFQ5b3JpbENWM0RLRjJONnZreHd2aW5R?oc=5",
       "sourcePriority": 3
     },
     {
@@ -4415,7 +4789,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-19T13:58:20.160858+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "eleccion inedita diez candidatos ponen prueba mapa politico digital",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMzF5YVAyRWR2V2E3bDZQcnRXdkhwTndMejR2LUQzTVhNeXJyeFMwNlBmX0gxSTBWTE00UDEtYWF6NUZoZE1MdG5DSFM5Nm4zeTBsYXdNSzlNZmNWUE9McnluRHY4aUJGSXlxbk42LUlGb3hSanFwTGxMQjlsZ2tRMTR1QkZPSEpKZXpXdm82MTQ5ZERkeWt2cWpBNDNfbTgxSE1YZ3BCaldxMzZjRlFjTFR1dmdRUXA3c3hHTmkwTzdTZ3pJMVdqUGV1TVpWcGlP?oc=5",
       "sourcePriority": 3
@@ -4472,7 +4846,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-19T13:58:20.160858+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "seis empresas buscan ejecutar red cloacal presupuesto estimado 200 mejorinformado com",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTdIB4AFBVV95cUxNbHRpTUVoN3lBN0V5elRvR0FocXdISDFfZ0h4WXl6ZU9tczY2Q3BOX25rUm5YdHNWX28wUVZrZUhCMUU3TVRHU0QtTUdFdmRCbzNiZnQ1Yzk0VTRJTXc4ajIwdkZMTWlkUzRpTzZsYWF1RHdwSURJUjZscHpFd091UjJuSnF5YzJaVjVmMmY4bHVNZUJaTDJlMGY0V2hLbHVLbUVBVkdacVUtTF81WmcyZ0g2SU0wWm5nQ3YwSnlpYkZlTDk3cTdaRUpZd2NkcmxoWUR6c1ZTRzRzSklzTGUtTQ?oc=5",
       "sourcePriority": 3
@@ -4677,7 +5051,7 @@
       "sourceType": "BUSCADOR / RESPALDO",
       "sourceUrl": "",
       "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
+      "query": "\"San Patricio del Chañar\" \"Vaca Muerta\"",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-19T07:39:16.944153+00:00",
@@ -4704,30 +5078,11 @@
       "titleKey": "cerveza obtuvo medalla plata copa patagonica digital",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
       "sourcePriority": 3
-    },
-    {
-      "title": "San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal - Chañar Digital",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
-      "publishedAt": "2026-12-05T16:57:33+00:00",
-      "published": "2026-12-05T16:57:33+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5\" target=\"_blank\">San Patricio del Chañar inauguró una nueva posta policial en el acceso al balneario municipal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-      "source": "Chañar Digital",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-      "isNew": false,
-      "titleKey": "inauguro nueva posta policial acceso balneario municipal digital",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXZ5VWk3d00tTEF5SEQyQjNLOUduS1psZ1RqOWZzcjNGa050V1hjMURzSHhhVHZBMTJQOEh3NFZqVXdENFNIRTlPSVNidDZfQTByX1M5ZmQ4a0lkT3FuNFpDR1hfbUg2Rm8zY2Y4ektRX2ZvR0JqYnNCRnNXVVpXWTFlMFRETE8tUVRlWUlZLWE0aEV3c09jakhTV2lBV19BSFA5a3lWdDl3ZVUtZ1hzU0tpS1QtQWpzRk1hdU0xNVhVX2pGVTZUWFJvb2dsVWFGcDF5VEROUldnWmFuNU4wcA?oc=5",
-      "sourcePriority": 3
     }
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-19T13:58:29.235600+00:00",
+    "generatedAt": "2026-12-19T18:14:55.001332+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4754,7 +5109,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 11
+        "eventCount": 13
       },
       {
         "id": "rio-neuquen",
@@ -5226,7 +5581,7 @@
           "bodega del fin del mundo",
           "bodega malma"
         ],
-        "eventCount": 0
+        "eventCount": 1
       },
       {
         "id": "balneario",
@@ -5269,6 +5624,13 @@
         "evidence": "menciones de ambos nodos dentro del mismo hecho"
       },
       {
+        "from": "bodegas",
+        "to": "spc",
+        "relation": "COOCURRENCIA_TEXTUAL",
+        "eventCount": 1,
+        "evidence": "menciones de ambos nodos dentro del mismo hecho"
+      },
+      {
         "from": "loteo-social",
         "to": "spc",
         "relation": "COOCURRENCIA_TEXTUAL",
@@ -5284,13 +5646,16 @@
       }
     ],
     "eventNodes": {
-      "CHA-f29f9a2b8b81": [
+      "CHA-c4c4e6a58b14": [
+        "spc"
+      ],
+      "CHA-6d68b4f01451": [
         "spc"
       ],
       "CHA-f386a45c26c5": [
         "spc"
       ],
-      "CHA-8885a2b99ae7": [
+      "CHA-417f77ce9fa1": [
         "spc"
       ],
       "CHA-fe2c502fd28e": [
@@ -5300,7 +5665,7 @@
       "CHA-0367563122db": [
         "spc"
       ],
-      "CHA-417f77ce9fa1": [
+      "CHA-49f2bf6d5dcb": [
         "spc"
       ],
       "CHA-c29d66b7c79c": [
@@ -5334,9 +5699,9 @@
     },
     "stats": {
       "nodes": 46,
-      "activeNodes": 4,
-      "edges": 3,
-      "eventsLinked": 11,
+      "activeNodes": 5,
+      "edges": 4,
+      "eventsLinked": 12,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
       "eventsWithSectors": 2,
@@ -5349,24 +5714,24 @@
         "barrio": 0,
         "institucion": 0,
         "servicio": 0,
-        "produccion": 0,
+        "produccion": 1,
         "espacio": 1
       }
     }
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-19T13:58:29.268768+00:00",
+    "updatedAt": "2026-12-19T18:14:55.048347+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 11,
-    "coverage": 25,
-    "coveragePerFact": 2.27,
-    "directAnchorFacts": 11,
+    "facts": 13,
+    "coverage": 30,
+    "coveragePerFact": 2.31,
+    "directAnchorFacts": 13,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 2,
-    "territorySpecificPct": 18.2,
+    "territorySpecificPct": 15.4,
     "averageSourcesPerFact": 2.0,
-    "activeTerritorialNodes": 4,
+    "activeTerritorialNodes": 5,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 0,
     "examplesAcceptedWithoutLocalEvidence": [],
