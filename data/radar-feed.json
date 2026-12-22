@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:47:50.796019+00:00",
+  "updatedAt": "2026-12-22T11:13:51.845561+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,7 +49,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-22T03:47:32.142261+00:00",
+      "lastFetch": "2026-12-22T11:13:29.090272+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-22T03:47:33.479668+00:00",
+      "lastFetch": "2026-12-22T11:13:30.689111+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-22T03:47:35.111211+00:00",
+      "lastFetch": "2026-12-22T11:13:32.419193+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-22T03:47:35.507985+00:00",
+      "lastFetch": "2026-12-22T11:13:32.873606+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-22T03:47:36.819295+00:00",
+      "lastFetch": "2026-12-22T11:13:34.335348+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-22T03:47:37.550430+00:00",
+      "lastFetch": "2026-12-22T11:13:35.368659+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-22T03:47:38.410544+00:00",
+      "lastFetch": "2026-12-22T11:13:36.367200+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-22T03:47:38.651106+00:00",
+      "lastFetch": "2026-12-22T11:13:36.652806+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-22T03:47:39.841093+00:00",
+      "lastFetch": "2026-12-22T11:13:39.166748+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-22T03:47:40.188353+00:00",
+      "lastFetch": "2026-12-22T11:13:39.840372+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-22T03:47:40.670756+00:00",
+      "lastFetch": "2026-12-22T11:13:40.425321+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -709,13 +709,13 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 24,
-      "direct": 24
+      "hits": 25,
+      "direct": 25
     },
     {
       "term": "san patricio del chañar",
-      "hits": 18,
-      "direct": 18
+      "hits": 19,
+      "direct": 19
     },
     {
       "term": "viñedos",
@@ -1114,6 +1114,19 @@
         "topics": []
       },
       {
+        "source": "El Planeta Urbano",
+        "group": "OBSERVADA",
+        "role": "fuente detectada fuera del catálogo",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "falsePositiveTypes": [],
+        "topics": [
+          "SERVICIOS"
+        ]
+      },
+      {
         "source": "Flipr.news",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
@@ -1509,6 +1522,18 @@
         ]
       },
       {
+        "source": "El Planeta Urbano",
+        "topic": "SERVICIOS",
+        "accepted": 1,
+        "direct": 1,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar"
+        ]
+      },
+      {
         "source": "Flipr.news",
         "topic": "SERVICIOS",
         "accepted": 1,
@@ -1596,8 +1621,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 17,
-        "directHits": 17,
+        "acceptedHits": 18,
+        "directHits": 18,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1610,8 +1635,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 24,
-        "directHits": 24,
+        "acceptedHits": 25,
+        "directHits": 25,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1936,11 +1961,11 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 24,
-    "direct": 24,
+    "total": 25,
+    "direct": 25,
     "regional": 0,
-    "new": 0,
-    "sources": 14,
+    "new": 1,
+    "sources": 15,
     "directSignals": 0,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
@@ -1950,11 +1975,11 @@
   "environment": {
     "weather": {
       "dataType": "forecast",
-      "forecastWindKmh": 56.0,
-      "forecastGustKmh": 68.0,
-      "forecastWindDirection": "O",
-      "forecastTemperatureC": 31.0,
-      "retrievedAt": "2026-12-22T03:47:30.182222+00:00",
+      "forecastWindKmh": 29.0,
+      "forecastGustKmh": 42.0,
+      "forecastWindDirection": "SO",
+      "forecastTemperatureC": 32.0,
+      "retrievedAt": "2026-12-22T11:13:27.006730+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1984,7 +2009,7 @@
       "currentProgrammedMinM3s": 390,
       "programDate": "2026-12-23",
       "tableDate": "2026-12-22",
-      "retrievedAt": "2026-12-22T03:47:30.182222+00:00",
+      "retrievedAt": "2026-12-22T11:13:27.006730+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -2004,19 +2029,19 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-22T03:47:30.182222+00:00"
+    "updatedAt": "2026-12-22T11:13:27.006730+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-22T03:47:30.182222+00:00",
+    "updatedAt": "2026-12-22T11:13:27.006730+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-22T03:47:30.182222+00:00",
+      "retrievedAt": "2026-12-22T11:13:27.006730+00:00",
       "evidence": {
-        "route7Mention": true,
+        "route7Mention": false,
         "route8Mention": false
       }
     },
@@ -2026,9 +2051,9 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-22T03:47:30.182222+00:00",
+      "retrievedAt": "2026-12-22T11:13:27.006730+00:00",
       "evidence": {
-        "route7Mention": true,
+        "route7Mention": false,
         "route8Mention": false
       }
     },
@@ -2040,7 +2065,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-22T03:47:30.182222+00:00"
+      "retrievedAt": "2026-12-22T11:13:27.006730+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -2050,7 +2075,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-22T03:47:30.182222+00:00"
+      "retrievedAt": "2026-12-22T11:13:27.006730+00:00"
     },
     "sources": [
       {
@@ -2462,7 +2487,7 @@
       "label": "Conversación general",
       "signal": 12,
       "status": "cobertura editorial",
-      "freshnessHours": 10.6,
+      "freshnessHours": 18.0,
       "mode": "evidencia editorial",
       "evidenceCount": 12,
       "sourceContract": {
@@ -2542,9 +2567,9 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-22T03:47:30.182222+00:00",
+        "retrievedAt": "2026-12-22T11:13:27.006730+00:00",
         "evidence": {
-          "route7Mention": true,
+          "route7Mention": false,
           "route8Mention": false
         }
       }
@@ -2594,9 +2619,9 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-22T03:47:30.182222+00:00",
+        "retrievedAt": "2026-12-22T11:13:27.006730+00:00",
         "evidence": {
-          "route7Mention": true,
+          "route7Mention": false,
           "route8Mention": false
         }
       }
@@ -2604,7 +2629,7 @@
     {
       "id": "VIENTO",
       "label": "Condición de viento",
-      "signal": 56.0,
+      "signal": 29.0,
       "status": "pronóstico local",
       "freshnessHours": null,
       "mode": "DATO DIRECTO",
@@ -2694,7 +2719,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-22T03:47:30.182222+00:00"
+        "retrievedAt": "2026-12-22T11:13:27.006730+00:00"
       }
     },
     {
@@ -2744,7 +2769,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-22T03:47:30.182222+00:00"
+        "retrievedAt": "2026-12-22T11:13:27.006730+00:00"
       }
     },
     {
@@ -2752,7 +2777,7 @@
       "label": "Servicios e infraestructura",
       "signal": 3,
       "status": "evidencia de servicio",
-      "freshnessHours": 10.6,
+      "freshnessHours": 18.0,
       "mode": "evidencia editorial",
       "evidenceCount": 3,
       "sourceContract": {
@@ -2872,7 +2897,7 @@
       "label": "Producción rural",
       "signal": 3,
       "status": "evidencia productiva",
-      "freshnessHours": 80.3,
+      "freshnessHours": 87.7,
       "mode": "evidencia editorial",
       "evidenceCount": 3,
       "sourceContract": {
@@ -2912,7 +2937,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 134.5,
+      "freshnessHours": 141.9,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2952,7 +2977,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 134.5,
+      "freshnessHours": 141.9,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -3009,7 +3034,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-22T03:47:32.142261+00:00",
+        "lastFetch": "2026-12-22T11:13:29.090272+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3025,7 +3050,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-22T03:47:33.479668+00:00",
+        "lastFetch": "2026-12-22T11:13:30.689111+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3040,7 +3065,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-22T03:47:35.111211+00:00",
+        "lastFetch": "2026-12-22T11:13:32.419193+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3055,7 +3080,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-22T03:47:35.507985+00:00",
+        "lastFetch": "2026-12-22T11:13:32.873606+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3071,7 +3096,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-22T03:47:36.819295+00:00",
+        "lastFetch": "2026-12-22T11:13:34.335348+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3088,7 +3113,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-22T03:47:37.550430+00:00",
+        "lastFetch": "2026-12-22T11:13:35.368659+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3103,7 +3128,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-22T03:47:38.410544+00:00",
+        "lastFetch": "2026-12-22T11:13:36.367200+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3118,7 +3143,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-22T03:47:38.651106+00:00",
+        "lastFetch": "2026-12-22T11:13:36.652806+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3134,7 +3159,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-22T03:47:39.841093+00:00",
+        "lastFetch": "2026-12-22T11:13:39.166748+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3149,7 +3174,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-22T03:47:40.188353+00:00",
+        "lastFetch": "2026-12-22T11:13:39.840372+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3165,7 +3190,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-22T03:47:40.670756+00:00",
+        "lastFetch": "2026-12-22T11:13:40.425321+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3192,7 +3217,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 83,
+      "movement": 81,
       "coverage": 10,
       "sourceCount": 8,
       "directSourceCount": 0,
@@ -3366,7 +3391,7 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 33,
+      "movementDelta": 32,
       "previousCoverage": 7,
       "newSources": [
         "» Cholila Online",
@@ -3417,7 +3442,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 58,
+      "movement": 56,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3451,7 +3476,7 @@
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3495,7 +3520,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 49,
+      "movement": 47,
       "coverage": 7,
       "sourceCount": 5,
       "directSourceCount": 0,
@@ -3647,7 +3672,7 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 33,
+      "movementDelta": 31,
       "previousCoverage": 1,
       "newSources": [
         "Diario Río Negro",
@@ -3697,7 +3722,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 39,
+      "movement": 37,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3785,7 +3810,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 25,
+      "movement": 23,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3820,7 +3845,7 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3872,7 +3897,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 19,
+      "movement": 17,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3906,7 +3931,7 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": 3,
+      "movementDelta": 1,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -4103,28 +4128,48 @@
       }
     },
     {
-      "eventId": "CHA-c29d66b7c79c",
-      "title": "Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica - Chañar Digital",
-      "publishedAt": "2026-12-09T18:14:34+00:00",
-      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-      "lastSeen": "2026-12-09T18:14:34+00:00",
+      "eventId": "CHA-3579c44098bf",
+      "title": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar - El Planeta Urbano",
+      "publishedAt": "2026-12-10T16:54:44+00:00",
+      "firstSeen": "2026-12-22T11:13:51.845561+00:00",
+      "lastSeen": "2026-12-10T16:54:44+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 16,
-      "coverage": 1,
-      "sourceCount": 1,
+      "coverage": 2,
+      "sourceCount": 2,
       "directSourceCount": 0,
       "territorialAnchors": [
         "san patricio del chañar",
         "el chañar"
       ],
       "sources": [
+        "El Planeta Urbano",
         "Chañar Digital"
       ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
       "items": [
+        {
+          "title": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar - El Planeta Urbano",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+          "publishedAt": "2026-12-10T16:54:44+00:00",
+          "published": "2026-12-10T16:54:44+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5\" target=\"_blank\">Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Planeta Urbano</font>",
+          "source": "El Planeta Urbano",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-22T11:13:51.845561+00:00",
+          "isNew": true,
+          "titleKey": "malbec patagonico nueva expresion rosada desde planeta urbano",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+          "sourcePriority": 3
+        },
         {
           "title": "Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica - Chañar Digital",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
@@ -4149,9 +4194,10 @@
       "movementDelta": 0,
       "previousCoverage": 0,
       "newSources": [
+        "El Planeta Urbano",
         "Chañar Digital"
       ],
-      "sourceDiversity": 1,
+      "sourceDiversity": 2,
       "memoryMatched": false,
       "isNew": true,
       "view": "INCIDENCIA",
@@ -4877,6 +4923,25 @@
       "sourcePriority": 3
     },
     {
+      "title": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar - El Planeta Urbano",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+      "publishedAt": "2026-12-10T16:54:44+00:00",
+      "published": "2026-12-10T16:54:44+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5\" target=\"_blank\">Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Planeta Urbano</font>",
+      "source": "El Planeta Urbano",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-22T11:13:51.845561+00:00",
+      "isNew": true,
+      "titleKey": "malbec patagonico nueva expresion rosada desde planeta urbano",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVDTlJfYmJhcmQ1aF9nRkFzb09zNmhzUzBJMlc2N0xLNzI0MFJzZkVraGF1T1Y5czlmS25KLVpINHptdlFZMXo5OW9iSUJHdWFESEpDTEU3cGFfNkhPUXNxMjV6bGtReldsOURKSGhpYmxDZnNCTE4xMUtHWUJZQXlmUzR5cEtpbnd4TUdscThWbWxyN3ZBMVI4OU9nNDZzeDJGUE1XNnE5R3h0emVzTw?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica - Chañar Digital",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemhRN2FZUE5kY3dBRTdUOGY5UEM5cF83YWpkZTE5cVQyZDZ5cnJEdUlvT3dCdDMzRjZJWVNvWDh6QWVOeDlvcXZKV25oalQxem9keVhqWUp2enloY2dOdDBOOU91Y1J2TzZhRDRjdk5ZejY1SUo4ODR5Xy1wc01WQW9ZRGptWXVINkd4TFdvZjBycDRra3MySGVnZFhZZGphWG9USGFjRF9mWlJmUm1KWmZLZjZudXd5NWZoMW9GRGZjNG95Z210UF9hSFhSaEJxOGlwZDVMTmc?oc=5",
       "publishedAt": "2026-12-09T18:14:34+00:00",
@@ -4898,7 +4963,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-22T03:48:00.343912+00:00",
+    "generatedAt": "2026-12-22T11:14:01.825072+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -5485,7 +5550,7 @@
       "CHA-417f77ce9fa1": [
         "spc"
       ],
-      "CHA-c29d66b7c79c": [
+      "CHA-3579c44098bf": [
         "spc"
       ],
       "CHA-cd1d82c2ba51": [
@@ -5535,16 +5600,16 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-22T03:48:00.382545+00:00",
+    "updatedAt": "2026-12-22T11:14:02.083754+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
     "facts": 12,
-    "coverage": 27,
-    "coveragePerFact": 2.25,
+    "coverage": 28,
+    "coveragePerFact": 2.33,
     "directAnchorFacts": 12,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 2,
     "territorySpecificPct": 16.7,
-    "averageSourcesPerFact": 1.92,
+    "averageSourcesPerFact": 2.0,
     "activeTerritorialNodes": 5,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 0,
