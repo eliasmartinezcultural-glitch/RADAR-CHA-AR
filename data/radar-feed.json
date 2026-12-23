@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:36:02.732602+00:00",
+  "updatedAt": "2026-12-23T11:18:17.013612+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-23T03:35:45.792574+00:00",
+      "lastFetch": "2026-12-23T11:17:38.963023+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:ParseError",
+        "RSS:HTTPError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-23T03:35:46.217910+00:00",
+      "lastFetch": "2026-12-23T11:17:40.278118+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,11 +80,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-23T03:35:47.142418+00:00",
+      "lastFetch": "2026-12-23T11:18:01.843871+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
-        "WEB:AttributeError"
+        "WEB:URLError"
       ],
       "directAvailability": "failed",
       "freshnessHours": null
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-23T03:35:48.005448+00:00",
+      "lastFetch": "2026-12-23T11:18:02.120591+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-23T03:35:48.935912+00:00",
+      "lastFetch": "2026-12-23T11:18:03.353150+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-23T03:35:50.069487+00:00",
+      "lastFetch": "2026-12-23T11:18:04.290239+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-23T03:35:50.969122+00:00",
+      "lastFetch": "2026-12-23T11:18:05.187511+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-23T03:35:51.080122+00:00",
+      "lastFetch": "2026-12-23T11:18:05.311169+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-23T03:35:51.956634+00:00",
+      "lastFetch": "2026-12-23T11:18:07.687481+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-23T03:35:52.987105+00:00",
+      "lastFetch": "2026-12-23T11:18:07.893614+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-23T03:35:53.843320+00:00",
+      "lastFetch": "2026-12-23T11:18:08.479349+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -709,13 +709,13 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 23,
-      "direct": 23
+      "hits": 21,
+      "direct": 21
     },
     {
       "term": "san patricio del chañar",
-      "hits": 18,
-      "direct": 18
+      "hits": 16,
+      "direct": 16
     },
     {
       "term": "viñedos",
@@ -1165,8 +1165,8 @@
         "source": "Lmneuquen.com",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 3,
-        "direct": 3,
+        "accepted": 2,
+        "direct": 2,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1184,19 +1184,6 @@
         "falsePositives": 0,
         "falsePositiveTypes": [],
         "topics": []
-      },
-      {
-        "source": "MejorInformado.com",
-        "group": "OBSERVADA",
-        "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "falsePositiveTypes": [],
-        "topics": [
-          "SERVICIOS"
-        ]
       },
       {
         "source": "Ministerio de Producción e Industria de Neuquén",
@@ -1425,8 +1412,8 @@
       {
         "source": "Lmneuquen.com",
         "topic": "SERVICIOS",
-        "accepted": 3,
-        "direct": 3,
+        "accepted": 2,
+        "direct": 2,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
@@ -1533,18 +1520,6 @@
         ]
       },
       {
-        "source": "MejorInformado.com",
-        "topic": "SERVICIOS",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "el chañar",
-          "san patricio del chañar"
-        ]
-      },
-      {
         "source": "Minuto Neuquén",
         "topic": "SERVICIOS",
         "accepted": 1,
@@ -1596,8 +1571,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 19,
-        "directHits": 19,
+        "acceptedHits": 17,
+        "directHits": 17,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1610,8 +1585,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 25,
-        "directHits": 25,
+        "acceptedHits": 23,
+        "directHits": 23,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1936,11 +1911,11 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 23,
-    "direct": 23,
+    "total": 21,
+    "direct": 21,
     "regional": 0,
     "new": 0,
-    "sources": 13,
+    "sources": 12,
     "directSignals": 0,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
@@ -1950,11 +1925,11 @@
   "environment": {
     "weather": {
       "dataType": "forecast",
-      "forecastWindKmh": 23.0,
-      "forecastGustKmh": 50.0,
-      "forecastWindDirection": "SO",
-      "forecastTemperatureC": 32.0,
-      "retrievedAt": "2026-12-23T03:35:44.051237+00:00",
+      "forecastWindKmh": 48.0,
+      "forecastGustKmh": 70.0,
+      "forecastWindDirection": "O",
+      "forecastTemperatureC": 30.0,
+      "retrievedAt": "2026-12-23T11:17:37.168548+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1984,7 +1959,7 @@
       "currentProgrammedMinM3s": 390,
       "programDate": "2026-12-24",
       "tableDate": "2026-12-23",
-      "retrievedAt": "2026-12-23T03:35:44.051237+00:00",
+      "retrievedAt": "2026-12-23T11:17:37.168548+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -2004,17 +1979,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-23T03:35:44.051237+00:00"
+    "updatedAt": "2026-12-23T11:17:37.168548+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-23T03:35:44.051237+00:00",
+    "updatedAt": "2026-12-23T11:17:37.168548+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-23T03:35:44.051237+00:00",
+      "retrievedAt": "2026-12-23T11:17:37.168548+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -2026,7 +2001,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-23T03:35:44.051237+00:00",
+      "retrievedAt": "2026-12-23T11:17:37.168548+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -2040,17 +2015,17 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-23T03:35:44.051237+00:00"
+      "retrievedAt": "2026-12-23T11:17:37.168548+00:00"
     },
     "water": {
       "source": "EPAS",
       "sourceTier": "primary",
       "sourceUrl": "https://www.epas.gov.ar/",
-      "semanticState": null,
-      "eventType": null,
-      "detail": null,
-      "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-23T03:35:44.051237+00:00"
+      "semanticState": "evento_hidrico_publicado",
+      "eventType": "water_service_event",
+      "detail": "responsable en todos los hogares y actividades de la provincia. Novedades Ver todas → Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Desde enero, el EPAS factura",
+      "publicationState": "specific_local_notice_found",
+      "retrievedAt": "2026-12-23T11:17:37.168548+00:00"
     },
     "sources": [
       {
@@ -2462,7 +2437,7 @@
       "label": "Conversación general",
       "signal": 12,
       "status": "cobertura editorial",
-      "freshnessHours": 34.4,
+      "freshnessHours": 42.1,
       "mode": "evidencia editorial",
       "evidenceCount": 12,
       "sourceContract": {
@@ -2542,7 +2517,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-23T03:35:44.051237+00:00",
+        "retrievedAt": "2026-12-23T11:17:37.168548+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2594,7 +2569,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-23T03:35:44.051237+00:00",
+        "retrievedAt": "2026-12-23T11:17:37.168548+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2604,7 +2579,7 @@
     {
       "id": "VIENTO",
       "label": "Condición de viento",
-      "signal": 23.0,
+      "signal": 48.0,
       "status": "pronóstico local",
       "freshnessHours": null,
       "mode": "DATO DIRECTO",
@@ -2694,7 +2669,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-23T03:35:44.051237+00:00"
+        "retrievedAt": "2026-12-23T11:17:37.168548+00:00"
       }
     },
     {
@@ -2740,11 +2715,11 @@
         "source": "EPAS",
         "sourceTier": "primary",
         "sourceUrl": "https://www.epas.gov.ar/",
-        "semanticState": null,
-        "eventType": null,
-        "detail": null,
-        "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-23T03:35:44.051237+00:00"
+        "semanticState": "evento_hidrico_publicado",
+        "eventType": "water_service_event",
+        "detail": "responsable en todos los hogares y actividades de la provincia. Novedades Ver todas → Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Desde enero, el EPAS factura",
+        "publicationState": "specific_local_notice_found",
+        "retrievedAt": "2026-12-23T11:17:37.168548+00:00"
       }
     },
     {
@@ -2752,7 +2727,7 @@
       "label": "Servicios e infraestructura",
       "signal": 3,
       "status": "evidencia de servicio",
-      "freshnessHours": 34.4,
+      "freshnessHours": 42.1,
       "mode": "evidencia editorial",
       "evidenceCount": 3,
       "sourceContract": {
@@ -2872,7 +2847,7 @@
       "label": "Producción rural",
       "signal": 3,
       "status": "evidencia productiva",
-      "freshnessHours": 104.1,
+      "freshnessHours": 111.8,
       "mode": "evidencia editorial",
       "evidenceCount": 3,
       "sourceContract": {
@@ -2912,7 +2887,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 158.3,
+      "freshnessHours": 166.0,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2952,7 +2927,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 158.3,
+      "freshnessHours": 166.0,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -3009,11 +2984,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-23T03:35:45.792574+00:00",
+        "lastFetch": "2026-12-23T11:17:38.963023+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:ParseError",
+          "RSS:HTTPError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -3025,7 +3000,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-23T03:35:46.217910+00:00",
+        "lastFetch": "2026-12-23T11:17:40.278118+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3040,11 +3015,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-23T03:35:47.142418+00:00",
+        "lastFetch": "2026-12-23T11:18:01.843871+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
-          "WEB:AttributeError"
+          "WEB:URLError"
         ],
         "directAvailability": "failed",
         "freshnessHours": null
@@ -3055,7 +3030,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-23T03:35:48.005448+00:00",
+        "lastFetch": "2026-12-23T11:18:02.120591+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3071,7 +3046,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-23T03:35:48.935912+00:00",
+        "lastFetch": "2026-12-23T11:18:03.353150+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3088,7 +3063,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-23T03:35:50.069487+00:00",
+        "lastFetch": "2026-12-23T11:18:04.290239+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3103,7 +3078,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-23T03:35:50.969122+00:00",
+        "lastFetch": "2026-12-23T11:18:05.187511+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3118,7 +3093,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-23T03:35:51.080122+00:00",
+        "lastFetch": "2026-12-23T11:18:05.311169+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3134,7 +3109,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-23T03:35:51.956634+00:00",
+        "lastFetch": "2026-12-23T11:18:07.687481+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3149,7 +3124,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-23T03:35:52.987105+00:00",
+        "lastFetch": "2026-12-23T11:18:07.893614+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3165,7 +3140,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-23T03:35:53.843320+00:00",
+        "lastFetch": "2026-12-23T11:18:08.479349+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3183,7 +3158,7 @@
   },
   "events": [
     {
-      "eventId": "CHA-3579c44098bf",
+      "eventId": "CHA-c4c4e6a58b14",
       "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
       "publishedAt": "2026-12-21T13:38:10+00:00",
       "firstSeen": "2026-12-16T23:23:17.761368+00:00",
@@ -3192,9 +3167,9 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 77,
-      "coverage": 8,
-      "sourceCount": 7,
+      "movement": 75,
+      "coverage": 7,
+      "sourceCount": 6,
       "directSourceCount": 0,
       "territorialAnchors": [
         "el chañar",
@@ -3202,7 +3177,6 @@
       ],
       "sources": [
         "Patagonia Press",
-        "MejorInformado.com",
         "Diario Neuquino",
         "Lmneuquen.com",
         "Chañar Digital",
@@ -3228,25 +3202,6 @@
           "isNew": false,
           "titleKey": "misterio hallaron camioneta dada vuelta sin ocupantes patagonia press",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2RPODZEOE1wR3ZoMW0zdkxfblRYU0ZBQ1VtdlFnN1J1dWlxNGhTLXJmS1RES1dKQmJhMnJkZTh1ZEtuQkcxZVZEd3g0T294Mi1PMzFEWmh2ZUszMkV5TUctaVFvMTZHQjR3RnRIS24zbzZ0b2ZrNXZvWU85WTNkVEpLMXV1NmVCOVR0MS1acmEzM3BNWG4zZERwZUtjVHZEWXpIYTdkSHIzbS02S0lnS2QzSk9vTGZQcDY4VkJOZnlYb2YxakNGQ0RyMGtTdw?oc=5",
-          "sourcePriority": 3
-        },
-        {
-          "title": "Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor - MejorInformado.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5",
-          "publishedAt": "2026-12-19T15:06:30+00:00",
-          "published": "2026-12-19T15:06:30+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5\" target=\"_blank\">Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-          "source": "MejorInformado.com",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-19T18:14:45.938227+00:00",
-          "isNew": false,
-          "titleKey": "vuelco hallaron fiat strada dada vuelta sin rastros conductor mejorinformado com",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5",
           "sourcePriority": 3
         },
         {
@@ -3365,16 +3320,15 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 61,
-      "previousCoverage": 2,
+      "movementDelta": 32,
+      "previousCoverage": 7,
       "newSources": [
         "Patagonia Press",
-        "MejorInformado.com",
         "Diario Neuquino",
-        "Lmneuquen.com",
+        "Chañar Digital",
         "econojournal.com.ar"
       ],
-      "sourceDiversity": 7,
+      "sourceDiversity": 6,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3415,7 +3369,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 52,
+      "movement": 50,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3449,7 +3403,7 @@
         }
       ],
       "lifecycle": "SOSTENIDO",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3493,8 +3447,8 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 43,
-      "coverage": 7,
+      "movement": 41,
+      "coverage": 6,
       "sourceCount": 5,
       "directSourceCount": 0,
       "territorialAnchors": [
@@ -3615,7 +3569,7 @@
           "sourceType": "BUSCADOR / RESPALDO",
           "sourceUrl": "",
           "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
+          "query": "\"San Patricio del Chañar\" Neuquén",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-21T22:57:16.139785+00:00",
@@ -3623,35 +3577,17 @@
           "titleKey": "sunset malma reunio 400 personas entre vinos gastronomia musica flipr news",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQekFvSzhld3RZdHhZNXhyeld5b2ZkdDFvLWxHcVZUUVp1MGFmVG5ZTWpVMEJQSXhsWjVLczVieXI3WEJqaFZFVkZrYWpsLTdFZzFjYTMzOXpGbklmYXdzQU1OSnFVODFVdGxNSm1ETWdhTUlrMUtxSXlXbXpaN1ZOeVJnU2NLQktkUnpyNTcwNER2dEVLb3NpLXNpS1ZzZ3hiTWlnS3hsSTZBY2ZBQ3BIZmlhSmFnMnNZLUVYRTZmODdXak45M2Vrc0dBV2FDZw?oc=5",
           "sourcePriority": 3
-        },
-        {
-          "title": "San Patricio del Chañar suma nuevos técnicos en Hidrocarburos y Geociencias - Lmneuquen.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTdyRVhZQzN1TUdQZ2M2bWI2NGo1eDRTS2V5akdacmV3Sk9XQWpORllCOFF2dW9UYkhvRk5KQThsNmdJS0dFZHpMS2JTdTZmNU1mMDhrdkQ3ZDF4UzREdVZaSFNNT3VjcUl2T21BWmdyUlJCSzI3eHNJelRvb1hZZGR6SlpSRUYxVGc0MG56akRJajR0ODB1NDA5NVhJajZ4MzdtSUxkSDhmUjZ2UU80czZzS3QxZ03SAbwBQVVfeXFMTUVNaGxacEFvX2tnbjNhRFZMN1pHMWVlNV9pYkQtUmE3eUxsS3ZtU3ZiRHVrQjhOaWYzRFpKdGZnQkY3QjRPNlZMQ1ZRUHFyaHc4d19IWTFlc3o3VlZEU0tzajFNSWFfeGZLMTc1WFFqcTcyeEpPcnhVbnYzN1Qwbm9VVXlEbFJEUmFMXzRSZHJiUzIyVm5tY2pscktlSVFvbTZCZHFtNjhLYV9GakJmbkxycUNqN1Jyek9tUFE?oc=5",
-          "publishedAt": "2026-12-18T17:45:00+00:00",
-          "published": "2026-12-18T17:45:00+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTdyRVhZQzN1TUdQZ2M2bWI2NGo1eDRTS2V5akdacmV3Sk9XQWpORllCOFF2dW9UYkhvRk5KQThsNmdJS0dFZHpMS2JTdTZmNU1mMDhrdkQ3ZDF4UzREdVZaSFNNT3VjcUl2T21BWmdyUlJCSzI3eHNJelRvb1hZZGR6SlpSRUYxVGc0MG56akRJajR0ODB1NDA5NVhJajZ4MzdtSUxkSDhmUjZ2UU80czZzS3QxZ03SAbwBQVVfeXFMTUVNaGxacEFvX2tnbjNhRFZMN1pHMWVlNV9pYkQtUmE3eUxsS3ZtU3ZiRHVrQjhOaWYzRFpKdGZnQkY3QjRPNlZMQ1ZRUHFyaHc4d19IWTFlc3o3VlZEU0tzajFNSWFfeGZLMTc1WFFqcTcyeEpPcnhVbnYzN1Qwbm9VVXlEbFJEUmFMXzRSZHJiUzIyVm5tY2pscktlSVFvbTZCZHFtNjhLYV9GakJmbkxycUNqN1Jyek9tUFE?oc=5\" target=\"_blank\">San Patricio del Chañar suma nuevos técnicos en Hidrocarburos y Geociencias</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lmneuquen.com</font>",
-          "source": "Lmneuquen.com",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-18T22:20:30.010872+00:00",
-          "isNew": false,
-          "titleKey": "suma nuevos tecnicos hidrocarburos geociencias lmneuquen com",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTdyRVhZQzN1TUdQZ2M2bWI2NGo1eDRTS2V5akdacmV3Sk9XQWpORllCOFF2dW9UYkhvRk5KQThsNmdJS0dFZHpMS2JTdTZmNU1mMDhrdkQ3ZDF4UzREdVZaSFNNT3VjcUl2T21BWmdyUlJCSzI3eHNJelRvb1hZZGR6SlpSRUYxVGc0MG56akRJajR0ODB1NDA5NVhJajZ4MzdtSUxkSDhmUjZ2UU80czZzS3QxZ03SAbwBQVVfeXFMTUVNaGxacEFvX2tnbjNhRFZMN1pHMWVlNV9pYkQtUmE3eUxsS3ZtU3ZiRHVrQjhOaWYzRFpKdGZnQkY3QjRPNlZMQ1ZRUHFyaHc4d19IWTFlc3o3VlZEU0tzajFNSWFfeGZLMTc1WFFqcTcyeEpPcnhVbnYzN1Qwbm9VVXlEbFJEUmFMXzRSZHJiUzIyVm5tY2pscktlSVFvbTZCZHFtNjhLYV9GakJmbkxycUNqN1Jyek9tUFE?oc=5",
-          "sourcePriority": 3
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 27,
+      "movementDelta": 25,
       "previousCoverage": 1,
       "newSources": [
         "Diario Río Negro",
         "Lmneuquen.com",
         "Neuquen Informa",
-        "Minuto Neuquén"
+        "Minuto Neuquén",
+        "Flipr.news"
       ],
       "sourceDiversity": 5,
       "memoryMatched": true,
@@ -3694,7 +3630,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "PRODUCCIÓN",
-      "movement": 33,
+      "movement": 31,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3730,7 +3666,7 @@
         }
       ],
       "lifecycle": "RECIENTE",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3782,7 +3718,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SEGURIDAD / EMERGENCIAS",
-      "movement": 18,
+      "movement": 16,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3862,9 +3798,9 @@
     {
       "eventId": "CHA-0367563122db",
       "title": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos - Chañar Digital",
-      "publishedAt": "2026-12-15T14:08:46+00:00",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
       "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-      "lastSeen": "2026-12-15T14:08:46+00:00",
+      "lastSeen": "2026-12-15T08:00:00+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
@@ -3885,8 +3821,8 @@
         {
           "title": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos - Chañar Digital",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5",
-          "publishedAt": "2026-12-15T14:08:46+00:00",
-          "published": "2026-12-15T14:08:46+00:00",
+          "publishedAt": "2026-12-15T08:00:00+00:00",
+          "published": "2026-12-15T08:00:00+00:00",
           "description": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5\" target=\"_blank\">San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
           "source": "Chañar Digital",
           "sourceType": "BUSCADOR / RESPALDO",
@@ -4515,25 +4451,6 @@
       "sourcePriority": 3
     },
     {
-      "title": "Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor - MejorInformado.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5",
-      "publishedAt": "2026-12-19T15:06:30+00:00",
-      "published": "2026-12-19T15:06:30+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5\" target=\"_blank\">Vuelco en San Patricio del Chañar: hallaron una Fiat Strada dada vuelta y sin rastros del conductor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
-      "source": "MejorInformado.com",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-19T18:14:45.938227+00:00",
-      "isNew": false,
-      "titleKey": "vuelco hallaron fiat strada dada vuelta sin rastros conductor mejorinformado com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0pHRVM1WnpldjZaUE1SenhsWnJOLWlidEtwbUs2VkJMaTJKMkRHVDUyLVZsb2JZUU1XQTh5MXZHakZGZmZod3ZmQkZ2dVVQbVBfM2lUWkY2eHRhLTktQ2xGd2trWFJmUmF0ckdSNW8tMmVXWFhySTAyRUZfYXZhWURLa0xFMW94dnYxVHJFZElGdmkxSVc4elhvcjJBLWFQV1JrbThOaUhpY3QzUVpwLWNwbTRzTWVZdmwtZWNhYlRveFN2U2fSAcYBQVVfeXFMT0tKR0VTNVp6ZXY2WlBNUnp4bFpyTi1pYnRLcG1LNlZCTGkySjJER1Q1Mi1WbG9iWVFNV0E4eTF2R2pGRmZmaHd2ZkJGdnVVUG1QXzNpVFpGNnh0YS05LUNsRndra1hSZlJhdHJHUjVvLTJlV1hYckkwMkVGX2F2YVlES2tMRTFveHZ2MVRyRWRJRnZpMUlXOHpYb3IyQS1hUFdSa204TmlIaWN0M1FacC1jcG00c01lWXZsLWVjYWJUb3hTdlNn?oc=5",
-      "sourcePriority": 3
-    },
-    {
       "title": "Sunset Malma reunió a 400 personas entre vinos, gastronomía y música en San Patricio del Chañar - Flipr.news",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQekFvSzhld3RZdHhZNXhyeld5b2ZkdDFvLWxHcVZUUVp1MGFmVG5ZTWpVMEJQSXhsWjVLczVieXI3WEJqaFZFVkZrYWpsLTdFZzFjYTMzOXpGbklmYXdzQU1OSnFVODFVdGxNSm1ETWdhTUlrMUtxSXlXbXpaN1ZOeVJnU2NLQktkUnpyNTcwNER2dEVLb3NpLXNpS1ZzZ3hiTWlnS3hsSTZBY2ZBQ3BIZmlhSmFnMnNZLUVYRTZmODdXak45M2Vrc0dBV2FDZw?oc=5",
       "publishedAt": "2026-12-18T22:20:16+00:00",
@@ -4543,7 +4460,7 @@
       "sourceType": "BUSCADOR / RESPALDO",
       "sourceUrl": "",
       "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
+      "query": "\"San Patricio del Chañar\" Neuquén",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-21T22:57:16.139785+00:00",
@@ -4588,25 +4505,6 @@
       "isNew": false,
       "titleKey": "bodega malma despide año sunset entre viñedos entradas desde 000 instante",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZF8xUjJueTg4Y0VsUVJoYk4wLWNUWjJEY0FIWDM1R09lTUxJdTBQTzJwOEF3WUlfMEtNU3diS3RkZmpQWFJlVXZjdUF6dkh0amlpVmdhN1N3M1pYa0hCNUxwOS1jQnFxMndXVDBBVDVON3VnVDc3eTZkOWF5NVpxaUZSUENBeVY5QmJJWWNWdzlFT3JBV3hqSWFBbUNfc1cybTZqemxsMW9wOUFaajVsN3dGR0tRRmhyekE1eVIxS2FnY1d0TFNGc1BqRkd2cUFuejg5NlhzUk14SS1nTkxTLUstSlJpZVZ3VFRDMmZLbUpEMW42RFlNVy1JamrSAYICQVVfeXFMUFFDWFVacWJNeXY5ZEEwUnpEeEJQcjVHcTNybUNfbzdRTm1RcDFjWnY0dG9tOFByYlZzR2dqdENoclBkZ0NkVUExemtwSlhELS1jOVlkZU1wZ3JMTWJyc3VzX2ZzNkVYZVFsV2Jzc0ZGY1lyeEFJRzB6eS1XRFpMZDVwZ1F3T0NvSDZ5OHh4MnFmb0pzNVRSSTI2Q1VVblJab0F4dVY5b3F3SGZVT204MVlVcngzLVhFZjR2YWRhdkpPR2E2ZE9KWFB4YnhsaGRXY2hrTTVNN1NoaGI4UWRldzBUWTBFa2ZCNi12dFQ5b3JpbENWM0RLRjJONnZreHd2aW5R?oc=5",
-      "sourcePriority": 3
-    },
-    {
-      "title": "San Patricio del Chañar suma nuevos técnicos en Hidrocarburos y Geociencias - Lmneuquen.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTdyRVhZQzN1TUdQZ2M2bWI2NGo1eDRTS2V5akdacmV3Sk9XQWpORllCOFF2dW9UYkhvRk5KQThsNmdJS0dFZHpMS2JTdTZmNU1mMDhrdkQ3ZDF4UzREdVZaSFNNT3VjcUl2T21BWmdyUlJCSzI3eHNJelRvb1hZZGR6SlpSRUYxVGc0MG56akRJajR0ODB1NDA5NVhJajZ4MzdtSUxkSDhmUjZ2UU80czZzS3QxZ03SAbwBQVVfeXFMTUVNaGxacEFvX2tnbjNhRFZMN1pHMWVlNV9pYkQtUmE3eUxsS3ZtU3ZiRHVrQjhOaWYzRFpKdGZnQkY3QjRPNlZMQ1ZRUHFyaHc4d19IWTFlc3o3VlZEU0tzajFNSWFfeGZLMTc1WFFqcTcyeEpPcnhVbnYzN1Qwbm9VVXlEbFJEUmFMXzRSZHJiUzIyVm5tY2pscktlSVFvbTZCZHFtNjhLYV9GakJmbkxycUNqN1Jyek9tUFE?oc=5",
-      "publishedAt": "2026-12-18T17:45:00+00:00",
-      "published": "2026-12-18T17:45:00+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTdyRVhZQzN1TUdQZ2M2bWI2NGo1eDRTS2V5akdacmV3Sk9XQWpORllCOFF2dW9UYkhvRk5KQThsNmdJS0dFZHpMS2JTdTZmNU1mMDhrdkQ3ZDF4UzREdVZaSFNNT3VjcUl2T21BWmdyUlJCSzI3eHNJelRvb1hZZGR6SlpSRUYxVGc0MG56akRJajR0ODB1NDA5NVhJajZ4MzdtSUxkSDhmUjZ2UU80czZzS3QxZ03SAbwBQVVfeXFMTUVNaGxacEFvX2tnbjNhRFZMN1pHMWVlNV9pYkQtUmE3eUxsS3ZtU3ZiRHVrQjhOaWYzRFpKdGZnQkY3QjRPNlZMQ1ZRUHFyaHc4d19IWTFlc3o3VlZEU0tzajFNSWFfeGZLMTc1WFFqcTcyeEpPcnhVbnYzN1Qwbm9VVXlEbFJEUmFMXzRSZHJiUzIyVm5tY2pscktlSVFvbTZCZHFtNjhLYV9GakJmbkxycUNqN1Jyek9tUFE?oc=5\" target=\"_blank\">San Patricio del Chañar suma nuevos técnicos en Hidrocarburos y Geociencias</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lmneuquen.com</font>",
-      "source": "Lmneuquen.com",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-18T22:20:30.010872+00:00",
-      "isNew": false,
-      "titleKey": "suma nuevos tecnicos hidrocarburos geociencias lmneuquen com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTdyRVhZQzN1TUdQZ2M2bWI2NGo1eDRTS2V5akdacmV3Sk9XQWpORllCOFF2dW9UYkhvRk5KQThsNmdJS0dFZHpMS2JTdTZmNU1mMDhrdkQ3ZDF4UzREdVZaSFNNT3VjcUl2T21BWmdyUlJCSzI3eHNJelRvb1hZZGR6SlpSRUYxVGc0MG56akRJajR0ODB1NDA5NVhJajZ4MzdtSUxkSDhmUjZ2UU80czZzS3QxZ03SAbwBQVVfeXFMTUVNaGxacEFvX2tnbjNhRFZMN1pHMWVlNV9pYkQtUmE3eUxsS3ZtU3ZiRHVrQjhOaWYzRFpKdGZnQkY3QjRPNlZMQ1ZRUHFyaHc4d19IWTFlc3o3VlZEU0tzajFNSWFfeGZLMTc1WFFqcTcyeEpPcnhVbnYzN1Qwbm9VVXlEbFJEUmFMXzRSZHJiUzIyVm5tY2pscktlSVFvbTZCZHFtNjhLYV9GakJmbkxycUNqN1Jyek9tUFE?oc=5",
       "sourcePriority": 3
     },
     {
@@ -4802,8 +4700,8 @@
     {
       "title": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos - Chañar Digital",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5",
-      "publishedAt": "2026-12-15T14:08:46+00:00",
-      "published": "2026-12-15T14:08:46+00:00",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "published": "2026-12-15T08:00:00+00:00",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5\" target=\"_blank\">San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
       "source": "Chañar Digital",
       "sourceType": "BUSCADOR / RESPALDO",
@@ -4897,7 +4795,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-23T03:36:11.586772+00:00",
+    "generatedAt": "2026-12-23T11:18:25.320449+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -5461,7 +5359,7 @@
       }
     ],
     "eventNodes": {
-      "CHA-3579c44098bf": [
+      "CHA-c4c4e6a58b14": [
         "spc"
       ],
       "CHA-49f2bf6d5dcb": [
@@ -5482,6 +5380,9 @@
         "spc"
       ],
       "CHA-417f77ce9fa1": [
+        "spc"
+      ],
+      "CHA-3579c44098bf": [
         "spc"
       ],
       "CHA-cd1d82c2ba51": [
@@ -5511,7 +5412,7 @@
       "nodes": 46,
       "activeNodes": 5,
       "edges": 4,
-      "eventsLinked": 10,
+      "eventsLinked": 11,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
       "eventsWithSectors": 2,
@@ -5531,16 +5432,16 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-23T03:36:11.617853+00:00",
+    "updatedAt": "2026-12-23T11:18:25.363590+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
     "facts": 12,
-    "coverage": 26,
-    "coveragePerFact": 2.17,
+    "coverage": 24,
+    "coveragePerFact": 2.0,
     "directAnchorFacts": 12,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 2,
     "territorySpecificPct": 16.7,
-    "averageSourcesPerFact": 1.92,
+    "averageSourcesPerFact": 1.83,
     "activeTerritorialNodes": 5,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 0,
