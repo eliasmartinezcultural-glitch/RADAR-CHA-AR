@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:17:26.143047+00:00",
+  "updatedAt": "2026-12-26T23:55:29.210940+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,7 +49,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-26T20:17:09.915379+00:00",
+      "lastFetch": "2026-12-26T23:55:07.174650+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-26T20:17:10.659914+00:00",
+      "lastFetch": "2026-12-26T23:55:10.033290+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-26T20:17:11.993569+00:00",
+      "lastFetch": "2026-12-26T23:55:11.627164+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-26T20:17:12.319311+00:00",
+      "lastFetch": "2026-12-26T23:55:11.985415+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-26T20:17:13.683178+00:00",
+      "lastFetch": "2026-12-26T23:55:13.448758+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-26T20:17:14.599902+00:00",
+      "lastFetch": "2026-12-26T23:55:14.444649+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-26T20:17:15.492501+00:00",
+      "lastFetch": "2026-12-26T23:55:15.464475+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-26T20:17:15.789069+00:00",
+      "lastFetch": "2026-12-26T23:55:15.706926+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-26T20:17:17.145043+00:00",
+      "lastFetch": "2026-12-26T23:55:18.083230+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-26T20:17:17.388624+00:00",
+      "lastFetch": "2026-12-26T23:55:18.614020+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-26T20:17:17.858067+00:00",
+      "lastFetch": "2026-12-26T23:55:19.360679+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -709,13 +709,13 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 16,
-      "direct": 16
+      "hits": 17,
+      "direct": 17
     },
     {
       "term": "san patricio del chañar",
-      "hits": 11,
-      "direct": 11
+      "hits": 12,
+      "direct": 12
     },
     {
       "term": "parque industrial",
@@ -1163,8 +1163,8 @@
         "source": "MejorInformado.com",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 1,
-        "direct": 1,
+        "accepted": 2,
+        "direct": 2,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1383,6 +1383,18 @@
         ]
       },
       {
+        "source": "MejorInformado.com",
+        "topic": "SERVICIOS",
+        "accepted": 2,
+        "direct": 2,
+        "anchored": 0,
+        "falsePositives": 0,
+        "territorialTerms": [
+          "san patricio del chañar",
+          "el chañar"
+        ]
+      },
+      {
         "source": "ANBariloche",
         "topic": "SEGURIDAD / EMERGENCIAS",
         "accepted": 1,
@@ -1443,18 +1455,6 @@
         ]
       },
       {
-        "source": "MejorInformado.com",
-        "topic": "SERVICIOS",
-        "accepted": 1,
-        "direct": 1,
-        "anchored": 0,
-        "falsePositives": 0,
-        "territorialTerms": [
-          "san patricio del chañar",
-          "el chañar"
-        ]
-      },
-      {
         "source": "Minuto Neuquén",
         "topic": "SERVICIOS",
         "accepted": 1,
@@ -1494,8 +1494,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 12,
-        "directHits": 12,
+        "acceptedHits": 13,
+        "directHits": 13,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1508,8 +1508,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 18,
-        "directHits": 18,
+        "acceptedHits": 19,
+        "directHits": 19,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1834,10 +1834,10 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 16,
-    "direct": 16,
+    "total": 17,
+    "direct": 17,
     "regional": 0,
-    "new": 0,
+    "new": 1,
     "sources": 9,
     "directSignals": 0,
     "localDirectSignals": 0,
@@ -1852,7 +1852,7 @@
       "forecastGustKmh": 65.0,
       "forecastWindDirection": "SO",
       "forecastTemperatureC": 29.0,
-      "retrievedAt": "2026-12-26T20:17:07.567151+00:00",
+      "retrievedAt": "2026-12-26T23:55:04.758771+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1882,7 +1882,7 @@
       "currentProgrammedMinM3s": 350,
       "programDate": "2026-12-27",
       "tableDate": "2026-12-26",
-      "retrievedAt": "2026-12-26T20:17:07.567151+00:00",
+      "retrievedAt": "2026-12-26T23:55:04.758771+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1902,17 +1902,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-26T20:17:07.567151+00:00"
+    "updatedAt": "2026-12-26T23:55:04.758771+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-26T20:17:07.567151+00:00",
+    "updatedAt": "2026-12-26T23:55:04.758771+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-26T20:17:07.567151+00:00",
+      "retrievedAt": "2026-12-26T23:55:04.758771+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -1924,7 +1924,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-26T20:17:07.567151+00:00",
+      "retrievedAt": "2026-12-26T23:55:04.758771+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -1938,7 +1938,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-26T20:17:07.567151+00:00"
+      "retrievedAt": "2026-12-26T23:55:04.758771+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -1948,7 +1948,7 @@
       "eventType": "water_service_event",
       "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
       "publicationState": "specific_local_notice_found",
-      "retrievedAt": "2026-12-26T20:17:07.567151+00:00"
+      "retrievedAt": "2026-12-26T23:55:04.758771+00:00"
     },
     "sources": [
       {
@@ -2360,7 +2360,7 @@
       "label": "Conversación general",
       "signal": 9,
       "status": "cobertura editorial",
-      "freshnessHours": 5.3,
+      "freshnessHours": 0.5,
       "mode": "evidencia editorial",
       "evidenceCount": 9,
       "sourceContract": {
@@ -2440,7 +2440,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-26T20:17:07.567151+00:00",
+        "retrievedAt": "2026-12-26T23:55:04.758771+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2492,7 +2492,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-26T20:17:07.567151+00:00",
+        "retrievedAt": "2026-12-26T23:55:04.758771+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2592,7 +2592,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-26T20:17:07.567151+00:00"
+        "retrievedAt": "2026-12-26T23:55:04.758771+00:00"
       }
     },
     {
@@ -2642,7 +2642,7 @@
         "eventType": "water_service_event",
         "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
         "publicationState": "specific_local_notice_found",
-        "retrievedAt": "2026-12-26T20:17:07.567151+00:00"
+        "retrievedAt": "2026-12-26T23:55:04.758771+00:00"
       }
     },
     {
@@ -2650,7 +2650,7 @@
       "label": "Servicios e infraestructura",
       "signal": 2,
       "status": "evidencia de servicio",
-      "freshnessHours": 123.1,
+      "freshnessHours": 126.7,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2770,7 +2770,7 @@
       "label": "Producción rural",
       "signal": 1,
       "status": "evidencia productiva",
-      "freshnessHours": 276.3,
+      "freshnessHours": 279.9,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2810,7 +2810,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 247.0,
+      "freshnessHours": 250.6,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2850,7 +2850,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 247.0,
+      "freshnessHours": 250.6,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2907,7 +2907,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-26T20:17:09.915379+00:00",
+        "lastFetch": "2026-12-26T23:55:07.174650+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2923,7 +2923,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-26T20:17:10.659914+00:00",
+        "lastFetch": "2026-12-26T23:55:10.033290+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2938,7 +2938,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-26T20:17:11.993569+00:00",
+        "lastFetch": "2026-12-26T23:55:11.627164+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2953,7 +2953,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-26T20:17:12.319311+00:00",
+        "lastFetch": "2026-12-26T23:55:11.985415+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2969,7 +2969,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-26T20:17:13.683178+00:00",
+        "lastFetch": "2026-12-26T23:55:13.448758+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -2986,7 +2986,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-26T20:17:14.599902+00:00",
+        "lastFetch": "2026-12-26T23:55:14.444649+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3001,7 +3001,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-26T20:17:15.492501+00:00",
+        "lastFetch": "2026-12-26T23:55:15.464475+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3016,7 +3016,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-26T20:17:15.789069+00:00",
+        "lastFetch": "2026-12-26T23:55:15.706926+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3032,7 +3032,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-26T20:17:17.145043+00:00",
+        "lastFetch": "2026-12-26T23:55:18.083230+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3047,7 +3047,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-26T20:17:17.388624+00:00",
+        "lastFetch": "2026-12-26T23:55:18.614020+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3063,7 +3063,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-26T20:17:17.858067+00:00",
+        "lastFetch": "2026-12-26T23:55:19.360679+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3082,16 +3082,16 @@
   "events": [
     {
       "eventId": "CHA-8885a2b99ae7",
-      "title": "Violento choque entre dos motos en San Patricio del Chañar: un conductor escapó y buscan identificarlo - MejorInformado.com",
-      "publishedAt": "2026-12-26T15:00:49+00:00",
-      "firstSeen": "2026-12-26T16:08:29.816334+00:00",
-      "lastSeen": "2026-12-26T15:00:49+00:00",
+      "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - MejorInformado.com",
+      "publishedAt": "2026-12-26T23:25:36+00:00",
+      "firstSeen": "2026-12-26T23:55:29.210940+00:00",
+      "lastSeen": "2026-12-26T23:25:36+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 59,
-      "coverage": 1,
+      "movement": 61,
+      "coverage": 2,
       "sourceCount": 1,
       "directSourceCount": 0,
       "territorialAnchors": [
@@ -3101,8 +3101,27 @@
       "sources": [
         "MejorInformado.com"
       ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcUhCVHFYcWdhTHRWbEszR2JZTXA1LUdYNVVCVU5xSFB0Z0NYR3AxM05GRHR6UjdhTG45Znc4MjhRa3I2aC1tX0pSTjZqbV9CT3l4Yko5RUhwZ015N0JlekE5NEtqeEpMaWNKTExQYjMwZlVtYm1NT3Q4eDlZcUl5UEdyRjJ4eHBpMk1rekdtanlFUHVneFFZRUJlUzc5R0toN0Z5eHRpbXhXZFlyN0dHNFltRTBhRFJOUFNJT3d2VjB0dmVKSUR0TlFySFlDYTNCVHfSAdIBQVVfeXFMUHFIQlRxWHFnYUx0VmxLM0diWU1wNS1HWDVVQlVOcUhQdGdDWEdwMTNORkR0elI3YUxuOWZ3ODI4UWtyNmgtbV9KUk42am1fQk95eGJKOUVIcGdNeTdCZXpBOTRLanhKTGljSkxMUGIzMGZVbWJtTU90OHg5WXFJeVBHckYyeHhwaTJNa3pHbWp5RVB1Z3hRWUVCZVM3OUdLaDdGeXh0aW14V2RZcjdHRzRZbUUwYURSTlBTSU93dlYwdHZlSklEdE5RckhZQ2EzQlR3?oc=5",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZ9IBwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZw?oc=5",
       "items": [
+        {
+          "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - MejorInformado.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZ9IBwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZw?oc=5",
+          "publishedAt": "2026-12-26T23:25:36+00:00",
+          "published": "2026-12-26T23:25:36+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZ9IBwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZw?oc=5\" target=\"_blank\">Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+          "source": "MejorInformado.com",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-26T23:55:29.210940+00:00",
+          "isNew": true,
+          "titleKey": "identificaron detuvieron motociclista escapo tras choque mejorinformado com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZ9IBwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZw?oc=5",
+          "sourcePriority": 3
+        },
         {
           "title": "Violento choque entre dos motos en San Patricio del Chañar: un conductor escapó y buscan identificarlo - MejorInformado.com",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcUhCVHFYcWdhTHRWbEszR2JZTXA1LUdYNVVCVU5xSFB0Z0NYR3AxM05GRHR6UjdhTG45Znc4MjhRa3I2aC1tX0pSTjZqbV9CT3l4Yko5RUhwZ015N0JlekE5NEtqeEpMaWNKTExQYjMwZlVtYm1NT3Q4eDlZcUl5UEdyRjJ4eHBpMk1rekdtanlFUHVneFFZRUJlUzc5R0toN0Z5eHRpbXhXZFlyN0dHNFltRTBhRFJOUFNJT3d2VjB0dmVKSUR0TlFySFlDYTNCVHfSAdIBQVVfeXFMUHFIQlRxWHFnYUx0VmxLM0diWU1wNS1HWDVVQlVOcUhQdGdDWEdwMTNORkR0elI3YUxuOWZ3ODI4UWtyNmgtbV9KUk42am1fQk95eGJKOUVIcGdNeTdCZXpBOTRLanhKTGljSkxMUGIzMGZVbWJtTU90OHg5WXFJeVBHckYyeHhwaTJNa3pHbWp5RVB1Z3hRWUVCZVM3OUdLaDdGeXh0aW14V2RZcjdHRzRZbUUwYURSTlBTSU93dlYwdHZlSklEdE5RckhZQ2EzQlR3?oc=5",
@@ -3124,9 +3143,11 @@
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": -2,
+      "movementDelta": 2,
       "previousCoverage": 1,
-      "newSources": [],
+      "newSources": [
+        "MejorInformado.com"
+      ],
       "sourceDiversity": 1,
       "memoryMatched": true,
       "isNew": false,
@@ -3214,7 +3235,7 @@
           "sourceType": "BUSCADOR / RESPALDO",
           "sourceUrl": "",
           "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
+          "query": "\"San Patricio del Chañar\" Neuquén",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-18T22:20:30.010872+00:00",
@@ -3306,7 +3327,8 @@
       "newSources": [
         "Patagonia Press",
         "Diario Neuquino",
-        "Lmneuquen.com"
+        "Lmneuquen.com",
+        "Diario Río Negro"
       ],
       "sourceDiversity": 5,
       "memoryMatched": true,
@@ -3523,7 +3545,7 @@
       }
     },
     {
-      "eventId": "CHA-49f2bf6d5dcb",
+      "eventId": "CHA-a5814fd13fef",
       "title": "Sunset Malma reunió a 400 personas entre vinos, gastronomía y música en San Patricio del Chañar - Diario Río Negro",
       "publishedAt": "2026-12-21T17:11:41+00:00",
       "firstSeen": "2026-12-21T22:57:16.139785+00:00",
@@ -3532,7 +3554,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 28,
+      "movement": 27,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3566,8 +3588,8 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": -1,
-      "previousCoverage": 1,
+      "movementDelta": -28,
+      "previousCoverage": 6,
       "newSources": [],
       "sourceDiversity": 1,
       "memoryMatched": true,
@@ -4025,6 +4047,25 @@
   ],
   "items": [
     {
+      "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - MejorInformado.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZ9IBwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZw?oc=5",
+      "publishedAt": "2026-12-26T23:25:36+00:00",
+      "published": "2026-12-26T23:25:36+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZ9IBwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZw?oc=5\" target=\"_blank\">Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MejorInformado.com</font>",
+      "source": "MejorInformado.com",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-26T23:55:29.210940+00:00",
+      "isNew": true,
+      "titleKey": "identificaron detuvieron motociclista escapo tras choque mejorinformado com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZ9IBwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZw?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "Violento choque entre dos motos en San Patricio del Chañar: un conductor escapó y buscan identificarlo - MejorInformado.com",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcUhCVHFYcWdhTHRWbEszR2JZTXA1LUdYNVVCVU5xSFB0Z0NYR3AxM05GRHR6UjdhTG45Znc4MjhRa3I2aC1tX0pSTjZqbV9CT3l4Yko5RUhwZ015N0JlekE5NEtqeEpMaWNKTExQYjMwZlVtYm1NT3Q4eDlZcUl5UEdyRjJ4eHBpMk1rekdtanlFUHVneFFZRUJlUzc5R0toN0Z5eHRpbXhXZFlyN0dHNFltRTBhRFJOUFNJT3d2VjB0dmVKSUR0TlFySFlDYTNCVHfSAdIBQVVfeXFMUHFIQlRxWHFnYUx0VmxLM0diWU1wNS1HWDVVQlVOcUhQdGdDWEdwMTNORkR0elI3YUxuOWZ3ODI4UWtyNmgtbV9KUk42am1fQk95eGJKOUVIcGdNeTdCZXpBOTRLanhKTGljSkxMUGIzMGZVbWJtTU90OHg5WXFJeVBHckYyeHhwaTJNa3pHbWp5RVB1Z3hRWUVCZVM3OUdLaDdGeXh0aW14V2RZcjdHRzRZbUUwYURSTlBTSU93dlYwdHZlSklEdE5RckhZQ2EzQlR3?oc=5",
       "publishedAt": "2026-12-26T15:00:49+00:00",
@@ -4110,7 +4151,7 @@
       "sourceType": "BUSCADOR / RESPALDO",
       "sourceUrl": "",
       "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
+      "query": "\"San Patricio del Chañar\" Neuquén",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-18T22:20:30.010872+00:00",
@@ -4331,7 +4372,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-26T20:17:34.423474+00:00",
+    "generatedAt": "2026-12-26T23:55:38.069900+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4894,9 +4935,6 @@
       "CHA-a5814fd13fef": [
         "spc"
       ],
-      "CHA-49f2bf6d5dcb": [
-        "spc"
-      ],
       "CHA-fe2c502fd28e": [
         "spc",
         "parque-industrial"
@@ -4931,7 +4969,7 @@
       "nodes": 46,
       "activeNodes": 4,
       "edges": 3,
-      "eventsLinked": 8,
+      "eventsLinked": 7,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
       "eventsWithSectors": 2,
@@ -4951,11 +4989,11 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-26T20:17:34.458186+00:00",
+    "updatedAt": "2026-12-26T23:55:38.117746+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
     "facts": 9,
-    "coverage": 19,
-    "coveragePerFact": 2.11,
+    "coverage": 20,
+    "coveragePerFact": 2.22,
     "directAnchorFacts": 9,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 2,
