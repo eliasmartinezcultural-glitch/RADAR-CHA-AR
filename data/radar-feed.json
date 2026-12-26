@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:33:02.734637+00:00",
+  "updatedAt": "2026-12-26T09:37:31.704668+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-26T02:32:46.973003+00:00",
+      "lastFetch": "2026-12-26T09:37:14.779073+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:ParseError",
+        "RSS:HTTPError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-26T02:32:47.327818+00:00",
+      "lastFetch": "2026-12-26T09:37:16.178392+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-26T02:32:48.278827+00:00",
+      "lastFetch": "2026-12-26T09:37:17.823000+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-26T02:32:48.970890+00:00",
+      "lastFetch": "2026-12-26T09:37:18.449783+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-26T02:32:50.514448+00:00",
+      "lastFetch": "2026-12-26T09:37:20.026272+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-26T02:32:51.573737+00:00",
+      "lastFetch": "2026-12-26T09:37:21.003401+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-26T02:32:52.616408+00:00",
+      "lastFetch": "2026-12-26T09:37:22.166895+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-26T02:32:52.719263+00:00",
+      "lastFetch": "2026-12-26T09:37:22.365791+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-26T02:32:53.804273+00:00",
+      "lastFetch": "2026-12-26T09:37:23.134830+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-26T02:32:54.357579+00:00",
+      "lastFetch": "2026-12-26T09:37:23.785090+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-26T02:32:55.004403+00:00",
+      "lastFetch": "2026-12-26T09:37:24.665476+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -1461,8 +1461,8 @@
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "el chañar",
-          "san patricio del chañar"
+          "san patricio del chañar",
+          "el chañar"
         ]
       }
     ],
@@ -1827,7 +1827,7 @@
       "forecastGustKmh": 64.0,
       "forecastWindDirection": "SO",
       "forecastTemperatureC": 27.0,
-      "retrievedAt": "2026-12-26T02:32:45.202676+00:00",
+      "retrievedAt": "2026-12-26T09:37:11.945970+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1857,7 +1857,7 @@
       "currentProgrammedMinM3s": 370,
       "programDate": "2026-12-27",
       "tableDate": "2026-12-26",
-      "retrievedAt": "2026-12-26T02:32:45.202676+00:00",
+      "retrievedAt": "2026-12-26T09:37:11.945970+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1877,17 +1877,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-26T02:32:45.202676+00:00"
+    "updatedAt": "2026-12-26T09:37:11.945970+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-26T02:32:45.202676+00:00",
+    "updatedAt": "2026-12-26T09:37:11.945970+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-26T02:32:45.202676+00:00",
+      "retrievedAt": "2026-12-26T09:37:11.945970+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -1899,7 +1899,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-26T02:32:45.202676+00:00",
+      "retrievedAt": "2026-12-26T09:37:11.945970+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -1913,17 +1913,17 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-26T02:32:45.202676+00:00"
+      "retrievedAt": "2026-12-26T09:37:11.945970+00:00"
     },
     "water": {
       "source": "EPAS",
       "sourceTier": "primary",
       "sourceUrl": "https://www.epas.gov.ar/",
-      "semanticState": null,
-      "eventType": null,
-      "detail": null,
-      "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-26T02:32:45.202676+00:00"
+      "semanticState": "evento_hidrico_publicado",
+      "eventType": "water_service_event",
+      "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
+      "publicationState": "specific_local_notice_found",
+      "retrievedAt": "2026-12-26T09:37:11.945970+00:00"
     },
     "sources": [
       {
@@ -2335,7 +2335,7 @@
       "label": "Conversación general",
       "signal": 8,
       "status": "cobertura editorial",
-      "freshnessHours": 105.4,
+      "freshnessHours": 112.4,
       "mode": "evidencia editorial",
       "evidenceCount": 8,
       "sourceContract": {
@@ -2415,7 +2415,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-26T02:32:45.202676+00:00",
+        "retrievedAt": "2026-12-26T09:37:11.945970+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2467,7 +2467,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-26T02:32:45.202676+00:00",
+        "retrievedAt": "2026-12-26T09:37:11.945970+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2567,7 +2567,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-26T02:32:45.202676+00:00"
+        "retrievedAt": "2026-12-26T09:37:11.945970+00:00"
       }
     },
     {
@@ -2613,11 +2613,11 @@
         "source": "EPAS",
         "sourceTier": "primary",
         "sourceUrl": "https://www.epas.gov.ar/",
-        "semanticState": null,
-        "eventType": null,
-        "detail": null,
-        "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-26T02:32:45.202676+00:00"
+        "semanticState": "evento_hidrico_publicado",
+        "eventType": "water_service_event",
+        "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
+        "publicationState": "specific_local_notice_found",
+        "retrievedAt": "2026-12-26T09:37:11.945970+00:00"
       }
     },
     {
@@ -2625,7 +2625,7 @@
       "label": "Servicios e infraestructura",
       "signal": 2,
       "status": "evidencia de servicio",
-      "freshnessHours": 105.4,
+      "freshnessHours": 112.4,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2745,7 +2745,7 @@
       "label": "Producción rural",
       "signal": 1,
       "status": "evidencia productiva",
-      "freshnessHours": 258.6,
+      "freshnessHours": 265.6,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2785,7 +2785,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 229.2,
+      "freshnessHours": 236.3,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2825,7 +2825,7 @@
       "label": "Territorio / microzonas",
       "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 229.2,
+      "freshnessHours": 236.3,
       "mode": "evidencia territorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2882,11 +2882,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-26T02:32:46.973003+00:00",
+        "lastFetch": "2026-12-26T09:37:14.779073+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:ParseError",
+          "RSS:HTTPError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -2898,7 +2898,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-26T02:32:47.327818+00:00",
+        "lastFetch": "2026-12-26T09:37:16.178392+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2913,7 +2913,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-26T02:32:48.278827+00:00",
+        "lastFetch": "2026-12-26T09:37:17.823000+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2928,7 +2928,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-26T02:32:48.970890+00:00",
+        "lastFetch": "2026-12-26T09:37:18.449783+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2944,7 +2944,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-26T02:32:50.514448+00:00",
+        "lastFetch": "2026-12-26T09:37:20.026272+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -2961,7 +2961,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-26T02:32:51.573737+00:00",
+        "lastFetch": "2026-12-26T09:37:21.003401+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2976,7 +2976,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-26T02:32:52.616408+00:00",
+        "lastFetch": "2026-12-26T09:37:22.166895+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2991,7 +2991,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-26T02:32:52.719263+00:00",
+        "lastFetch": "2026-12-26T09:37:22.365791+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3007,7 +3007,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-26T02:32:53.804273+00:00",
+        "lastFetch": "2026-12-26T09:37:23.134830+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3022,7 +3022,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-26T02:32:54.357579+00:00",
+        "lastFetch": "2026-12-26T09:37:23.785090+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3038,7 +3038,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-26T02:32:55.004403+00:00",
+        "lastFetch": "2026-12-26T09:37:24.665476+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3056,18 +3056,18 @@
   },
   "events": [
     {
-      "eventId": "CHA-c4c4e6a58b14",
-      "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
+      "eventId": "CHA-8885a2b99ae7",
+      "title": "Récord en las elecciones 2027, con diez candidatos a intendente y sellos cruzados en Centenario y El Chañar: \"Es un todos contra todos\" - Lmneuquen.com",
       "publishedAt": "2026-12-21T13:38:10+00:00",
-      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "firstSeen": "2026-12-18T06:24:29.461738+00:00",
       "lastSeen": "2026-12-21T13:38:10+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 58,
-      "coverage": 7,
-      "sourceCount": 6,
+      "movement": 56,
+      "coverage": 6,
+      "sourceCount": 5,
       "directSourceCount": 0,
       "territorialAnchors": [
         "el chañar",
@@ -3078,10 +3078,9 @@
         "Diario Neuquino",
         "Lmneuquen.com",
         "Chañar Digital",
-        "econojournal.com.ar",
         "Diario Río Negro"
       ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQS1hKWE11al91WkM0am9sU3dCUGYwWDRDQ0JUbjNILXU0aFBET1JHanU3Tllfa1RMTG5TZldGeVg1VnA0OXhGOHlTWWsyemFEV1RxbW5zblpqVXNLRHZkam95SWNiMUd5b0RQN2dNUVJnc2QzNFlOdWg2QTVGY28zMFVQTjhGVXIwTzJyQmZWWWNVM2tvREFjNEg5blJIbWNQLXlNUk51amI0d1FEOW5nRlFZZm1HanJMT1hqZGZNN1U2TnZ4TjJBQkgxcnBWNm9PYko4d2dJQzE0cEpOMVZFWUZEM1dMQjZjSkk1WnpxVGFHREtN0gH6AUFVX3lxTE1FMEoxSzZiQ19PWWpLS3JnVTY1NEJNZHFHNzVDZjlYdEFQMFJ2UXRBRnltZjdCbzJVV1o0bFdYYkduMEtZbEJEdkRoenRkNzRlUGpJUVBjRDBuUVhOUzJISGlXNVRBeVZZWHBOVnZfMnZmWmZvNTltbnJkTy1HVndWM01ra2stV25aUUdLZmF5NkwzZWtfckdieC0zSkE4Z3dYYkJmZUNWbnFPUzRVTjdDUW0zRFJyZEhsRzJCd29jRFlJVE1wYWxxR2JpTWc0eUNoNHVOcURRZkl2Ulo4bDA5Y3pITF82UENKRFBWazJsTEg1QTRKTWFYWmc?oc=5",
       "items": [
         {
           "title": "Misterio en El Chañar: hallaron una camioneta dada vuelta y sin ocupantes - Patagonia Press",
@@ -3179,25 +3178,6 @@
           "sourcePriority": 3
         },
         {
-          "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
-          "publishedAt": "2026-12-16T17:16:11+00:00",
-          "published": "2026-12-16T17:16:11+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5\" target=\"_blank\">El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">econojournal.com.ar</font>",
-          "source": "econojournal.com.ar",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "\"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-          "isNew": false,
-          "titleKey": "hay candidatos intendente gonzalo nuñez pelea reeleccion final abierto otro clave vaca muerta econojournal com",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
-          "sourcePriority": 3
-        },
-        {
           "title": "San Patricio del Chañar formó nuevos perfiles para Vaca Muerta en su Campus Educativo Municipal - Diario Río Negro",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEhxdEo3LVNtTXczcEFvb2pyZ1pCQndsSDI5UkQzb0NYaXJOV2p2WE5ycFV2dHVxdXMzdWJoMVRaekN5aW55Wmh6OHRYR0JKUWI1a0pqcF9Bc1BJQk90LUJDcTJpOG53TU9KWG1FY1dabzZPNUgyOXVqZG01elRJd0RaTjl5alZSTTYyNGF6aUloeVdiYmRFYVJtTndINVF6WTQtMkgtWUwyeDVsY1FWZWNKQlNOcGFOSkxPR1ZESzMtejN2Q21mR2Z2NG5fZlFiNmVrR1lNa9IB3wFBVV95cUxObE9URmh3OWhMOWFiVE04emN5X0c5X3VFazR3dEJ3R0hsR3Y4VnYzOGNYblhpUGttTkFzc0FqUVZ1Qk9ySUx1SzNkQkw2ZXBTa09jRTJaem1KeEJmWDdZNE9pV0JBdDFESWFLZ2paYzdDay1MMy1xeHV3WmpSNDRVSmwtakJpSEFQSVlhU3E2aHVYOWdRZmJ6TWhhTDNIVDl5U2JFUFpHWjNWNXRJQUNTblg1S0xKS3RuQ1JaSW50REdTUTFab3cwQjhReWNRRkRnWk0yY1AtWmJLc3VvR1Rj?oc=5",
           "publishedAt": "2026-12-21T13:38:10+00:00",
@@ -3217,15 +3197,14 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "ACTIVO",
-      "movementDelta": 19,
+      "lifecycle": "SOSTENIDO",
+      "movementDelta": 17,
       "previousCoverage": 5,
       "newSources": [
         "Patagonia Press",
-        "Diario Neuquino",
-        "econojournal.com.ar"
+        "Diario Neuquino"
       ],
-      "sourceDiversity": 6,
+      "sourceDiversity": 5,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3267,8 +3246,8 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 39,
-      "coverage": 5,
-      "sourceCount": 4,
+      "coverage": 6,
+      "sourceCount": 5,
       "directSourceCount": 0,
       "territorialAnchors": [
         "san patricio del chañar",
@@ -3278,6 +3257,7 @@
         "Diario Río Negro",
         "Lmneuquen.com",
         "Minuto Neuquén",
+        "econojournal.com.ar",
         "Chañar Digital"
       ],
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
@@ -3359,6 +3339,25 @@
           "sourcePriority": 3
         },
         {
+          "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+          "publishedAt": "2026-12-16T08:00:00+00:00",
+          "published": "2026-12-16T08:00:00+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5\" target=\"_blank\">El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">econojournal.com.ar</font>",
+          "source": "econojournal.com.ar",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": false,
+          "titleKey": "hay candidatos intendente gonzalo nuñez pelea reeleccion final abierto otro clave vaca muerta econojournal com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+          "sourcePriority": 3
+        },
+        {
           "title": "San Patricio del Chañar: rematan los restos de un parque automotor en crisis - Chañar Digital",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
           "publishedAt": "2026-12-14T20:30:14+00:00",
@@ -3384,9 +3383,11 @@
       "newSources": [
         "Diario Río Negro",
         "Lmneuquen.com",
-        "Minuto Neuquén"
+        "Minuto Neuquén",
+        "econojournal.com.ar",
+        "Chañar Digital"
       ],
-      "sourceDiversity": 4,
+      "sourceDiversity": 5,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3427,7 +3428,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 33,
+      "movement": 31,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3461,7 +3462,7 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": -1,
+      "movementDelta": -2,
       "previousCoverage": 1,
       "newSources": [],
       "sourceDiversity": 1,
@@ -4051,25 +4052,6 @@
       "sourcePriority": 3
     },
     {
-      "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
-      "publishedAt": "2026-12-16T17:16:11+00:00",
-      "published": "2026-12-16T17:16:11+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5\" target=\"_blank\">El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">econojournal.com.ar</font>",
-      "source": "econojournal.com.ar",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "\"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-      "isNew": false,
-      "titleKey": "hay candidatos intendente gonzalo nuñez pelea reeleccion final abierto otro clave vaca muerta econojournal com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
-      "sourcePriority": 3
-    },
-    {
       "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso - Diario Río Negro",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5",
       "publishedAt": "2026-12-16T16:36:10+00:00",
@@ -4146,6 +4128,25 @@
       "sourcePriority": 3
     },
     {
+      "title": "El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta - econojournal.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "published": "2026-12-16T08:00:00+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5\" target=\"_blank\">El Chañar: hay 10 candidatos a intendente y Gonzalo Núñez pelea una reelección con final abierto en otro municipio clave para Vaca Muerta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">econojournal.com.ar</font>",
+      "source": "econojournal.com.ar",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+      "isNew": false,
+      "titleKey": "hay candidatos intendente gonzalo nuñez pelea reeleccion final abierto otro clave vaca muerta econojournal com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUwzLWJoc1VjNC1BRlZyV3FYVHhWbHRCelVGZlFwbm1VV2FfeHBJUC1KNXdZZnJTZUJvcHh3WFhPV19SMmptUktNWDhzc2tfSC1TLU1Ib0ZHYUdPMEFRSmlfOGF6dlRYb0V3S29LeE1NWkpGOGJZYmh5Qk1rOFR4MFlkcm9laVdWTXF4dEVmV3JLSHQ2cDNWX0hyWVZaQW1mc1d2SDdWcTBOY1FMd1RB?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal - Lmneuquen.com",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXFmUE9EaVVMRXloLXV5czU2Uy1mVUo4elhIS3hTWjdIQmpvRTFUNEV6YV85eUtmWWRDZlNDMXA4TTZ1bUhDRUp3MmZMMjdwUHlJLWRheW1oNzRoWmtJd053V3I0VUZMdHBBbUdjTzdKdXh1YTdVYUVQWDUxU2lsN1YxWGdqNmt3Ui1CREJuR3hlT0RNSmdSZWIzZEFtc1o4Znc3N2NKN1dHYkFVU2J3SEJVNnFfM2tJSlV0UjE3ZThxbWlaWHgyNDlYTFpzdGVheUHSAdcBQVVfeXFMUGV0Y2ljRFk5WGd5aFpuei1kUVgyaE50aU5kLXVfbUlfWXJhSWRWRmg5ZDZkb0ktaHc1alJGd2RCbi1VQXdLdVRua0V0UldiTmZMVWN5d3o4VXhqdmQ0LWRqMTlMNDNuaGlNMHE5ZFl5R0JneGVTam0yaGRJN1UyTFBrekp0THNMR1J2OUZaNVFqSUVORXNKT1JwWV9YQzNVVTdSaHRJdlNKUDBjcUtxeHo1eXRMbGtCWGFnVElMQ0djZTg4RXhuLWJ0dlRPdlZRRXhwTVZTNW8?oc=5",
       "publishedAt": "2026-12-16T08:00:00+00:00",
@@ -4205,7 +4206,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-26T02:33:12.047869+00:00",
+    "generatedAt": "2026-12-26T09:37:43.113162+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4762,9 +4763,6 @@
       }
     ],
     "eventNodes": {
-      "CHA-c4c4e6a58b14": [
-        "spc"
-      ],
       "CHA-8885a2b99ae7": [
         "spc"
       ],
@@ -4805,7 +4803,7 @@
       "nodes": 46,
       "activeNodes": 4,
       "edges": 3,
-      "eventsLinked": 8,
+      "eventsLinked": 7,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
       "eventsWithSectors": 2,
@@ -4825,7 +4823,7 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-26T02:33:12.080748+00:00",
+    "updatedAt": "2026-12-26T09:37:43.157097+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
     "facts": 8,
     "coverage": 18,
