@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:58:37.004762+00:00",
+  "updatedAt": "2026-12-27T22:05:30.239879+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,7 +49,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-27T17:58:18.893953+00:00",
+      "lastFetch": "2026-12-27T22:05:11.618191+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-27T17:58:20.531961+00:00",
+      "lastFetch": "2026-12-27T22:05:12.818907+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-27T17:58:22.050029+00:00",
+      "lastFetch": "2026-12-27T22:05:14.232187+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-27T17:58:22.336494+00:00",
+      "lastFetch": "2026-12-27T22:05:14.672573+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-27T17:58:23.724334+00:00",
+      "lastFetch": "2026-12-27T22:05:15.990448+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-27T17:58:24.480200+00:00",
+      "lastFetch": "2026-12-27T22:05:16.808800+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-27T17:58:25.401845+00:00",
+      "lastFetch": "2026-12-27T22:05:17.428720+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-27T17:58:25.611088+00:00",
+      "lastFetch": "2026-12-27T22:05:17.596629+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -171,17 +171,17 @@
     {
       "name": "Diario Río Negro",
       "type": "MEDIO REGIONAL",
-      "mode": "SIN RESPUESTA",
-      "signals": 0,
+      "mode": "RSS DIRECTO",
+      "signals": 2,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-27T17:58:27.855396+00:00",
+      "lastFetch": "2026-12-27T22:05:20.606746+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
         "WEB:AttributeError"
       ],
       "directAvailability": "available",
-      "freshnessHours": null
+      "freshnessHours": 0.4
     },
     {
       "name": "Mejor Informado",
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-27T17:58:28.128088+00:00",
+      "lastFetch": "2026-12-27T22:05:20.908743+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-27T17:58:28.718168+00:00",
+      "lastFetch": "2026-12-27T22:05:21.381102+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -602,10 +602,10 @@
       "group": "REGIONAL",
       "role": "medio regional",
       "url": "https://www.rionegro.com.ar/",
-      "signals": 4,
-      "directSignals": 4,
+      "signals": 6,
+      "directSignals": 6,
       "anchoredSignals": 0,
-      "lastSeen": "2026-12-21T17:11:41+00:00",
+      "lastSeen": "2026-12-27T21:41:05+00:00",
       "status": "CON SEÑALES",
       "note": "ausencia de señales no equivale a ausencia del hecho"
     },
@@ -709,13 +709,13 @@
   "languageAudit": [
     {
       "term": "el chañar",
-      "hits": 17,
-      "direct": 17
+      "hits": 19,
+      "direct": 19
     },
     {
       "term": "san patricio del chañar",
-      "hits": 12,
-      "direct": 12
+      "hits": 14,
+      "direct": 14
     },
     {
       "term": "parque industrial",
@@ -1069,8 +1069,8 @@
         "source": "Diario Río Negro",
         "group": "REGIONAL",
         "role": "medio regional",
-        "accepted": 4,
-        "direct": 4,
+        "accepted": 6,
+        "direct": 6,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1359,13 +1359,13 @@
       {
         "source": "Diario Río Negro",
         "topic": "SERVICIOS",
-        "accepted": 4,
-        "direct": 4,
+        "accepted": 6,
+        "direct": 6,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
-          "el chañar",
-          "san patricio del chañar"
+          "san patricio del chañar",
+          "el chañar"
         ]
       },
       {
@@ -1504,8 +1504,8 @@
     "languagePrecision": [
       {
         "term": "san patricio del chañar",
-        "acceptedHits": 13,
-        "directHits": 13,
+        "acceptedHits": 15,
+        "directHits": 15,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1518,8 +1518,8 @@
       },
       {
         "term": "el chañar",
-        "acceptedHits": 19,
-        "directHits": 19,
+        "acceptedHits": 21,
+        "directHits": 21,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1844,12 +1844,12 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 17,
-    "direct": 17,
+    "total": 19,
+    "direct": 19,
     "regional": 0,
-    "new": 0,
+    "new": 2,
     "sources": 9,
-    "directSignals": 0,
+    "directSignals": 2,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
     "precisionRule": "evidence-first",
@@ -1862,7 +1862,7 @@
       "forecastGustKmh": 30.0,
       "forecastWindDirection": "SE",
       "forecastTemperatureC": 36.0,
-      "retrievedAt": "2026-12-27T17:58:16.601551+00:00",
+      "retrievedAt": "2026-12-27T22:05:09.589607+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1892,7 +1892,7 @@
       "currentProgrammedMinM3s": 350,
       "programDate": "2026-12-28",
       "tableDate": "2026-12-27",
-      "retrievedAt": "2026-12-27T17:58:16.601551+00:00",
+      "retrievedAt": "2026-12-27T22:05:09.589607+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1912,17 +1912,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-27T17:58:16.601551+00:00"
+    "updatedAt": "2026-12-27T22:05:09.589607+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-27T17:58:16.601551+00:00",
+    "updatedAt": "2026-12-27T22:05:09.589607+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-27T17:58:16.601551+00:00",
+      "retrievedAt": "2026-12-27T22:05:09.589607+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -1934,7 +1934,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-27T17:58:16.601551+00:00",
+      "retrievedAt": "2026-12-27T22:05:09.589607+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -1948,7 +1948,7 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-27T17:58:16.601551+00:00"
+      "retrievedAt": "2026-12-27T22:05:09.589607+00:00"
     },
     "water": {
       "source": "EPAS",
@@ -1958,7 +1958,7 @@
       "eventType": "water_service_event",
       "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
       "publicationState": "specific_local_notice_found",
-      "retrievedAt": "2026-12-27T17:58:16.601551+00:00"
+      "retrievedAt": "2026-12-27T22:05:09.589607+00:00"
     },
     "sources": [
       {
@@ -2370,7 +2370,7 @@
       "label": "Conversación general",
       "signal": 8,
       "status": "cobertura editorial",
-      "freshnessHours": 15.1,
+      "freshnessHours": 0.4,
       "mode": "evidencia editorial",
       "evidenceCount": 8,
       "sourceContract": {
@@ -2450,7 +2450,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-27T17:58:16.601551+00:00",
+        "retrievedAt": "2026-12-27T22:05:09.589607+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2502,7 +2502,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-27T17:58:16.601551+00:00",
+        "retrievedAt": "2026-12-27T22:05:09.589607+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2602,7 +2602,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-27T17:58:16.601551+00:00"
+        "retrievedAt": "2026-12-27T22:05:09.589607+00:00"
       }
     },
     {
@@ -2652,7 +2652,7 @@
         "eventType": "water_service_event",
         "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
         "publicationState": "specific_local_notice_found",
-        "retrievedAt": "2026-12-27T17:58:16.601551+00:00"
+        "retrievedAt": "2026-12-27T22:05:09.589607+00:00"
       }
     },
     {
@@ -2660,7 +2660,7 @@
       "label": "Servicios e infraestructura",
       "signal": 2,
       "status": "evidencia de servicio",
-      "freshnessHours": 144.8,
+      "freshnessHours": 148.9,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2780,7 +2780,7 @@
       "label": "Producción rural",
       "signal": 1,
       "status": "evidencia productiva",
-      "freshnessHours": 298.0,
+      "freshnessHours": 302.1,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2820,7 +2820,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 268.7,
+      "freshnessHours": 272.8,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2860,7 +2860,7 @@
       "label": "Territorio / microzonas",
       "signal": 1,
       "status": "hecho territorial",
-      "freshnessHours": 268.7,
+      "freshnessHours": 272.8,
       "mode": "evidencia territorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2917,7 +2917,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-27T17:58:18.893953+00:00",
+        "lastFetch": "2026-12-27T22:05:11.618191+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2933,7 +2933,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-27T17:58:20.531961+00:00",
+        "lastFetch": "2026-12-27T22:05:12.818907+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2948,7 +2948,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-27T17:58:22.050029+00:00",
+        "lastFetch": "2026-12-27T22:05:14.232187+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2963,7 +2963,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-27T17:58:22.336494+00:00",
+        "lastFetch": "2026-12-27T22:05:14.672573+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2979,7 +2979,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-27T17:58:23.724334+00:00",
+        "lastFetch": "2026-12-27T22:05:15.990448+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -2996,7 +2996,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-27T17:58:24.480200+00:00",
+        "lastFetch": "2026-12-27T22:05:16.808800+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3011,7 +3011,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-27T17:58:25.401845+00:00",
+        "lastFetch": "2026-12-27T22:05:17.428720+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3026,7 +3026,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-27T17:58:25.611088+00:00",
+        "lastFetch": "2026-12-27T22:05:17.596629+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3039,17 +3039,17 @@
       {
         "name": "Diario Río Negro",
         "type": "MEDIO REGIONAL",
-        "mode": "SIN RESPUESTA",
-        "signals": 0,
+        "mode": "RSS DIRECTO",
+        "signals": 2,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-27T17:58:27.855396+00:00",
+        "lastFetch": "2026-12-27T22:05:20.606746+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
           "WEB:AttributeError"
         ],
         "directAvailability": "available",
-        "freshnessHours": null
+        "freshnessHours": 0.4
       },
       {
         "name": "Mejor Informado",
@@ -3057,7 +3057,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-27T17:58:28.128088+00:00",
+        "lastFetch": "2026-12-27T22:05:20.908743+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3073,7 +3073,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-27T17:58:28.718168+00:00",
+        "lastFetch": "2026-12-27T22:05:21.381102+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3092,28 +3092,48 @@
   "events": [
     {
       "eventId": "CHA-8885a2b99ae7",
-      "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - MejorInformado.com",
-      "publishedAt": "2026-12-27T02:51:51+00:00",
+      "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja",
+      "publishedAt": "2026-12-27T21:41:05+00:00",
       "firstSeen": "2026-12-26T23:55:29.210940+00:00",
-      "lastSeen": "2026-12-27T02:51:51+00:00",
+      "lastSeen": "2026-12-27T21:41:05+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 73,
-      "coverage": 3,
-      "sourceCount": 2,
-      "directSourceCount": 0,
+      "movement": 92,
+      "coverage": 5,
+      "sourceCount": 3,
+      "directSourceCount": 1,
       "territorialAnchors": [
         "san patricio del chañar",
         "el chañar"
       ],
       "sources": [
+        "Diario Río Negro",
         "Flipr.news",
         "MejorInformado.com"
       ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZ9IBwgFBVV95cUxQZnk1ZWFURmNHdEhwb0dBZEdoTkhtejFXQ25oZVdFOENydWFkaE1LZUFBT1l3SnJDTC1tbHVCOWV4WUxTX2ZqSWI0WUp1T3hlWEVUNzdfdERfU2ZjdHRpT2F0aHRtZ3ptZWJ0SWQ3TVczc1d0ZkM3R1A0dmE1U3owdnZGSU8wWVNNOGJVREZfNVF4RW9PaGRMM01KYW1FUF9GbDBBR3lDNmlWOWdVRHBoSEgyaWdhNllwbUowSmVsR0FyZw?oc=5",
+      "evidenceUrl": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
       "items": [
+        {
+          "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja",
+          "url": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
+          "publishedAt": "2026-12-27T20:13:57+00:00",
+          "published": "2026-12-27T20:13:57+00:00",
+          "description": "",
+          "source": "Diario Río Negro",
+          "sourceType": "MEDIO REGIONAL",
+          "sourceUrl": "https://www.rionegro.com.ar/",
+          "collection": "DIRECTA",
+          "query": "https://www.rionegro.com.ar/feed/",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-27T22:05:30.239879+00:00",
+          "isNew": true,
+          "titleKey": "violencia genero detuvieron hombre acusado tres ataques pareja",
+          "evidenceUrl": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
+          "sourcePriority": 2
+        },
         {
           "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - Flipr.news",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbE5odjh6VWJRMjVLUkdiZ1hkSmlsY2FzTEVCZkJMYkxpQzBhd2NnaXVOT2xPamFqMUZ4N2ZDYzZnV1VXWmRXd3c1RU8zMWxFUzFOcGd6ajRRTEdQTm00aGVfek9PWG5hN2k2UjN6N0Z4ZkxVbFg5dHlZbmk2aElUWTNyaUZJVHNGTFJGQXJxbjIwLTM3QU9xaFFTTnYwMVBPVmozMURCbVlLTEJVWnpKb2pZb19Ub0wxbzdxTFNId2JHVFhwUUF6YXBwM1ZSc0gwRXAtenYwRQ?oc=5",
@@ -3153,6 +3173,25 @@
           "sourcePriority": 3
         },
         {
+          "title": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista",
+          "url": "https://www.rionegro.com.ar/justicia/lo-acusaron-de-provocar-un-choque-en-san-patricio-del-chanar-y-escapar-sin-asistir-a-un-motociclista-4850136/",
+          "publishedAt": "2026-12-27T21:41:05+00:00",
+          "published": "2026-12-27T21:41:05+00:00",
+          "description": "",
+          "source": "Diario Río Negro",
+          "sourceType": "MEDIO REGIONAL",
+          "sourceUrl": "https://www.rionegro.com.ar/",
+          "collection": "DIRECTA",
+          "query": "https://www.rionegro.com.ar/feed/",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-27T22:05:30.239879+00:00",
+          "isNew": true,
+          "titleKey": "acusaron provocar choque escapar sin asistir motociclista",
+          "evidenceUrl": "https://www.rionegro.com.ar/justicia/lo-acusaron-de-provocar-un-choque-en-san-patricio-del-chanar-y-escapar-sin-asistir-a-un-motociclista-4850136/",
+          "sourcePriority": 2
+        },
+        {
           "title": "Violento choque entre dos motos en San Patricio del Chañar: un conductor escapó y buscan identificarlo - MejorInformado.com",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcUhCVHFYcWdhTHRWbEszR2JZTXA1LUdYNVVCVU5xSFB0Z0NYR3AxM05GRHR6UjdhTG45Znc4MjhRa3I2aC1tX0pSTjZqbV9CT3l4Yko5RUhwZ015N0JlekE5NEtqeEpMaWNKTExQYjMwZlVtYm1NT3Q4eDlZcUl5UEdyRjJ4eHBpMk1rekdtanlFUHVneFFZRUJlUzc5R0toN0Z5eHRpbXhXZFlyN0dHNFltRTBhRFJOUFNJT3d2VjB0dmVKSUR0TlFySFlDYTNCVHfSAdIBQVVfeXFMUHFIQlRxWHFnYUx0VmxLM0diWU1wNS1HWDVVQlVOcUhQdGdDWEdwMTNORkR0elI3YUxuOWZ3ODI4UWtyNmgtbV9KUk42am1fQk95eGJKOUVIcGdNeTdCZXpBOTRLanhKTGljSkxMUGIzMGZVbWJtTU90OHg5WXFJeVBHckYyeHhwaTJNa3pHbWp5RVB1Z3hRWUVCZVM3OUdLaDdGeXh0aW14V2RZcjdHRzRZbUUwYURSTlBTSU93dlYwdHZlSklEdE5RckhZQ2EzQlR3?oc=5",
           "publishedAt": "2026-12-26T15:00:49+00:00",
@@ -3173,12 +3212,13 @@
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": -1,
+      "movementDelta": 19,
       "previousCoverage": 3,
       "newSources": [
+        "Diario Río Negro",
         "MejorInformado.com"
       ],
-      "sourceDiversity": 2,
+      "sourceDiversity": 3,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3213,14 +3253,14 @@
       "eventId": "CHA-369c87548bd5",
       "title": "Una elección inédita: diez candidatos ponen a prueba el mapa político de El Chañar - Chañar Digital",
       "publishedAt": "2026-12-21T13:38:10+00:00",
-      "firstSeen": "2026-12-18T06:24:29.461738+00:00",
+      "firstSeen": "2026-12-16T23:23:17.761368+00:00",
       "lastSeen": "2026-12-21T13:38:10+00:00",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 39,
-      "coverage": 7,
+      "movement": 47,
+      "coverage": 8,
       "sourceCount": 5,
       "directSourceCount": 0,
       "territorialAnchors": [
@@ -3277,8 +3317,8 @@
         {
           "title": "De San Patricio del Chañar a la Reserva del Nacional B con tan solo 16 años - Chañar Digital",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5",
-          "publishedAt": "2026-12-17T02:03:01+00:00",
-          "published": "2026-12-17T02:03:01+00:00",
+          "publishedAt": "2026-12-16T08:00:00+00:00",
+          "published": "2026-12-16T08:00:00+00:00",
           "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5\" target=\"_blank\">De San Patricio del Chañar a la Reserva del Nacional B con tan solo 16 años</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
           "source": "Chañar Digital",
           "sourceType": "BUSCADOR / RESPALDO",
@@ -3291,6 +3331,25 @@
           "isNew": false,
           "titleKey": "reserva nacional tan solo años digital",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "San Patricio del Chañar: rematan los restos de un parque automotor en crisis - Chañar Digital",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
+          "publishedAt": "2026-12-14T20:30:14+00:00",
+          "published": "2026-12-14T20:30:14+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5\" target=\"_blank\">San Patricio del Chañar: rematan los restos de un parque automotor en crisis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+          "source": "Chañar Digital",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
+          "isNew": false,
+          "titleKey": "rematan restos parque automotor crisis digital",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
           "sourcePriority": 3
         },
         {
@@ -3371,7 +3430,7 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": 23,
+      "movementDelta": 31,
       "previousCoverage": 1,
       "newSources": [
         "Patagonia Press",
@@ -3421,8 +3480,8 @@
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
       "movement": 23,
-      "coverage": 4,
-      "sourceCount": 3,
+      "coverage": 3,
+      "sourceCount": 2,
       "directSourceCount": 0,
       "territorialAnchors": [
         "san patricio del chañar",
@@ -3430,8 +3489,7 @@
       ],
       "sources": [
         "Diario Río Negro",
-        "Minuto Neuquén",
-        "Chañar Digital"
+        "Minuto Neuquén"
       ],
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5",
       "items": [
@@ -3491,25 +3549,6 @@
           "titleKey": "condenaron mujer venta drogas decomisaron mas millones minuto",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnZwQjU3NkJBYXBFb3QxUnJkckNXN0cyQXdPTktsZUpGOTVxMHBzTXh2WWYzLTNuODdsY1ZPR29vTnJMWkstX0lkWVQ3QTJvVXFEN2cwdWs0T19wMTQ1Z1hPLVNKX2NrWW9iTnZ6NzZzZkdKV0poS1c5dldTWVcySExDVzNIY0JUOWNfUWJCV3lyR1V3VWxtbWxyM25lTk1aTlJtemRYUXF5Rll5V0haTEk0YWtJMFI2azRYell6dmE3RFJvYXBzdHJGaVNBN1BsV0hHbmdJenVRM3FjVkt0TjdZUQ?oc=5",
           "sourcePriority": 3
-        },
-        {
-          "title": "San Patricio del Chañar: rematan los restos de un parque automotor en crisis - Chañar Digital",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
-          "publishedAt": "2026-12-14T20:30:14+00:00",
-          "published": "2026-12-14T20:30:14+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5\" target=\"_blank\">San Patricio del Chañar: rematan los restos de un parque automotor en crisis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-          "source": "Chañar Digital",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-16T23:23:17.761368+00:00",
-          "isNew": false,
-          "titleKey": "rematan restos parque automotor crisis digital",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1pyNWZtcnp2a1R6b252T1hkUG84cHVkT2d4U3lUb2c4cmdKbnVoVVlFaEk0Ukd4NnFNaG0tUXM1dEE4VV9xd2Rra0FXcEp1TlBFVURTdW1PU2I1TnZLaHRzVDFUbm8xX0tncElieEpxeXFBNGk4SUh2ampYWmUwRE0tSDFSSUZDc3NzaE9FcE9VcW1tbnRhMG9FYmdNVXRuQU1Wak94N0FQdFlWeTRhWUxvcnRVSTJqN0p2TW9yUnVHOWM?oc=5",
-          "sourcePriority": 3
         }
       ],
       "lifecycle": "ACTIVO",
@@ -3517,10 +3556,9 @@
       "previousCoverage": 1,
       "newSources": [
         "Diario Río Negro",
-        "Minuto Neuquén",
-        "Chañar Digital"
+        "Minuto Neuquén"
       ],
-      "sourceDiversity": 3,
+      "sourceDiversity": 2,
       "memoryMatched": true,
       "isNew": false,
       "view": "INCIDENCIA",
@@ -3552,7 +3590,7 @@
       }
     },
     {
-      "eventId": "CHA-22b8f7d2060f",
+      "eventId": "CHA-6d3b547b07e1",
       "title": "Sunset Malma reunió a 400 personas entre vinos, gastronomía y música en San Patricio del Chañar - Diario Río Negro",
       "publishedAt": "2026-12-21T17:11:41+00:00",
       "firstSeen": "2026-12-21T22:57:16.139785+00:00",
@@ -3561,7 +3599,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 22,
+      "movement": 21,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3595,7 +3633,7 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": -17,
+      "movementDelta": -2,
       "previousCoverage": 4,
       "newSources": [],
       "sourceDiversity": 1,
@@ -3968,6 +4006,44 @@
   ],
   "items": [
     {
+      "title": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista",
+      "url": "https://www.rionegro.com.ar/justicia/lo-acusaron-de-provocar-un-choque-en-san-patricio-del-chanar-y-escapar-sin-asistir-a-un-motociclista-4850136/",
+      "publishedAt": "2026-12-27T21:41:05+00:00",
+      "published": "2026-12-27T21:41:05+00:00",
+      "description": "",
+      "source": "Diario Río Negro",
+      "sourceType": "MEDIO REGIONAL",
+      "sourceUrl": "https://www.rionegro.com.ar/",
+      "collection": "DIRECTA",
+      "query": "https://www.rionegro.com.ar/feed/",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-27T22:05:30.239879+00:00",
+      "isNew": true,
+      "titleKey": "acusaron provocar choque escapar sin asistir motociclista",
+      "evidenceUrl": "https://www.rionegro.com.ar/justicia/lo-acusaron-de-provocar-un-choque-en-san-patricio-del-chanar-y-escapar-sin-asistir-a-un-motociclista-4850136/",
+      "sourcePriority": 2
+    },
+    {
+      "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja",
+      "url": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
+      "publishedAt": "2026-12-27T20:13:57+00:00",
+      "published": "2026-12-27T20:13:57+00:00",
+      "description": "",
+      "source": "Diario Río Negro",
+      "sourceType": "MEDIO REGIONAL",
+      "sourceUrl": "https://www.rionegro.com.ar/",
+      "collection": "DIRECTA",
+      "query": "https://www.rionegro.com.ar/feed/",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-27T22:05:30.239879+00:00",
+      "isNew": true,
+      "titleKey": "violencia genero detuvieron hombre acusado tres ataques pareja",
+      "evidenceUrl": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
+      "sourcePriority": 2
+    },
+    {
       "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - Flipr.news",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbE5odjh6VWJRMjVLUkdiZ1hkSmlsY2FzTEVCZkJMYkxpQzBhd2NnaXVOT2xPamFqMUZ4N2ZDYzZnV1VXWmRXd3c1RU8zMWxFUzFOcGd6ajRRTEdQTm00aGVfek9PWG5hN2k2UjN6N0Z4ZkxVbFg5dHlZbmk2aElUWTNyaUZJVHNGTFJGQXJxbjIwLTM3QU9xaFFTTnYwMVBPVmozMURCbVlLTEJVWnpKb2pZb19Ub0wxbzdxTFNId2JHVFhwUUF6YXBwM1ZSc0gwRXAtenYwRQ?oc=5",
       "publishedAt": "2026-12-27T02:51:51+00:00",
@@ -4120,25 +4196,6 @@
       "sourcePriority": 3
     },
     {
-      "title": "De San Patricio del Chañar a la Reserva del Nacional B con tan solo 16 años - Chañar Digital",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5",
-      "publishedAt": "2026-12-17T02:03:01+00:00",
-      "published": "2026-12-17T02:03:01+00:00",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5\" target=\"_blank\">De San Patricio del Chañar a la Reserva del Nacional B con tan solo 16 años</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-      "source": "Chañar Digital",
-      "sourceType": "BUSCADOR / RESPALDO",
-      "sourceUrl": "",
-      "collection": "BUSCADOR",
-      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-18T06:24:29.461738+00:00",
-      "isNew": false,
-      "titleKey": "reserva nacional tan solo años digital",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5",
-      "sourcePriority": 3
-    },
-    {
       "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso - Diario Río Negro",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd19qZWtVdzVJdjFEOTRwNzl3ZG81Y1dHTUJMcElxYXVTZ2ZCVFZkRWIxOWE3U0ZZanhqOF9TczkyVW9uWjVEcEtPQVBVMXhULVZLSXh5MXZmTjNNcjFaN0VrZDdHTURDcF9hemZaUkR6dV9JOGxmNFRzTjIwZERlN2ktZXRDX0ZVcEZaVHdRUXl5bmF4bjdHSkM0VXR5TkN5NFR5UlBfekMyOVhEbjk0VHJ6YkFzaGZDZDR3YUhNeGpzaUV1OERhQmVwRDJ0dEtCN090NnNtMUtfVmNRY3RTdNIB6AFBVV95cUxON1NSVlJ5RkpfTTNuWkJHMlZNTFM0RFZCblNNSEZldDktTmF2ZlBOelRwdTRGR085SzFLZ1VLaExBeDBLajZITklPM2lLeWpGWHpHSGo4SDYyZTlRTHFPaXdZZGZTSG82VjFBa3VKcTZINFJiUldydzJObUFISGtpT2hJdERKWXNlYjg1WjdqTkg3MUczanFmZ1Q2bTAtTHVwZURuTElOM1BuN0pOelRPY2dIa0gwbFBrMlJUZWlKQ0o5TGpDQTlUTUR5VkdseXZwQ3pfSmRsbzRTbTNVOVhEb3I3Sm5GOERs?oc=5",
       "publishedAt": "2026-12-16T16:36:10+00:00",
@@ -4253,6 +4310,25 @@
       "sourcePriority": 3
     },
     {
+      "title": "De San Patricio del Chañar a la Reserva del Nacional B con tan solo 16 años - Chañar Digital",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "published": "2026-12-16T08:00:00+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5\" target=\"_blank\">De San Patricio del Chañar a la Reserva del Nacional B con tan solo 16 años</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
+      "source": "Chañar Digital",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-18T06:24:29.461738+00:00",
+      "isNew": false,
+      "titleKey": "reserva nacional tan solo años digital",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc01XMlNyalN3dThwcE42bmgyQmFDOHFNZlpfdzFUT0tDUkUyQW1YTVFQczZVYkpBV2RNLWZBTHhYTWxhWlZPRnlkYXliN3k0TTI0OFRpLXpBME5Yd3phNk5IR1VNX20zdVZVTmxPQlFJWERJdlVTSm1VRlR5b0k3dHNXcHBUMm8wYThBTGRKRGJnSnJRVDFMb19KQU9QbXFjbUhuVjZxX2oyaERCU05lYVFHdENTeS1Rd3hGc3pzbnhyVktr?oc=5",
+      "sourcePriority": 3
+    },
+    {
       "title": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos - Chañar Digital",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2xxQjJOZkZualp0VkMwek1COWRsV2llaXBGQVp5N0g5Nm1DbHMyYWJLMjkwSzlHbTR1LS1sVnR0TlhlVUdFRV9PcmNlN19KV3h1eGZHQU45M3JkOXlqNnNlM2VZVzdGcGkyeUlXNWc5Rm1fWG9SSHVIQWFoNjZvbzJ3a0xKeTdXMXlwbDk4OXZWOFMtSHFEamdQdGVYYWtpdlVocFN5azlpMEcwS2ZYSnFkNXlCRlhkY2VVNEl3NFF5ZXloeXBjMFVFajV5NGxGaG55Tm9Za0FqZGxsbDIwclZB?oc=5",
       "publishedAt": "2026-12-15T08:00:00+00:00",
@@ -4293,7 +4369,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-27T17:58:45.809473+00:00",
+    "generatedAt": "2026-12-27T22:05:39.034323+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4852,9 +4928,6 @@
       "CHA-6d3b547b07e1": [
         "spc"
       ],
-      "CHA-22b8f7d2060f": [
-        "spc"
-      ],
       "CHA-fe2c502fd28e": [
         "spc",
         "parque-industrial"
@@ -4885,7 +4958,7 @@
       "nodes": 46,
       "activeNodes": 3,
       "edges": 2,
-      "eventsLinked": 8,
+      "eventsLinked": 7,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
       "eventsWithSectors": 1,
@@ -4905,11 +4978,11 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-27T17:58:45.839957+00:00",
+    "updatedAt": "2026-12-27T22:05:39.075812+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
     "facts": 8,
-    "coverage": 19,
-    "coveragePerFact": 2.38,
+    "coverage": 21,
+    "coveragePerFact": 2.62,
     "directAnchorFacts": 8,
     "directAnchorPct": 100.0,
     "territorySpecificFacts": 1,
