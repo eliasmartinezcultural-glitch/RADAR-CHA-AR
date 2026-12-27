@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:10:40.513405+00:00",
+  "updatedAt": "2026-12-27T11:59:07.175708+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-27T05:10:28.141499+00:00",
+      "lastFetch": "2026-12-27T11:58:43.349402+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:ParseError",
+        "RSS:HTTPError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-27T05:10:28.438940+00:00",
+      "lastFetch": "2026-12-27T11:58:45.160512+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-27T05:10:29.135829+00:00",
+      "lastFetch": "2026-12-27T11:58:46.979288+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-27T05:10:29.388838+00:00",
+      "lastFetch": "2026-12-27T11:58:47.521767+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-27T05:10:30.232629+00:00",
+      "lastFetch": "2026-12-27T11:58:49.088357+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-27T05:10:31.096378+00:00",
+      "lastFetch": "2026-12-27T11:58:50.265508+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-27T05:10:31.645332+00:00",
+      "lastFetch": "2026-12-27T11:58:51.091075+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-27T05:10:31.694396+00:00",
+      "lastFetch": "2026-12-27T11:58:51.324024+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -174,7 +174,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-27T05:10:31.781649+00:00",
+      "lastFetch": "2026-12-27T11:58:56.882191+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-27T05:10:32.030984+00:00",
+      "lastFetch": "2026-12-27T11:58:57.508179+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-27T05:10:32.619242+00:00",
+      "lastFetch": "2026-12-27T11:59:00.132686+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -1008,8 +1008,8 @@
         "source": "Chañar Digital",
         "group": "LOCAL",
         "role": "medio local",
-        "accepted": 6,
-        "direct": 6,
+        "accepted": 5,
+        "direct": 5,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1357,7 +1357,7 @@
     ],
     "matrix": [
       {
-        "source": "Chañar Digital",
+        "source": "Diario Río Negro",
         "topic": "SERVICIOS",
         "accepted": 4,
         "direct": 4,
@@ -1365,15 +1365,14 @@
         "falsePositives": 0,
         "territorialTerms": [
           "el chañar",
-          "san patricio del chañar",
-          "loteo social"
+          "san patricio del chañar"
         ]
       },
       {
-        "source": "Diario Río Negro",
+        "source": "Chañar Digital",
         "topic": "SERVICIOS",
-        "accepted": 4,
-        "direct": 4,
+        "accepted": 3,
+        "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
@@ -1827,8 +1826,8 @@
       },
       {
         "term": "loteo social",
-        "acceptedHits": 1,
-        "directHits": 1,
+        "acceptedHits": 0,
+        "directHits": 0,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       }
@@ -1848,7 +1847,7 @@
     "total": 17,
     "direct": 17,
     "regional": 0,
-    "new": 1,
+    "new": 0,
     "sources": 9,
     "directSignals": 0,
     "localDirectSignals": 0,
@@ -1859,11 +1858,11 @@
   "environment": {
     "weather": {
       "dataType": "forecast",
-      "forecastWindKmh": 48.0,
-      "forecastGustKmh": 65.0,
-      "forecastWindDirection": "SO",
-      "forecastTemperatureC": 29.0,
-      "retrievedAt": "2026-12-27T05:10:26.754411+00:00",
+      "forecastWindKmh": 34.0,
+      "forecastGustKmh": 34.0,
+      "forecastWindDirection": "SE",
+      "forecastTemperatureC": 36.0,
+      "retrievedAt": "2026-12-27T11:58:40.801784+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1893,7 +1892,7 @@
       "currentProgrammedMinM3s": 350,
       "programDate": "2026-12-28",
       "tableDate": "2026-12-27",
-      "retrievedAt": "2026-12-27T05:10:26.754411+00:00",
+      "retrievedAt": "2026-12-27T11:58:40.801784+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1913,27 +1912,33 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-27T05:10:26.754411+00:00"
+    "updatedAt": "2026-12-27T11:58:40.801784+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-27T05:10:26.754411+00:00",
+    "updatedAt": "2026-12-27T11:58:40.801784+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
-      "publicationState": "source_unreachable",
-      "retrievedAt": "2026-12-27T05:10:26.754411+00:00",
-      "evidence": {}
+      "publicationState": "source_reachable_no_current_machine_readable_state",
+      "retrievedAt": "2026-12-27T11:58:40.801784+00:00",
+      "evidence": {
+        "route7Mention": false,
+        "route8Mention": false
+      }
     },
     "route8": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
-      "publicationState": "source_unreachable",
-      "retrievedAt": "2026-12-27T05:10:26.754411+00:00",
-      "evidence": {}
+      "publicationState": "source_reachable_no_current_machine_readable_state",
+      "retrievedAt": "2026-12-27T11:58:40.801784+00:00",
+      "evidence": {
+        "route7Mention": false,
+        "route8Mention": false
+      }
     },
     "energy": {
       "source": "EPEN",
@@ -1943,26 +1948,25 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-27T05:10:26.754411+00:00"
+      "retrievedAt": "2026-12-27T11:58:40.801784+00:00"
     },
     "water": {
       "source": "EPAS",
       "sourceTier": "primary",
       "sourceUrl": "https://www.epas.gov.ar/",
-      "semanticState": null,
-      "eventType": null,
-      "detail": null,
-      "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-27T05:10:26.754411+00:00"
+      "semanticState": "evento_hidrico_publicado",
+      "eventType": "water_service_event",
+      "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
+      "publicationState": "specific_local_notice_found",
+      "retrievedAt": "2026-12-27T11:58:40.801784+00:00"
     },
     "sources": [
       {
         "name": "Dirección Provincial de Vialidad",
         "tier": "primary",
-        "mode": "connection_error",
+        "mode": "reachable",
         "kind": "road_official",
-        "url": "https://www.dpvneuquen.gov.ar/",
-        "error": "HTTPError"
+        "url": "https://www.dpvneuquen.gov.ar/"
       },
       {
         "name": "EPEN",
@@ -2364,11 +2368,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 10,
+      "signal": 9,
       "status": "cobertura editorial",
-      "freshnessHours": 2.3,
+      "freshnessHours": 9.1,
       "mode": "evidencia editorial",
-      "evidenceCount": 10,
+      "evidenceCount": 9,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2445,9 +2449,12 @@
         "sourceTier": "primary",
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
-        "publicationState": "source_unreachable",
-        "retrievedAt": "2026-12-27T05:10:26.754411+00:00",
-        "evidence": {}
+        "publicationState": "source_reachable_no_current_machine_readable_state",
+        "retrievedAt": "2026-12-27T11:58:40.801784+00:00",
+        "evidence": {
+          "route7Mention": false,
+          "route8Mention": false
+        }
       }
     },
     {
@@ -2494,15 +2501,18 @@
         "sourceTier": "primary",
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
-        "publicationState": "source_unreachable",
-        "retrievedAt": "2026-12-27T05:10:26.754411+00:00",
-        "evidence": {}
+        "publicationState": "source_reachable_no_current_machine_readable_state",
+        "retrievedAt": "2026-12-27T11:58:40.801784+00:00",
+        "evidence": {
+          "route7Mention": false,
+          "route8Mention": false
+        }
       }
     },
     {
       "id": "VIENTO",
       "label": "Condición de viento",
-      "signal": 48.0,
+      "signal": 34.0,
       "status": "pronóstico local",
       "freshnessHours": null,
       "mode": "DATO DIRECTO",
@@ -2592,7 +2602,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-27T05:10:26.754411+00:00"
+        "retrievedAt": "2026-12-27T11:58:40.801784+00:00"
       }
     },
     {
@@ -2638,11 +2648,11 @@
         "source": "EPAS",
         "sourceTier": "primary",
         "sourceUrl": "https://www.epas.gov.ar/",
-        "semanticState": null,
-        "eventType": null,
-        "detail": null,
-        "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-27T05:10:26.754411+00:00"
+        "semanticState": "evento_hidrico_publicado",
+        "eventType": "water_service_event",
+        "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
+        "publicationState": "specific_local_notice_found",
+        "retrievedAt": "2026-12-27T11:58:40.801784+00:00"
       }
     },
     {
@@ -2650,7 +2660,7 @@
       "label": "Servicios e infraestructura",
       "signal": 2,
       "status": "evidencia de servicio",
-      "freshnessHours": 132.0,
+      "freshnessHours": 138.8,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2770,7 +2780,7 @@
       "label": "Producción rural",
       "signal": 1,
       "status": "evidencia productiva",
-      "freshnessHours": 285.2,
+      "freshnessHours": 292.0,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2810,7 +2820,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 255.9,
+      "freshnessHours": 262.7,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2848,11 +2858,11 @@
     {
       "id": "TERRITORIO",
       "label": "Territorio / microzonas",
-      "signal": 2,
+      "signal": 1,
       "status": "hecho territorial",
-      "freshnessHours": 255.9,
+      "freshnessHours": 262.7,
       "mode": "evidencia territorial",
-      "evidenceCount": 2,
+      "evidenceCount": 1,
       "sourceContract": {
         "primary": "Municipalidad de San Patricio del Chañar",
         "secondary": "organismo provincial competente según fenómeno",
@@ -2907,11 +2917,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-27T05:10:28.141499+00:00",
+        "lastFetch": "2026-12-27T11:58:43.349402+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:ParseError",
+          "RSS:HTTPError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -2923,7 +2933,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-27T05:10:28.438940+00:00",
+        "lastFetch": "2026-12-27T11:58:45.160512+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2938,7 +2948,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-27T05:10:29.135829+00:00",
+        "lastFetch": "2026-12-27T11:58:46.979288+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2953,7 +2963,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-27T05:10:29.388838+00:00",
+        "lastFetch": "2026-12-27T11:58:47.521767+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2969,7 +2979,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-27T05:10:30.232629+00:00",
+        "lastFetch": "2026-12-27T11:58:49.088357+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -2986,7 +2996,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-27T05:10:31.096378+00:00",
+        "lastFetch": "2026-12-27T11:58:50.265508+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3001,7 +3011,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-27T05:10:31.645332+00:00",
+        "lastFetch": "2026-12-27T11:58:51.091075+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3016,7 +3026,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-27T05:10:31.694396+00:00",
+        "lastFetch": "2026-12-27T11:58:51.324024+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3032,7 +3042,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-27T05:10:31.781649+00:00",
+        "lastFetch": "2026-12-27T11:58:56.882191+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
@@ -3047,7 +3057,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-27T05:10:32.030984+00:00",
+        "lastFetch": "2026-12-27T11:58:57.508179+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3063,7 +3073,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-27T05:10:32.619242+00:00",
+        "lastFetch": "2026-12-27T11:59:00.132686+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3090,7 +3100,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 76,
+      "movement": 74,
       "coverage": 3,
       "sourceCount": 2,
       "directSourceCount": 0,
@@ -3118,7 +3128,7 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-27T05:10:40.513405+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "identificaron detuvieron motociclista escapo tras choque flipr news",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbE5odjh6VWJRMjVLUkdiZ1hkSmlsY2FzTEVCZkJMYkxpQzBhd2NnaXVOT2xPamFqMUZ4N2ZDYzZnV1VXWmRXd3c1RU8zMWxFUzFOcGd6ajRRTEdQTm00aGVfek9PWG5hN2k2UjN6N0Z4ZkxVbFg5dHlZbmk2aElUWTNyaUZJVHNGTFJGQXJxbjIwLTM3QU9xaFFTTnYwMVBPVmozMURCbVlLTEJVWnpKb2pZb19Ub0wxbzdxTFNId2JHVFhwUUF6YXBwM1ZSc0gwRXAtenYwRQ?oc=5",
           "sourcePriority": 3
@@ -3163,10 +3173,9 @@
         }
       ],
       "lifecycle": "EMERGENTE",
-      "movementDelta": 15,
-      "previousCoverage": 2,
+      "movementDelta": -2,
+      "previousCoverage": 3,
       "newSources": [
-        "Flipr.news",
         "MejorInformado.com"
       ],
       "sourceDiversity": 2,
@@ -3306,8 +3315,7 @@
       "movementDelta": 23,
       "previousCoverage": 1,
       "newSources": [
-        "Patagonia Press",
-        "Diario Río Negro"
+        "Patagonia Press"
       ],
       "sourceDiversity": 3,
       "memoryMatched": true,
@@ -3501,7 +3509,7 @@
       }
     },
     {
-      "eventId": "CHA-22b8f7d2060f",
+      "eventId": "CHA-c906354bcdf9",
       "title": "Sunset Malma reunió a 400 personas entre vinos, gastronomía y música en San Patricio del Chañar - Diario Río Negro",
       "publishedAt": "2026-12-21T17:11:41+00:00",
       "firstSeen": "2026-12-21T22:57:16.139785+00:00",
@@ -3510,7 +3518,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 25,
+      "movement": 24,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3544,8 +3552,8 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": 9,
-      "previousCoverage": 1,
+      "movementDelta": 8,
+      "previousCoverage": 2,
       "newSources": [
         "Diario Río Negro"
       ],
@@ -3624,15 +3632,13 @@
           "sourcePriority": 3
         }
       ],
-      "lifecycle": "ACTIVO",
+      "lifecycle": "EN DESCENSO",
       "movementDelta": 0,
-      "previousCoverage": 0,
-      "newSources": [
-        "ANBariloche"
-      ],
+      "previousCoverage": 1,
+      "newSources": [],
       "sourceDiversity": 1,
-      "memoryMatched": false,
-      "isNew": true,
+      "memoryMatched": true,
+      "isNew": false,
       "view": "INCIDENCIA",
       "incidenceEligible": true,
       "signalReason": "reservado a incidencia territorial",
@@ -4016,94 +4022,6 @@
         ]
       },
       "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
-    },
-    {
-      "eventId": "CHA-6da81d99e91d",
-      "title": "Más de 100 familias de Campo Grande reclaman avances en el Loteo Social Burgos - Chañar Digital",
-      "publishedAt": "2026-11-11T06:01:49+00:00",
-      "firstSeen": "2026-11-20T17:57:15.134031+00:00",
-      "lastSeen": "2026-11-11T06:01:49+00:00",
-      "relevance": 3,
-      "relevanceLabel": "DIRECTA",
-      "incidenceLabel": "DIRECTA EN CHANAR",
-      "topic": "SERVICIOS",
-      "movement": 16,
-      "coverage": 1,
-      "sourceCount": 1,
-      "directSourceCount": 0,
-      "territorialAnchors": [
-        "loteo social"
-      ],
-      "sources": [
-        "Chañar Digital"
-      ],
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDdRTW1JZHRsSUh1Q1JhZkhkWnVsbkJjMVpJdmlXWTBKNDlSRUhNMUtsRjlfMzBpLURIX1Z4WTJ5SEpuNU9YX3hDcWgtOGdZMVRLMkd6YS1HaUl4aVFaVmF0d0dzdGZNREdkZkJTdEFhSmYxWjllUVdYdTh6TDdlWjFpVUoxWHU1bE4xaXRXUXo5SjVHSFNOUlBTSDg1UHhoSDduY2NldkJscXZMcEZTeVpLY2w0aUx2cG5UcklLWjQzT2NnUVBadEZFV2k?oc=5",
-      "items": [
-        {
-          "title": "Más de 100 familias de Campo Grande reclaman avances en el Loteo Social Burgos - Chañar Digital",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDdRTW1JZHRsSUh1Q1JhZkhkWnVsbkJjMVpJdmlXWTBKNDlSRUhNMUtsRjlfMzBpLURIX1Z4WTJ5SEpuNU9YX3hDcWgtOGdZMVRLMkd6YS1HaUl4aVFaVmF0d0dzdGZNREdkZkJTdEFhSmYxWjllUVdYdTh6TDdlWjFpVUoxWHU1bE4xaXRXUXo5SjVHSFNOUlBTSDg1UHhoSDduY2NldkJscXZMcEZTeVpLY2w0aUx2cG5UcklLWjQzT2NnUVBadEZFV2k?oc=5",
-          "publishedAt": "2026-11-11T06:01:49+00:00",
-          "published": "2026-11-11T06:01:49+00:00",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDdRTW1JZHRsSUh1Q1JhZkhkWnVsbkJjMVpJdmlXWTBKNDlSRUhNMUtsRjlfMzBpLURIX1Z4WTJ5SEpuNU9YX3hDcWgtOGdZMVRLMkd6YS1HaUl4aVFaVmF0d0dzdGZNREdkZkJTdEFhSmYxWjllUVdYdTh6TDdlWjFpVUoxWHU1bE4xaXRXUXo5SjVHSFNOUlBTSDg1UHhoSDduY2NldkJscXZMcEZTeVpLY2w0aUx2cG5UcklLWjQzT2NnUVBadEZFV2k?oc=5\" target=\"_blank\">Más de 100 familias de Campo Grande reclaman avances en el Loteo Social Burgos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chañar Digital</font>",
-          "source": "Chañar Digital",
-          "sourceType": "BUSCADOR / RESPALDO",
-          "sourceUrl": "",
-          "collection": "BUSCADOR",
-          "query": "site:chanardigital.com.ar \"San Patricio del Chañar\"",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-11-20T17:57:15.134031+00:00",
-          "isNew": false,
-          "titleKey": "mas 100 familias campo grande reclaman avances loteo social burgos digital",
-          "evidenceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDdRTW1JZHRsSUh1Q1JhZkhkWnVsbkJjMVpJdmlXWTBKNDlSRUhNMUtsRjlfMzBpLURIX1Z4WTJ5SEpuNU9YX3hDcWgtOGdZMVRLMkd6YS1HaUl4aVFaVmF0d0dzdGZNREdkZkJTdEFhSmYxWjllUVdYdTh6TDdlWjFpVUoxWHU1bE4xaXRXUXo5SjVHSFNOUlBTSDg1UHhoSDduY2NldkJscXZMcEZTeVpLY2w0aUx2cG5UcklLWjQzT2NnUVBadEZFV2k?oc=5",
-          "sourcePriority": 3
-        }
-      ],
-      "lifecycle": "SIN NUEVA COBERTURA",
-      "movementDelta": 0,
-      "previousCoverage": 0,
-      "newSources": [
-        "Chañar Digital"
-      ],
-      "sourceDiversity": 1,
-      "memoryMatched": true,
-      "isNew": false,
-      "view": "INCIDENCIA",
-      "incidenceEligible": true,
-      "signalReason": "reservado a incidencia territorial",
-      "incidenceReason": "anclaje directo + tema operativo/local",
-      "territory": {
-        "version": "2.0",
-        "primary": "San Patricio del Chañar",
-        "nodes": [
-          "San Patricio del Chañar",
-          "Loteo Social"
-        ],
-        "sectors": [
-          "Loteo Social"
-        ],
-        "barrios": [],
-        "microzones": [],
-        "corridors": [],
-        "institutions": [],
-        "services": [],
-        "spaces": [],
-        "production": [],
-        "path": "San Patricio del Chañar → Loteo Social",
-        "evidence": [
-          {
-            "node": "San Patricio del Chañar",
-            "level": "localidad",
-            "evidence": "DIRECTA"
-          },
-          {
-            "node": "Loteo Social",
-            "level": "sector",
-            "evidence": "TEXTUAL"
-          }
-        ]
-      },
-      "sourceContinuity": "fuente conocida sin respuesta; no se infiere desaparición"
     }
   ],
   "items": [
@@ -4121,7 +4039,7 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-27T05:10:40.513405+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "identificaron detuvieron motociclista escapo tras choque flipr news",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbE5odjh6VWJRMjVLUkdiZ1hkSmlsY2FzTEVCZkJMYkxpQzBhd2NnaXVOT2xPamFqMUZ4N2ZDYzZnV1VXWmRXd3c1RU8zMWxFUzFOcGd6ajRRTEdQTm00aGVfek9PWG5hN2k2UjN6N0Z4ZkxVbFg5dHlZbmk2aElUWTNyaUZJVHNGTFJGQXJxbjIwLTM3QU9xaFFTTnYwMVBPVmozMURCbVlLTEJVWnpKb2pZb19Ub0wxbzdxTFNId2JHVFhwUUF6YXBwM1ZSc0gwRXAtenYwRQ?oc=5",
       "sourcePriority": 3
@@ -4433,7 +4351,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-27T05:10:46.131467+00:00",
+    "generatedAt": "2026-12-27T11:59:18.261248+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4460,7 +4378,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 10
+        "eventCount": 9
       },
       {
         "id": "rio-neuquen",
@@ -4679,7 +4597,7 @@
         "aliases": [
           "loteo social"
         ],
-        "eventCount": 1
+        "eventCount": 0
       },
       {
         "id": "costa-verde",
@@ -4975,13 +4893,6 @@
         "evidence": "menciones de ambos nodos dentro del mismo hecho"
       },
       {
-        "from": "loteo-social",
-        "to": "spc",
-        "relation": "COOCURRENCIA_TEXTUAL",
-        "eventCount": 1,
-        "evidence": "menciones de ambos nodos dentro del mismo hecho"
-      },
-      {
         "from": "parque-industrial",
         "to": "spc",
         "relation": "COOCURRENCIA_TEXTUAL",
@@ -4996,15 +4907,12 @@
       "CHA-369c87548bd5": [
         "spc"
       ],
-      "CHA-22b8f7d2060f": [
+      "CHA-c906354bcdf9": [
         "spc"
       ],
       "CHA-fe2c502fd28e": [
         "spc",
         "parque-industrial"
-      ],
-      "CHA-c906354bcdf9": [
-        "spc"
       ],
       "CHA-0367563122db": [
         "spc"
@@ -5015,10 +4923,6 @@
       ],
       "CHA-6c9744293869": [
         "spc"
-      ],
-      "CHA-6da81d99e91d": [
-        "spc",
-        "loteo-social"
       ]
     },
     "taxonomy": {
@@ -5034,18 +4938,18 @@
     },
     "stats": {
       "nodes": 46,
-      "activeNodes": 4,
-      "edges": 3,
-      "eventsLinked": 9,
+      "activeNodes": 3,
+      "edges": 2,
+      "eventsLinked": 7,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
-      "eventsWithSectors": 2,
+      "eventsWithSectors": 1,
       "levelActivity": {
         "localidad": 1,
         "microregion": 0,
         "corredor": 0,
         "microzona": 0,
-        "sector": 2,
+        "sector": 1,
         "barrio": 0,
         "institucion": 0,
         "servicio": 0,
@@ -5056,17 +4960,17 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-27T05:10:46.163290+00:00",
+    "updatedAt": "2026-12-27T11:59:18.307704+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 10,
-    "coverage": 20,
-    "coveragePerFact": 2.0,
-    "directAnchorFacts": 10,
+    "facts": 9,
+    "coverage": 19,
+    "coveragePerFact": 2.11,
+    "directAnchorFacts": 9,
     "directAnchorPct": 100.0,
-    "territorySpecificFacts": 2,
-    "territorySpecificPct": 20.0,
-    "averageSourcesPerFact": 1.6,
-    "activeTerritorialNodes": 4,
+    "territorySpecificFacts": 1,
+    "territorySpecificPct": 11.1,
+    "averageSourcesPerFact": 1.67,
+    "activeTerritorialNodes": 3,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 0,
     "examplesAcceptedWithoutLocalEvidence": [],
