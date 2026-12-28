@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:18:35.142778+00:00",
+  "updatedAt": "2026-12-28T10:13:13.901231+00:00",
   "window": "14 días",
   "purpose": "Detectar qué se está moviendo en San Patricio del Chañar y mostrar de dónde surge cada señal.",
   "architecture": "contrato universal de procedencia + fuentes profesionales + adaptadores específicos + validación semántica + temporalidad + evidencia editorial separada",
@@ -49,11 +49,11 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://chanardigital.com.ar/",
-      "lastFetch": "2026-12-28T02:18:18.483448+00:00",
+      "lastFetch": "2026-12-28T10:12:54.287970+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
-        "RSS:ParseError",
+        "RSS:HTTPError",
         "WEB:AttributeError"
       ],
       "directAvailability": "failed",
@@ -65,7 +65,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.radiomia.com.ar/",
-      "lastFetch": "2026-12-28T02:18:19.041040+00:00",
+      "lastFetch": "2026-12-28T10:12:55.911736+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -80,7 +80,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://tuitvacamuerta.com/",
-      "lastFetch": "2026-12-28T02:18:19.983578+00:00",
+      "lastFetch": "2026-12-28T10:12:57.563049+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -95,7 +95,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.vacamuertanews.com/",
-      "lastFetch": "2026-12-28T02:18:20.678609+00:00",
+      "lastFetch": "2026-12-28T10:12:58.191656+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -111,7 +111,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.neuqueninforma.gob.ar/",
-      "lastFetch": "2026-12-28T02:18:21.775032+00:00",
+      "lastFetch": "2026-12-28T10:13:00.072422+00:00",
       "success": false,
       "attempted": 3,
       "failures": [
@@ -128,7 +128,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://sanpatricio.gob.ar/",
-      "lastFetch": "2026-12-28T02:18:22.916607+00:00",
+      "lastFetch": "2026-12-28T10:13:01.049201+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -143,7 +143,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://boletinoficial.neuquen.gov.ar/",
-      "lastFetch": "2026-12-28T02:18:23.732511+00:00",
+      "lastFetch": "2026-12-28T10:13:01.866837+00:00",
       "success": false,
       "attempted": 1,
       "failures": [
@@ -158,7 +158,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.lmneuquen.com/",
-      "lastFetch": "2026-12-28T02:18:23.829772+00:00",
+      "lastFetch": "2026-12-28T10:13:02.092171+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -171,17 +171,17 @@
     {
       "name": "Diario Río Negro",
       "type": "MEDIO REGIONAL",
-      "mode": "RSS DIRECTO",
-      "signals": 2,
+      "mode": "SIN RESPUESTA",
+      "signals": 0,
       "url": "https://www.rionegro.com.ar/",
-      "lastFetch": "2026-12-28T02:18:25.903039+00:00",
+      "lastFetch": "2026-12-28T10:13:04.890753+00:00",
       "success": true,
       "attempted": 2,
       "failures": [
         "WEB:AttributeError"
       ],
       "directAvailability": "available",
-      "freshnessHours": 4.6
+      "freshnessHours": null
     },
     {
       "name": "Mejor Informado",
@@ -189,7 +189,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.mejorinformado.com/",
-      "lastFetch": "2026-12-28T02:18:26.568314+00:00",
+      "lastFetch": "2026-12-28T10:13:05.519327+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -205,7 +205,7 @@
       "mode": "SIN RESPUESTA",
       "signals": 0,
       "url": "https://www.diariamenteneuquen.com/",
-      "lastFetch": "2026-12-28T02:18:27.232621+00:00",
+      "lastFetch": "2026-12-28T10:13:06.405146+00:00",
       "success": false,
       "attempted": 2,
       "failures": [
@@ -719,8 +719,8 @@
     },
     {
       "term": "parque industrial",
-      "hits": 1,
-      "direct": 1
+      "hits": 2,
+      "direct": 2
     },
     {
       "term": "viñedos",
@@ -1152,8 +1152,8 @@
         "source": "Lmneuquen.com",
         "group": "OBSERVADA",
         "role": "fuente detectada fuera del catálogo",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 3,
+        "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "falsePositiveTypes": [],
@@ -1385,11 +1385,12 @@
       {
         "source": "Lmneuquen.com",
         "topic": "SERVICIOS",
-        "accepted": 2,
-        "direct": 2,
+        "accepted": 3,
+        "direct": 3,
         "anchored": 0,
         "falsePositives": 0,
         "territorialTerms": [
+          "parque industrial",
           "el chañar",
           "san patricio del chañar"
         ]
@@ -1623,8 +1624,8 @@
       },
       {
         "term": "parque industrial",
-        "acceptedHits": 1,
-        "directHits": 1,
+        "acceptedHits": 2,
+        "directHits": 2,
         "rejectedTitleHits": 0,
         "territorialStrength": "FUERTE"
       },
@@ -1858,12 +1859,12 @@
     "interpretation": "auditoría sobre eventos aceptados; la próxima capa debe instrumentar rechazos antes del clustering"
   },
   "stats": {
-    "total": 19,
-    "direct": 19,
+    "total": 20,
+    "direct": 20,
     "regional": 0,
-    "new": 1,
+    "new": 3,
     "sources": 10,
-    "directSignals": 2,
+    "directSignals": 0,
     "localDirectSignals": 0,
     "radioDirectSignals": 0,
     "precisionRule": "evidence-first",
@@ -1872,11 +1873,11 @@
   "environment": {
     "weather": {
       "dataType": "forecast",
-      "forecastWindKmh": 30.0,
-      "forecastGustKmh": 30.0,
-      "forecastWindDirection": "SE",
-      "forecastTemperatureC": 36.0,
-      "retrievedAt": "2026-12-28T02:18:16.773186+00:00",
+      "forecastWindKmh": 40.0,
+      "forecastGustKmh": 46.0,
+      "forecastWindDirection": "SO",
+      "forecastTemperatureC": 35.0,
+      "retrievedAt": "2026-12-28T10:12:51.938747+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
@@ -1906,7 +1907,7 @@
       "currentProgrammedMinM3s": 350,
       "programDate": "2026-12-29",
       "tableDate": "2026-12-28",
-      "retrievedAt": "2026-12-28T02:18:16.773186+00:00",
+      "retrievedAt": "2026-12-28T10:12:51.938747+00:00",
       "source": "AIC",
       "sourceTier": "primary",
       "sourceUrl": "https://www.aic.gob.ar/sitio/caudales",
@@ -1926,17 +1927,17 @@
         "url": "https://www.aic.gob.ar/sitio/caudales"
       }
     ],
-    "updatedAt": "2026-12-28T02:18:16.773186+00:00"
+    "updatedAt": "2026-12-28T10:12:51.938747+00:00"
   },
   "operational": {
-    "updatedAt": "2026-12-28T02:18:16.773186+00:00",
+    "updatedAt": "2026-12-28T10:12:51.938747+00:00",
     "route7": {
       "source": "Dirección Provincial de Vialidad",
       "sourceTier": "primary",
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-28T02:18:16.773186+00:00",
+      "retrievedAt": "2026-12-28T10:12:51.938747+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -1948,7 +1949,7 @@
       "sourceUrl": "https://www.dpvneuquen.gov.ar/",
       "semanticState": null,
       "publicationState": "source_reachable_no_current_machine_readable_state",
-      "retrievedAt": "2026-12-28T02:18:16.773186+00:00",
+      "retrievedAt": "2026-12-28T10:12:51.938747+00:00",
       "evidence": {
         "route7Mention": false,
         "route8Mention": false
@@ -1962,17 +1963,17 @@
       "eventType": null,
       "detail": null,
       "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-28T02:18:16.773186+00:00"
+      "retrievedAt": "2026-12-28T10:12:51.938747+00:00"
     },
     "water": {
       "source": "EPAS",
       "sourceTier": "primary",
       "sourceUrl": "https://www.epas.gov.ar/",
-      "semanticState": null,
-      "eventType": null,
-      "detail": null,
-      "publicationState": "source_reachable_no_specific_local_notice",
-      "retrievedAt": "2026-12-28T02:18:16.773186+00:00"
+      "semanticState": "evento_hidrico_publicado",
+      "eventType": "water_service_event",
+      "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
+      "publicationState": "specific_local_notice_found",
+      "retrievedAt": "2026-12-28T10:12:51.938747+00:00"
     },
     "sources": [
       {
@@ -2382,11 +2383,11 @@
     {
       "id": "CONVERSACIÓN",
       "label": "Conversación general",
-      "signal": 8,
+      "signal": 9,
       "status": "cobertura editorial",
-      "freshnessHours": 4.6,
+      "freshnessHours": 7.2,
       "mode": "evidencia editorial",
-      "evidenceCount": 8,
+      "evidenceCount": 9,
       "sourceContract": {
         "primary": "medios locales identificables",
         "secondary": "fuentes institucionales competentes",
@@ -2464,7 +2465,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-28T02:18:16.773186+00:00",
+        "retrievedAt": "2026-12-28T10:12:51.938747+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2516,7 +2517,7 @@
         "sourceUrl": "https://www.dpvneuquen.gov.ar/",
         "semanticState": null,
         "publicationState": "source_reachable_no_current_machine_readable_state",
-        "retrievedAt": "2026-12-28T02:18:16.773186+00:00",
+        "retrievedAt": "2026-12-28T10:12:51.938747+00:00",
         "evidence": {
           "route7Mention": false,
           "route8Mention": false
@@ -2526,7 +2527,7 @@
     {
       "id": "VIENTO",
       "label": "Condición de viento",
-      "signal": 30.0,
+      "signal": 40.0,
       "status": "pronóstico local",
       "freshnessHours": null,
       "mode": "DATO DIRECTO",
@@ -2616,7 +2617,7 @@
         "eventType": null,
         "detail": null,
         "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-28T02:18:16.773186+00:00"
+        "retrievedAt": "2026-12-28T10:12:51.938747+00:00"
       }
     },
     {
@@ -2662,11 +2663,11 @@
         "source": "EPAS",
         "sourceTier": "primary",
         "sourceUrl": "https://www.epas.gov.ar/",
-        "semanticState": null,
-        "eventType": null,
-        "detail": null,
-        "publicationState": "source_reachable_no_specific_local_notice",
-        "retrievedAt": "2026-12-28T02:18:16.773186+00:00"
+        "semanticState": "evento_hidrico_publicado",
+        "eventType": "water_service_event",
+        "detail": "dores de fondo y de superficie de la planta de tratamiento&hellip; 23 diciembre, 2026 Un corte de energía de CALF afectará este miércoles el servicio de agua en Neuquén capital La interrupción eléctrica será de 7:30 a 12:30 en la estación de bombeo EBPIN. El suministro de agua se recuperará&hellip; 22 diciembre, 2026 EPAS garantiza el servicio de agua y saneamiento durante el receso administrativo de fin de año Las oficinas centrales y comerciales permanecerán cerradas durante el asueto, pero los usuarios podrán realizar reclamos, consultas y pagos a&hellip; 22 diciembre, 2026 Santiago del Estero 426 Q830",
+        "publicationState": "specific_local_notice_found",
+        "retrievedAt": "2026-12-28T10:12:51.938747+00:00"
       }
     },
     {
@@ -2674,7 +2675,7 @@
       "label": "Servicios e infraestructura",
       "signal": 2,
       "status": "evidencia de servicio",
-      "freshnessHours": 153.1,
+      "freshnessHours": 161.0,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2794,7 +2795,7 @@
       "label": "Producción rural",
       "signal": 1,
       "status": "evidencia productiva",
-      "freshnessHours": 306.3,
+      "freshnessHours": 314.2,
       "mode": "evidencia editorial",
       "evidenceCount": 1,
       "sourceContract": {
@@ -2834,7 +2835,7 @@
       "label": "Seguridad / emergencias",
       "signal": 2,
       "status": "cobertura de emergencia",
-      "freshnessHours": 277.0,
+      "freshnessHours": 284.9,
       "mode": "evidencia editorial",
       "evidenceCount": 2,
       "sourceContract": {
@@ -2872,11 +2873,11 @@
     {
       "id": "TERRITORIO",
       "label": "Territorio / microzonas",
-      "signal": 1,
+      "signal": 2,
       "status": "hecho territorial",
-      "freshnessHours": 277.0,
+      "freshnessHours": 7.2,
       "mode": "evidencia territorial",
-      "evidenceCount": 1,
+      "evidenceCount": 2,
       "sourceContract": {
         "primary": "Municipalidad de San Patricio del Chañar",
         "secondary": "organismo provincial competente según fenómeno",
@@ -2931,11 +2932,11 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://chanardigital.com.ar/",
-        "lastFetch": "2026-12-28T02:18:18.483448+00:00",
+        "lastFetch": "2026-12-28T10:12:54.287970+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
-          "RSS:ParseError",
+          "RSS:HTTPError",
           "WEB:AttributeError"
         ],
         "directAvailability": "failed",
@@ -2947,7 +2948,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.radiomia.com.ar/",
-        "lastFetch": "2026-12-28T02:18:19.041040+00:00",
+        "lastFetch": "2026-12-28T10:12:55.911736+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2962,7 +2963,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://tuitvacamuerta.com/",
-        "lastFetch": "2026-12-28T02:18:19.983578+00:00",
+        "lastFetch": "2026-12-28T10:12:57.563049+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -2977,7 +2978,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.vacamuertanews.com/",
-        "lastFetch": "2026-12-28T02:18:20.678609+00:00",
+        "lastFetch": "2026-12-28T10:12:58.191656+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -2993,7 +2994,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.neuqueninforma.gob.ar/",
-        "lastFetch": "2026-12-28T02:18:21.775032+00:00",
+        "lastFetch": "2026-12-28T10:13:00.072422+00:00",
         "success": false,
         "attempted": 3,
         "failures": [
@@ -3010,7 +3011,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://sanpatricio.gob.ar/",
-        "lastFetch": "2026-12-28T02:18:22.916607+00:00",
+        "lastFetch": "2026-12-28T10:13:01.049201+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3025,7 +3026,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://boletinoficial.neuquen.gov.ar/",
-        "lastFetch": "2026-12-28T02:18:23.732511+00:00",
+        "lastFetch": "2026-12-28T10:13:01.866837+00:00",
         "success": false,
         "attempted": 1,
         "failures": [
@@ -3040,7 +3041,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.lmneuquen.com/",
-        "lastFetch": "2026-12-28T02:18:23.829772+00:00",
+        "lastFetch": "2026-12-28T10:13:02.092171+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3053,17 +3054,17 @@
       {
         "name": "Diario Río Negro",
         "type": "MEDIO REGIONAL",
-        "mode": "RSS DIRECTO",
-        "signals": 2,
+        "mode": "SIN RESPUESTA",
+        "signals": 0,
         "url": "https://www.rionegro.com.ar/",
-        "lastFetch": "2026-12-28T02:18:25.903039+00:00",
+        "lastFetch": "2026-12-28T10:13:04.890753+00:00",
         "success": true,
         "attempted": 2,
         "failures": [
           "WEB:AttributeError"
         ],
         "directAvailability": "available",
-        "freshnessHours": 4.6
+        "freshnessHours": null
       },
       {
         "name": "Mejor Informado",
@@ -3071,7 +3072,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.mejorinformado.com/",
-        "lastFetch": "2026-12-28T02:18:26.568314+00:00",
+        "lastFetch": "2026-12-28T10:13:05.519327+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3087,7 +3088,7 @@
         "mode": "SIN RESPUESTA",
         "signals": 0,
         "url": "https://www.diariamenteneuquen.com/",
-        "lastFetch": "2026-12-28T02:18:27.232621+00:00",
+        "lastFetch": "2026-12-28T10:13:06.405146+00:00",
         "success": false,
         "attempted": 2,
         "failures": [
@@ -3106,7 +3107,7 @@
   "events": [
     {
       "eventId": "CHA-8885a2b99ae7",
-      "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja",
+      "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - Diario Río Negro",
       "publishedAt": "2026-12-27T21:41:05+00:00",
       "firstSeen": "2026-12-26T23:55:29.210940+00:00",
       "lastSeen": "2026-12-27T21:41:05+00:00",
@@ -3114,10 +3115,10 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 91,
+      "movement": 97,
       "coverage": 6,
       "sourceCount": 4,
-      "directSourceCount": 1,
+      "directSourceCount": 0,
       "territorialAnchors": [
         "san patricio del chañar",
         "el chañar"
@@ -3128,26 +3129,45 @@
         "MejorInformado.com",
         "Diario Neuquino"
       ],
-      "evidenceUrl": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5",
       "items": [
         {
-          "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja",
-          "url": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
-          "publishedAt": "2026-12-27T20:13:57+00:00",
-          "published": "2026-12-27T20:13:57+00:00",
-          "description": "",
+          "title": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYkJwU0hxbUwtRTFZVzJZMVdQZEdIVVV2VkNTNEZ0ZHNvOFMxTng5RDZmNF9CcVJMQ2dWNmIxUlNDTHZnWlFmNkNEODBFR294WlJRdUFVNi1wRW12aWRCMktJeTBYNGVzQWtKTmdoOUg1Q25PYWNXUllIMWtOT1pZRkx2R2VNSVZueXFBdmtGaDVHamNIb3BPRk56c0g2WUloVERxUGs2M0ltNjkyTHl3MENFMHFEVl9SbERlNGlxUzFxeWtoM0IyZjlhV29UMXo1SUxyYTlIWG12cVlBb08w0gHnAUFVX3lxTE16bkNMeXBNSlB1MWRpeHZkY2pwaHBCNjJ4WlZINUY4SnNkaEdKMlVpNDlyVEM3ZzBjQjJGcWZxVldWa1RMWlMtZVhBTURLbjQ1RkQyZWpRMTB6YUktZ0pUYU4wbFBtN1ExdzBqN0VTQVBHMmFJMUdOZ2RINHFSN2hkTTAyNlVzUFJwYTJ3dXQ1WXdUc2NtUnlsRXlnZ1FOUmluU0pTQzhZWDRld040MVBIVC1TWENMSTJKZFR5MjVjdkY2ZjJJSG5tYzF6U1ZHZzdZbVgxdGlMalcyZlk1ei1ScWlqTWJXVQ?oc=5",
+          "publishedAt": "2026-12-27T21:41:05+00:00",
+          "published": "2026-12-27T21:41:05+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYkJwU0hxbUwtRTFZVzJZMVdQZEdIVVV2VkNTNEZ0ZHNvOFMxTng5RDZmNF9CcVJMQ2dWNmIxUlNDTHZnWlFmNkNEODBFR294WlJRdUFVNi1wRW12aWRCMktJeTBYNGVzQWtKTmdoOUg1Q25PYWNXUllIMWtOT1pZRkx2R2VNSVZueXFBdmtGaDVHamNIb3BPRk56c0g2WUloVERxUGs2M0ltNjkyTHl3MENFMHFEVl9SbERlNGlxUzFxeWtoM0IyZjlhV29UMXo1SUxyYTlIWG12cVlBb08w0gHnAUFVX3lxTE16bkNMeXBNSlB1MWRpeHZkY2pwaHBCNjJ4WlZINUY4SnNkaEdKMlVpNDlyVEM3ZzBjQjJGcWZxVldWa1RMWlMtZVhBTURLbjQ1RkQyZWpRMTB6YUktZ0pUYU4wbFBtN1ExdzBqN0VTQVBHMmFJMUdOZ2RINHFSN2hkTTAyNlVzUFJwYTJ3dXQ1WXdUc2NtUnlsRXlnZ1FOUmluU0pTQzhZWDRld040MVBIVC1TWENMSTJKZFR5MjVjdkY2ZjJJSG5tYzF6U1ZHZzdZbVgxdGlMalcyZlk1ei1ScWlqTWJXVQ?oc=5\" target=\"_blank\">Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
           "source": "Diario Río Negro",
-          "sourceType": "MEDIO REGIONAL",
-          "sourceUrl": "https://www.rionegro.com.ar/",
-          "collection": "DIRECTA",
-          "query": "https://www.rionegro.com.ar/feed/",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-27T22:05:30.239879+00:00",
-          "isNew": false,
-          "titleKey": "violencia genero detuvieron hombre acusado tres ataques pareja",
-          "evidenceUrl": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
-          "sourcePriority": 2
+          "firstSeen": "2026-12-28T10:13:13.901231+00:00",
+          "isNew": true,
+          "titleKey": "acusaron provocar choque escapar sin asistir motociclista diario rio negro",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYkJwU0hxbUwtRTFZVzJZMVdQZEdIVVV2VkNTNEZ0ZHNvOFMxTng5RDZmNF9CcVJMQ2dWNmIxUlNDTHZnWlFmNkNEODBFR294WlJRdUFVNi1wRW12aWRCMktJeTBYNGVzQWtKTmdoOUg1Q25PYWNXUllIMWtOT1pZRkx2R2VNSVZueXFBdmtGaDVHamNIb3BPRk56c0g2WUloVERxUGs2M0ltNjkyTHl3MENFMHFEVl9SbERlNGlxUzFxeWtoM0IyZjlhV29UMXo1SUxyYTlIWG12cVlBb08w0gHnAUFVX3lxTE16bkNMeXBNSlB1MWRpeHZkY2pwaHBCNjJ4WlZINUY4SnNkaEdKMlVpNDlyVEM3ZzBjQjJGcWZxVldWa1RMWlMtZVhBTURLbjQ1RkQyZWpRMTB6YUktZ0pUYU4wbFBtN1ExdzBqN0VTQVBHMmFJMUdOZ2RINHFSN2hkTTAyNlVzUFJwYTJ3dXQ1WXdUc2NtUnlsRXlnZ1FOUmluU0pTQzhZWDRld040MVBIVC1TWENMSTJKZFR5MjVjdkY2ZjJJSG5tYzF6U1ZHZzdZbVgxdGlMalcyZlk1ei1ScWlqTWJXVQ?oc=5",
+          "sourcePriority": 3
+        },
+        {
+          "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5",
+          "publishedAt": "2026-12-27T20:13:57+00:00",
+          "published": "2026-12-27T20:13:57+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5\" target=\"_blank\">Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
+          "source": "Diario Río Negro",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "\"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-28T10:13:13.901231+00:00",
+          "isNew": true,
+          "titleKey": "violencia genero detuvieron hombre acusado tres ataques pareja diario rio negro",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5",
+          "sourcePriority": 3
         },
         {
           "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - Flipr.news",
@@ -3188,25 +3208,6 @@
           "sourcePriority": 3
         },
         {
-          "title": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista",
-          "url": "https://www.rionegro.com.ar/justicia/lo-acusaron-de-provocar-un-choque-en-san-patricio-del-chanar-y-escapar-sin-asistir-a-un-motociclista-4850136/",
-          "publishedAt": "2026-12-27T21:41:05+00:00",
-          "published": "2026-12-27T21:41:05+00:00",
-          "description": "",
-          "source": "Diario Río Negro",
-          "sourceType": "MEDIO REGIONAL",
-          "sourceUrl": "https://www.rionegro.com.ar/",
-          "collection": "DIRECTA",
-          "query": "https://www.rionegro.com.ar/feed/",
-          "relevance": 3,
-          "relevanceLabel": "DIRECTA",
-          "firstSeen": "2026-12-27T22:05:30.239879+00:00",
-          "isNew": false,
-          "titleKey": "acusaron provocar choque escapar sin asistir motociclista",
-          "evidenceUrl": "https://www.rionegro.com.ar/justicia/lo-acusaron-de-provocar-un-choque-en-san-patricio-del-chanar-y-escapar-sin-asistir-a-un-motociclista-4850136/",
-          "sourcePriority": 2
-        },
-        {
           "title": "El Chañar: dictaron cuatro meses de prisión preventiva por reiteradas agresiones contra una mujer - Diario Neuquino",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUzByY0lzRHJ4bUJOSlUzeFlSUFRFY0ZXMzNYQTZzZElpN1lWaUJubk1ETHg2YXo0WkwzMEtRZFNxRGxTcGFtM1dZVDNOUkNYVUhoQURjc1d4ZFJhdnh4Ny1CYkZqWnIzZE1ITkZ6d2V1alozeUFDaFFzTkNuam9kZnBrcWdqRmZkal8xZnUxemFkNVJxdTl4RWRDUHBjZXBYZWRjbXh2a04xTGJlbkU1ekxNbk1DUEE5T0wzQWoxVEQ1eWhOYWc?oc=5",
           "publishedAt": "2026-12-27T21:23:00+00:00",
@@ -3220,7 +3221,7 @@
           "relevance": 3,
           "relevanceLabel": "DIRECTA",
           "firstSeen": "2026-12-28T02:18:35.142778+00:00",
-          "isNew": true,
+          "isNew": false,
           "titleKey": "dictaron cuatro meses prision preventiva reiteradas agresiones contra mujer diario neuquino",
           "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUzByY0lzRHJ4bUJOSlUzeFlSUFRFY0ZXMzNYQTZzZElpN1lWaUJubk1ETHg2YXo0WkwzMEtRZFNxRGxTcGFtM1dZVDNOUkNYVUhoQURjc1d4ZFJhdnh4Ny1CYkZqWnIzZE1ITkZ6d2V1alozeUFDaFFzTkNuam9kZnBrcWdqRmZkal8xZnUxemFkNVJxdTl4RWRDUHBjZXBYZWRjbXh2a04xTGJlbkU1ekxNbk1DUEE5T0wzQWoxVEQ1eWhOYWc?oc=5",
           "sourcePriority": 3
@@ -3246,8 +3247,8 @@
         }
       ],
       "lifecycle": "ACTIVO",
-      "movementDelta": -1,
-      "previousCoverage": 5,
+      "movementDelta": 6,
+      "previousCoverage": 6,
       "newSources": [
         "Diario Neuquino",
         "MejorInformado.com"
@@ -3279,6 +3280,93 @@
             "node": "San Patricio del Chañar",
             "level": "localidad",
             "evidence": "DIRECTA"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "CHA-2e7363b34094",
+      "title": "Neuquén proyecta el Parque Industrial más grande de Latinoamérica: cuáles son los rubros que quieren su lugar para generar 25.000 empleos - Lmneuquen.com",
+      "publishedAt": "2026-12-28T03:00:00+00:00",
+      "firstSeen": "2026-12-28T10:13:13.901231+00:00",
+      "lastSeen": "2026-12-28T03:00:00+00:00",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "incidenceLabel": "DIRECTA EN CHANAR",
+      "topic": "SERVICIOS",
+      "movement": 59,
+      "coverage": 1,
+      "sourceCount": 1,
+      "directSourceCount": 0,
+      "territorialAnchors": [
+        "parque industrial"
+      ],
+      "sources": [
+        "Lmneuquen.com"
+      ],
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN0hoei1ucnhlM0xrdHhJX2tORUgyQ25ablB0UnN4V1hOUWUtbTBTaVlpb0o0Q21OQWhRMzJxRGEybGdOZmJPb3dXYU1PTTFNalNrbG9vVDQwZGk4X1huVGJzRnFTaFFuYUNGRXRPQVlXX3otX0RtamtqdHFSZ0pmLXVjNkc3WWltQU1pM1J4aTRYenRsWi1OLXU4VDZUcTBBcGpxb2szRC1pWC0tWWc5dEhGbVBZUVcxRGFYdFQtNEhhNkt1WHRZS3JkdjBFMVdmZTV3Vktqa1ppYy1faWJJaDBtTGVIaEZ1UzQwbkJ2dHNnVURvQl9ITm1DODJfdkXSAYQCQVVfeXFMTVIzOG1aNXVSSm4tdV9HaDZxRXZuR2lTcXpONjBXcmd4bktiVjFETk5pOE4zVEt6LV9zTExMSHNSZlJoSHVTb3pNeTdBLXliR0pPYUlBbmtPWkJCQTdzOWExSXBDTUQwYlNnbzRpaUl2cTZ3Q1g0bmdOeVA3aUEzMlJkdGNEN2hZMHlsb2E4SWctVm9xYVQ4NXZ1WGV0bkdYc0tqWjdhOUNlTDNHb0JmTmRicmNRdjVoV0FLeUVGdkhRZWdqbFRSUWY5djFjMWQ1ZWowSVZmb0ZTVVNDUFF1WFhLMEtYVTNyRDlaNFZQWHR4ZDlOV0xvQXY4TkxRQ2g0QnJYSFU?oc=5",
+      "items": [
+        {
+          "title": "Neuquén proyecta el Parque Industrial más grande de Latinoamérica: cuáles son los rubros que quieren su lugar para generar 25.000 empleos - Lmneuquen.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN0hoei1ucnhlM0xrdHhJX2tORUgyQ25ablB0UnN4V1hOUWUtbTBTaVlpb0o0Q21OQWhRMzJxRGEybGdOZmJPb3dXYU1PTTFNalNrbG9vVDQwZGk4X1huVGJzRnFTaFFuYUNGRXRPQVlXX3otX0RtamtqdHFSZ0pmLXVjNkc3WWltQU1pM1J4aTRYenRsWi1OLXU4VDZUcTBBcGpxb2szRC1pWC0tWWc5dEhGbVBZUVcxRGFYdFQtNEhhNkt1WHRZS3JkdjBFMVdmZTV3Vktqa1ppYy1faWJJaDBtTGVIaEZ1UzQwbkJ2dHNnVURvQl9ITm1DODJfdkXSAYQCQVVfeXFMTVIzOG1aNXVSSm4tdV9HaDZxRXZuR2lTcXpONjBXcmd4bktiVjFETk5pOE4zVEt6LV9zTExMSHNSZlJoSHVTb3pNeTdBLXliR0pPYUlBbmtPWkJCQTdzOWExSXBDTUQwYlNnbzRpaUl2cTZ3Q1g0bmdOeVA3aUEzMlJkdGNEN2hZMHlsb2E4SWctVm9xYVQ4NXZ1WGV0bkdYc0tqWjdhOUNlTDNHb0JmTmRicmNRdjVoV0FLeUVGdkhRZWdqbFRSUWY5djFjMWQ1ZWowSVZmb0ZTVVNDUFF1WFhLMEtYVTNyRDlaNFZQWHR4ZDlOV0xvQXY4TkxRQ2g0QnJYSFU?oc=5",
+          "publishedAt": "2026-12-28T03:00:00+00:00",
+          "published": "2026-12-28T03:00:00+00:00",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN0hoei1ucnhlM0xrdHhJX2tORUgyQ25ablB0UnN4V1hOUWUtbTBTaVlpb0o0Q21OQWhRMzJxRGEybGdOZmJPb3dXYU1PTTFNalNrbG9vVDQwZGk4X1huVGJzRnFTaFFuYUNGRXRPQVlXX3otX0RtamtqdHFSZ0pmLXVjNkc3WWltQU1pM1J4aTRYenRsWi1OLXU4VDZUcTBBcGpxb2szRC1pWC0tWWc5dEhGbVBZUVcxRGFYdFQtNEhhNkt1WHRZS3JkdjBFMVdmZTV3Vktqa1ppYy1faWJJaDBtTGVIaEZ1UzQwbkJ2dHNnVURvQl9ITm1DODJfdkXSAYQCQVVfeXFMTVIzOG1aNXVSSm4tdV9HaDZxRXZuR2lTcXpONjBXcmd4bktiVjFETk5pOE4zVEt6LV9zTExMSHNSZlJoSHVTb3pNeTdBLXliR0pPYUlBbmtPWkJCQTdzOWExSXBDTUQwYlNnbzRpaUl2cTZ3Q1g0bmdOeVA3aUEzMlJkdGNEN2hZMHlsb2E4SWctVm9xYVQ4NXZ1WGV0bkdYc0tqWjdhOUNlTDNHb0JmTmRicmNRdjVoV0FLeUVGdkhRZWdqbFRSUWY5djFjMWQ1ZWowSVZmb0ZTVVNDUFF1WFhLMEtYVTNyRDlaNFZQWHR4ZDlOV0xvQXY4TkxRQ2g0QnJYSFU?oc=5\" target=\"_blank\">Neuquén proyecta el Parque Industrial más grande de Latinoamérica: cuáles son los rubros que quieren su lugar para generar 25.000 empleos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lmneuquen.com</font>",
+          "source": "Lmneuquen.com",
+          "sourceType": "BUSCADOR / RESPALDO",
+          "sourceUrl": "",
+          "collection": "BUSCADOR",
+          "query": "site:lmneuquen.com \"San Patricio del Chañar\"",
+          "relevance": 3,
+          "relevanceLabel": "DIRECTA",
+          "firstSeen": "2026-12-28T10:13:13.901231+00:00",
+          "isNew": true,
+          "titleKey": "proyecta parque industrial mas grande latinoamerica cuales son rubros quieren lugar generar 000 empleos lmneuquen com",
+          "evidenceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN0hoei1ucnhlM0xrdHhJX2tORUgyQ25ablB0UnN4V1hOUWUtbTBTaVlpb0o0Q21OQWhRMzJxRGEybGdOZmJPb3dXYU1PTTFNalNrbG9vVDQwZGk4X1huVGJzRnFTaFFuYUNGRXRPQVlXX3otX0RtamtqdHFSZ0pmLXVjNkc3WWltQU1pM1J4aTRYenRsWi1OLXU4VDZUcTBBcGpxb2szRC1pWC0tWWc5dEhGbVBZUVcxRGFYdFQtNEhhNkt1WHRZS3JkdjBFMVdmZTV3Vktqa1ppYy1faWJJaDBtTGVIaEZ1UzQwbkJ2dHNnVURvQl9ITm1DODJfdkXSAYQCQVVfeXFMTVIzOG1aNXVSSm4tdV9HaDZxRXZuR2lTcXpONjBXcmd4bktiVjFETk5pOE4zVEt6LV9zTExMSHNSZlJoSHVTb3pNeTdBLXliR0pPYUlBbmtPWkJCQTdzOWExSXBDTUQwYlNnbzRpaUl2cTZ3Q1g0bmdOeVA3aUEzMlJkdGNEN2hZMHlsb2E4SWctVm9xYVQ4NXZ1WGV0bkdYc0tqWjdhOUNlTDNHb0JmTmRicmNRdjVoV0FLeUVGdkhRZWdqbFRSUWY5djFjMWQ1ZWowSVZmb0ZTVVNDUFF1WFhLMEtYVTNyRDlaNFZQWHR4ZDlOV0xvQXY4TkxRQ2g0QnJYSFU?oc=5",
+          "sourcePriority": 3
+        }
+      ],
+      "lifecycle": "EMERGENTE",
+      "movementDelta": 39,
+      "previousCoverage": 1,
+      "newSources": [
+        "Lmneuquen.com"
+      ],
+      "sourceDiversity": 1,
+      "memoryMatched": true,
+      "isNew": false,
+      "view": "INCIDENCIA",
+      "incidenceEligible": true,
+      "signalReason": "reservado a incidencia territorial",
+      "incidenceReason": "anclaje directo + tema operativo/local",
+      "territory": {
+        "version": "2.0",
+        "primary": "San Patricio del Chañar",
+        "nodes": [
+          "San Patricio del Chañar",
+          "Parque Industrial"
+        ],
+        "sectors": [
+          "Parque Industrial"
+        ],
+        "barrios": [],
+        "microzones": [],
+        "corridors": [],
+        "institutions": [],
+        "services": [],
+        "spaces": [],
+        "production": [],
+        "path": "San Patricio del Chañar → Parque Industrial",
+        "evidence": [
+          {
+            "node": "San Patricio del Chañar",
+            "level": "localidad",
+            "evidence": "DIRECTA"
+          },
+          {
+            "node": "Parque Industrial",
+            "level": "sector",
+            "evidence": "TEXTUAL"
           }
         ]
       }
@@ -3514,7 +3602,7 @@
       "relevanceLabel": "DIRECTA",
       "incidenceLabel": "DIRECTA EN CHANAR",
       "topic": "SERVICIOS",
-      "movement": 20,
+      "movement": 18,
       "coverage": 1,
       "sourceCount": 1,
       "directSourceCount": 0,
@@ -3548,7 +3636,7 @@
         }
       ],
       "lifecycle": "EN DESCENSO",
-      "movementDelta": 4,
+      "movementDelta": 2,
       "previousCoverage": 1,
       "newSources": [
         "Diario Río Negro"
@@ -4024,23 +4112,42 @@
   ],
   "items": [
     {
-      "title": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista",
-      "url": "https://www.rionegro.com.ar/justicia/lo-acusaron-de-provocar-un-choque-en-san-patricio-del-chanar-y-escapar-sin-asistir-a-un-motociclista-4850136/",
-      "publishedAt": "2026-12-27T21:41:05+00:00",
-      "published": "2026-12-27T21:41:05+00:00",
-      "description": "",
-      "source": "Diario Río Negro",
-      "sourceType": "MEDIO REGIONAL",
-      "sourceUrl": "https://www.rionegro.com.ar/",
-      "collection": "DIRECTA",
-      "query": "https://www.rionegro.com.ar/feed/",
+      "title": "Neuquén proyecta el Parque Industrial más grande de Latinoamérica: cuáles son los rubros que quieren su lugar para generar 25.000 empleos - Lmneuquen.com",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN0hoei1ucnhlM0xrdHhJX2tORUgyQ25ablB0UnN4V1hOUWUtbTBTaVlpb0o0Q21OQWhRMzJxRGEybGdOZmJPb3dXYU1PTTFNalNrbG9vVDQwZGk4X1huVGJzRnFTaFFuYUNGRXRPQVlXX3otX0RtamtqdHFSZ0pmLXVjNkc3WWltQU1pM1J4aTRYenRsWi1OLXU4VDZUcTBBcGpxb2szRC1pWC0tWWc5dEhGbVBZUVcxRGFYdFQtNEhhNkt1WHRZS3JkdjBFMVdmZTV3Vktqa1ppYy1faWJJaDBtTGVIaEZ1UzQwbkJ2dHNnVURvQl9ITm1DODJfdkXSAYQCQVVfeXFMTVIzOG1aNXVSSm4tdV9HaDZxRXZuR2lTcXpONjBXcmd4bktiVjFETk5pOE4zVEt6LV9zTExMSHNSZlJoSHVTb3pNeTdBLXliR0pPYUlBbmtPWkJCQTdzOWExSXBDTUQwYlNnbzRpaUl2cTZ3Q1g0bmdOeVA3aUEzMlJkdGNEN2hZMHlsb2E4SWctVm9xYVQ4NXZ1WGV0bkdYc0tqWjdhOUNlTDNHb0JmTmRicmNRdjVoV0FLeUVGdkhRZWdqbFRSUWY5djFjMWQ1ZWowSVZmb0ZTVVNDUFF1WFhLMEtYVTNyRDlaNFZQWHR4ZDlOV0xvQXY4TkxRQ2g0QnJYSFU?oc=5",
+      "publishedAt": "2026-12-28T03:00:00+00:00",
+      "published": "2026-12-28T03:00:00+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN0hoei1ucnhlM0xrdHhJX2tORUgyQ25ablB0UnN4V1hOUWUtbTBTaVlpb0o0Q21OQWhRMzJxRGEybGdOZmJPb3dXYU1PTTFNalNrbG9vVDQwZGk4X1huVGJzRnFTaFFuYUNGRXRPQVlXX3otX0RtamtqdHFSZ0pmLXVjNkc3WWltQU1pM1J4aTRYenRsWi1OLXU4VDZUcTBBcGpxb2szRC1pWC0tWWc5dEhGbVBZUVcxRGFYdFQtNEhhNkt1WHRZS3JkdjBFMVdmZTV3Vktqa1ppYy1faWJJaDBtTGVIaEZ1UzQwbkJ2dHNnVURvQl9ITm1DODJfdkXSAYQCQVVfeXFMTVIzOG1aNXVSSm4tdV9HaDZxRXZuR2lTcXpONjBXcmd4bktiVjFETk5pOE4zVEt6LV9zTExMSHNSZlJoSHVTb3pNeTdBLXliR0pPYUlBbmtPWkJCQTdzOWExSXBDTUQwYlNnbzRpaUl2cTZ3Q1g0bmdOeVA3aUEzMlJkdGNEN2hZMHlsb2E4SWctVm9xYVQ4NXZ1WGV0bkdYc0tqWjdhOUNlTDNHb0JmTmRicmNRdjVoV0FLeUVGdkhRZWdqbFRSUWY5djFjMWQ1ZWowSVZmb0ZTVVNDUFF1WFhLMEtYVTNyRDlaNFZQWHR4ZDlOV0xvQXY4TkxRQ2g0QnJYSFU?oc=5\" target=\"_blank\">Neuquén proyecta el Parque Industrial más grande de Latinoamérica: cuáles son los rubros que quieren su lugar para generar 25.000 empleos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lmneuquen.com</font>",
+      "source": "Lmneuquen.com",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "site:lmneuquen.com \"San Patricio del Chañar\"",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-27T22:05:30.239879+00:00",
-      "isNew": false,
-      "titleKey": "acusaron provocar choque escapar sin asistir motociclista",
-      "evidenceUrl": "https://www.rionegro.com.ar/justicia/lo-acusaron-de-provocar-un-choque-en-san-patricio-del-chanar-y-escapar-sin-asistir-a-un-motociclista-4850136/",
-      "sourcePriority": 2
+      "firstSeen": "2026-12-28T10:13:13.901231+00:00",
+      "isNew": true,
+      "titleKey": "proyecta parque industrial mas grande latinoamerica cuales son rubros quieren lugar generar 000 empleos lmneuquen com",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN0hoei1ucnhlM0xrdHhJX2tORUgyQ25ablB0UnN4V1hOUWUtbTBTaVlpb0o0Q21OQWhRMzJxRGEybGdOZmJPb3dXYU1PTTFNalNrbG9vVDQwZGk4X1huVGJzRnFTaFFuYUNGRXRPQVlXX3otX0RtamtqdHFSZ0pmLXVjNkc3WWltQU1pM1J4aTRYenRsWi1OLXU4VDZUcTBBcGpxb2szRC1pWC0tWWc5dEhGbVBZUVcxRGFYdFQtNEhhNkt1WHRZS3JkdjBFMVdmZTV3Vktqa1ppYy1faWJJaDBtTGVIaEZ1UzQwbkJ2dHNnVURvQl9ITm1DODJfdkXSAYQCQVVfeXFMTVIzOG1aNXVSSm4tdV9HaDZxRXZuR2lTcXpONjBXcmd4bktiVjFETk5pOE4zVEt6LV9zTExMSHNSZlJoSHVTb3pNeTdBLXliR0pPYUlBbmtPWkJCQTdzOWExSXBDTUQwYlNnbzRpaUl2cTZ3Q1g0bmdOeVA3aUEzMlJkdGNEN2hZMHlsb2E4SWctVm9xYVQ4NXZ1WGV0bkdYc0tqWjdhOUNlTDNHb0JmTmRicmNRdjVoV0FLeUVGdkhRZWdqbFRSUWY5djFjMWQ1ZWowSVZmb0ZTVVNDUFF1WFhLMEtYVTNyRDlaNFZQWHR4ZDlOV0xvQXY4TkxRQ2g0QnJYSFU?oc=5",
+      "sourcePriority": 3
+    },
+    {
+      "title": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista - Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYkJwU0hxbUwtRTFZVzJZMVdQZEdIVVV2VkNTNEZ0ZHNvOFMxTng5RDZmNF9CcVJMQ2dWNmIxUlNDTHZnWlFmNkNEODBFR294WlJRdUFVNi1wRW12aWRCMktJeTBYNGVzQWtKTmdoOUg1Q25PYWNXUllIMWtOT1pZRkx2R2VNSVZueXFBdmtGaDVHamNIb3BPRk56c0g2WUloVERxUGs2M0ltNjkyTHl3MENFMHFEVl9SbERlNGlxUzFxeWtoM0IyZjlhV29UMXo1SUxyYTlIWG12cVlBb08w0gHnAUFVX3lxTE16bkNMeXBNSlB1MWRpeHZkY2pwaHBCNjJ4WlZINUY4SnNkaEdKMlVpNDlyVEM3ZzBjQjJGcWZxVldWa1RMWlMtZVhBTURLbjQ1RkQyZWpRMTB6YUktZ0pUYU4wbFBtN1ExdzBqN0VTQVBHMmFJMUdOZ2RINHFSN2hkTTAyNlVzUFJwYTJ3dXQ1WXdUc2NtUnlsRXlnZ1FOUmluU0pTQzhZWDRld040MVBIVC1TWENMSTJKZFR5MjVjdkY2ZjJJSG5tYzF6U1ZHZzdZbVgxdGlMalcyZlk1ei1ScWlqTWJXVQ?oc=5",
+      "publishedAt": "2026-12-27T21:41:05+00:00",
+      "published": "2026-12-27T21:41:05+00:00",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYkJwU0hxbUwtRTFZVzJZMVdQZEdIVVV2VkNTNEZ0ZHNvOFMxTng5RDZmNF9CcVJMQ2dWNmIxUlNDTHZnWlFmNkNEODBFR294WlJRdUFVNi1wRW12aWRCMktJeTBYNGVzQWtKTmdoOUg1Q25PYWNXUllIMWtOT1pZRkx2R2VNSVZueXFBdmtGaDVHamNIb3BPRk56c0g2WUloVERxUGs2M0ltNjkyTHl3MENFMHFEVl9SbERlNGlxUzFxeWtoM0IyZjlhV29UMXo1SUxyYTlIWG12cVlBb08w0gHnAUFVX3lxTE16bkNMeXBNSlB1MWRpeHZkY2pwaHBCNjJ4WlZINUY4SnNkaEdKMlVpNDlyVEM3ZzBjQjJGcWZxVldWa1RMWlMtZVhBTURLbjQ1RkQyZWpRMTB6YUktZ0pUYU4wbFBtN1ExdzBqN0VTQVBHMmFJMUdOZ2RINHFSN2hkTTAyNlVzUFJwYTJ3dXQ1WXdUc2NtUnlsRXlnZ1FOUmluU0pTQzhZWDRld040MVBIVC1TWENMSTJKZFR5MjVjdkY2ZjJJSG5tYzF6U1ZHZzdZbVgxdGlMalcyZlk1ei1ScWlqTWJXVQ?oc=5\" target=\"_blank\">Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
+      "source": "Diario Río Negro",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
+      "relevance": 3,
+      "relevanceLabel": "DIRECTA",
+      "firstSeen": "2026-12-28T10:13:13.901231+00:00",
+      "isNew": true,
+      "titleKey": "acusaron provocar choque escapar sin asistir motociclista diario rio negro",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYkJwU0hxbUwtRTFZVzJZMVdQZEdIVVV2VkNTNEZ0ZHNvOFMxTng5RDZmNF9CcVJMQ2dWNmIxUlNDTHZnWlFmNkNEODBFR294WlJRdUFVNi1wRW12aWRCMktJeTBYNGVzQWtKTmdoOUg1Q25PYWNXUllIMWtOT1pZRkx2R2VNSVZueXFBdmtGaDVHamNIb3BPRk56c0g2WUloVERxUGs2M0ltNjkyTHl3MENFMHFEVl9SbERlNGlxUzFxeWtoM0IyZjlhV29UMXo1SUxyYTlIWG12cVlBb08w0gHnAUFVX3lxTE16bkNMeXBNSlB1MWRpeHZkY2pwaHBCNjJ4WlZINUY4SnNkaEdKMlVpNDlyVEM3ZzBjQjJGcWZxVldWa1RMWlMtZVhBTURLbjQ1RkQyZWpRMTB6YUktZ0pUYU4wbFBtN1ExdzBqN0VTQVBHMmFJMUdOZ2RINHFSN2hkTTAyNlVzUFJwYTJ3dXQ1WXdUc2NtUnlsRXlnZ1FOUmluU0pTQzhZWDRld040MVBIVC1TWENMSTJKZFR5MjVjdkY2ZjJJSG5tYzF6U1ZHZzdZbVgxdGlMalcyZlk1ei1ScWlqTWJXVQ?oc=5",
+      "sourcePriority": 3
     },
     {
       "title": "El Chañar: dictaron cuatro meses de prisión preventiva por reiteradas agresiones contra una mujer - Diario Neuquino",
@@ -4056,29 +4163,29 @@
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
       "firstSeen": "2026-12-28T02:18:35.142778+00:00",
-      "isNew": true,
+      "isNew": false,
       "titleKey": "dictaron cuatro meses prision preventiva reiteradas agresiones contra mujer diario neuquino",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUzByY0lzRHJ4bUJOSlUzeFlSUFRFY0ZXMzNYQTZzZElpN1lWaUJubk1ETHg2YXo0WkwzMEtRZFNxRGxTcGFtM1dZVDNOUkNYVUhoQURjc1d4ZFJhdnh4Ny1CYkZqWnIzZE1ITkZ6d2V1alozeUFDaFFzTkNuam9kZnBrcWdqRmZkal8xZnUxemFkNVJxdTl4RWRDUHBjZXBYZWRjbXh2a04xTGJlbkU1ekxNbk1DUEE5T0wzQWoxVEQ1eWhOYWc?oc=5",
       "sourcePriority": 3
     },
     {
-      "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja",
-      "url": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
+      "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5",
       "publishedAt": "2026-12-27T20:13:57+00:00",
       "published": "2026-12-27T20:13:57+00:00",
-      "description": "",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5\" target=\"_blank\">Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Diario Río Negro</font>",
       "source": "Diario Río Negro",
-      "sourceType": "MEDIO REGIONAL",
-      "sourceUrl": "https://www.rionegro.com.ar/",
-      "collection": "DIRECTA",
-      "query": "https://www.rionegro.com.ar/feed/",
+      "sourceType": "BUSCADOR / RESPALDO",
+      "sourceUrl": "",
+      "collection": "BUSCADOR",
+      "query": "\"San Patricio del Chañar\"",
       "relevance": 3,
       "relevanceLabel": "DIRECTA",
-      "firstSeen": "2026-12-27T22:05:30.239879+00:00",
-      "isNew": false,
-      "titleKey": "violencia genero detuvieron hombre acusado tres ataques pareja",
-      "evidenceUrl": "https://www.rionegro.com.ar/justicia/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-acusado-de-tres-ataques-a-su-pareja-4850121/",
-      "sourcePriority": 2
+      "firstSeen": "2026-12-28T10:13:13.901231+00:00",
+      "isNew": true,
+      "titleKey": "violencia genero detuvieron hombre acusado tres ataques pareja diario rio negro",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5",
+      "sourcePriority": 3
     },
     {
       "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - Flipr.news",
@@ -4387,7 +4494,7 @@
   ],
   "territorialGraph": {
     "version": "2.0",
-    "generatedAt": "2026-12-28T02:18:44.164267+00:00",
+    "generatedAt": "2026-12-28T10:13:24.479044+00:00",
     "root": "spc",
     "rule": "evidence-first",
     "levels": [
@@ -4414,7 +4521,7 @@
           "el chañar",
           "el chanar"
         ],
-        "eventCount": 8
+        "eventCount": 9
       },
       {
         "id": "rio-neuquen",
@@ -4623,7 +4730,7 @@
         "aliases": [
           "parque industrial"
         ],
-        "eventCount": 1
+        "eventCount": 2
       },
       {
         "id": "loteo-social",
@@ -4922,14 +5029,14 @@
     ],
     "edges": [
       {
-        "from": "balneario",
+        "from": "parque-industrial",
         "to": "spc",
         "relation": "COOCURRENCIA_TEXTUAL",
-        "eventCount": 1,
+        "eventCount": 2,
         "evidence": "menciones de ambos nodos dentro del mismo hecho"
       },
       {
-        "from": "parque-industrial",
+        "from": "balneario",
         "to": "spc",
         "relation": "COOCURRENCIA_TEXTUAL",
         "eventCount": 1,
@@ -4939,6 +5046,10 @@
     "eventNodes": {
       "CHA-8885a2b99ae7": [
         "spc"
+      ],
+      "CHA-2e7363b34094": [
+        "spc",
+        "parque-industrial"
       ],
       "CHA-369c87548bd5": [
         "spc"
@@ -4979,10 +5090,10 @@
       "nodes": 46,
       "activeNodes": 3,
       "edges": 2,
-      "eventsLinked": 8,
+      "eventsLinked": 9,
       "eventsWithMicrozones": 0,
       "eventsWithBarrios": 0,
-      "eventsWithSectors": 1,
+      "eventsWithSectors": 2,
       "levelActivity": {
         "localidad": 1,
         "microregion": 0,
@@ -4999,16 +5110,16 @@
   },
   "audit": {
     "version": "1.0",
-    "updatedAt": "2026-12-28T02:18:44.195705+00:00",
+    "updatedAt": "2026-12-28T10:13:24.519244+00:00",
     "rule": "fact != coverage; territory requires textual evidence",
-    "facts": 8,
-    "coverage": 21,
-    "coveragePerFact": 2.62,
-    "directAnchorFacts": 8,
+    "facts": 9,
+    "coverage": 22,
+    "coveragePerFact": 2.44,
+    "directAnchorFacts": 9,
     "directAnchorPct": 100.0,
-    "territorySpecificFacts": 1,
-    "territorySpecificPct": 12.5,
-    "averageSourcesPerFact": 2.0,
+    "territorySpecificFacts": 2,
+    "territorySpecificPct": 22.2,
+    "averageSourcesPerFact": 1.89,
     "activeTerritorialNodes": 3,
     "failedSources": 10,
     "acceptedWithoutLocalEvidence": 0,
