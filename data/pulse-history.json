@@ -2,111 +2,8 @@
   "version": "1.1",
   "windowDays": 45,
   "bucketHours": 2,
-  "generatedAt": "2027-01-02T05:53:07.598084+00:00",
+  "generatedAt": "2027-01-02T13:21:41.841742+00:00",
   "snapshots": [
-    {
-      "at": "2026-11-18T10:34:58.266876+00:00",
-      "bucket": "2026-11-18T10:34:00+00:00",
-      "events": 11,
-      "topics": {
-        "SERVICIOS": 6,
-        "SEGURIDAD / EMERGENCIAS": 1,
-        "INSTITUCIONES": 1,
-        "PRODUCCIÓN": 1,
-        "MOVILIDAD": 1,
-        "DEPORTE": 1
-      },
-      "sources": {
-        "HolaSalta Noticias": 1,
-        "Infobae": 1,
-        "Alerta Digital": 1,
-        "Diario Neuquino": 2,
-        "mpfneuquen": 1,
-        "Lmneuquen.com": 2,
-        "Mejor Informado": 1,
-        "NoticiasNQN": 2,
-        "Shale24": 1,
-        "Cutral Co al Instante": 2,
-        "Minuto Neuquén": 1,
-        "Diario Río Negro": 3,
-        "Patagonia Press": 1,
-        "Chañar Digital": 5,
-        "Vaca Muerta News": 1,
-        "MejorInformado.com": 2
-      },
-      "lifecycle": {
-        "EMERGENTE": 2,
-        "ACTIVO": 6,
-        "SOSTENIDO": 2,
-        "SIN NUEVA COBERTURA": 1
-      },
-      "nodes": {
-        "San Patricio del Chañar": 11,
-        "Bomberos Voluntarios": 1,
-        "Ruta 7": 1,
-        "Loteo Social": 1
-      },
-      "activeNodes": 4,
-      "directSignals": 0,
-      "newSignals": 5,
-      "sourceHealth": {
-        "Chañar Digital": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Mía Radio 94.7": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Radio Tuit Vaca Muerta 90.5": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Vaca Muerta News": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Neuquén Informa": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Municipalidad de San Patricio del Chañar": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Boletín Oficial de Neuquén": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "LM Neuquén": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Diario Río Negro": {
-          "success": true,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Mejor Informado": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        },
-        "Diariamente Neuquén": {
-          "success": false,
-          "signals": 0,
-          "freshnessHours": null
-        }
-      }
-    },
     {
       "at": "2026-11-18T19:18:54.957109+00:00",
       "bucket": "2026-11-18T19:18:00+00:00",
@@ -12517,6 +12414,100 @@
         "RECIENTE": 3,
         "EN DESCENSO": 1,
         "SIN NUEVA COBERTURA": 3
+      },
+      "nodes": {
+        "San Patricio del Chañar": 9,
+        "Parque Industrial": 2,
+        "Balneario Municipal": 1
+      },
+      "activeNodes": 3,
+      "directSignals": 0,
+      "newSignals": 0,
+      "sourceHealth": {
+        "Chañar Digital": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Mía Radio 94.7": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Radio Tuit Vaca Muerta 90.5": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Vaca Muerta News": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Neuquén Informa": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Municipalidad de San Patricio del Chañar": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Boletín Oficial de Neuquén": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "LM Neuquén": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Diario Río Negro": {
+          "success": true,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Mejor Informado": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        },
+        "Diariamente Neuquén": {
+          "success": false,
+          "signals": 0,
+          "freshnessHours": null
+        }
+      }
+    },
+    {
+      "at": "2027-01-02T13:21:41.841622+00:00",
+      "bucket": "2027-01-02T13:20:00+00:00",
+      "events": 9,
+      "topics": {
+        "SERVICIOS": 4,
+        "INSTITUCIONES": 1,
+        "DEPORTE": 2,
+        "PRODUCCIÓN": 1,
+        "SEGURIDAD / EMERGENCIAS": 1
+      },
+      "sources": {
+        "Minuto Neuquén": 2,
+        "Neuquén News": 1,
+        "Lmneuquen.com": 2,
+        "ANBariloche": 1,
+        "Diario Río Negro": 3,
+        "MejorInformado.com": 3,
+        "Alerta Digital": 1,
+        "www.examedia.com.ar": 1,
+        "Chañar Digital": 3,
+        "Diariamente Neuquén": 1
+      },
+      "lifecycle": {
+        "ACTIVO": 2,
+        "RECIENTE": 3,
+        "SIN NUEVA COBERTURA": 4
       },
       "nodes": {
         "San Patricio del Chañar": 9,
